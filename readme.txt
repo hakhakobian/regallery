@@ -5,7 +5,7 @@ Tags: gallery, photo gallery, image gallery, wordpress gallery plugin, responsiv
 Requires at least: 5.0
 Tested up to: 7.2
 Requires PHP: 7.0
-Stable tag: 1.20.25
+Stable tag: 1.20.26
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -213,12 +213,18 @@ Customize your website easily! Just upload images with the standard WordPress me
 
 
 == Upgrade Notice ==
-* 1.20.25: Added Height mode options for Full screen Slider layout. Enjoy free functionality and add your suggestions via WP forum.
+* 1.20.26: Added description display and above/below positioning options across multiple gallery layouts. Enjoy free functionality and add your suggestions via WP forum.
 
 
 == Changelog ==
 
 For a detailed changelog and release history, visit [Re Gallery Changelog](https://regallery.team/changelog).
+
+= 1.20.26 =
+= Updated: 01.12.2026 =
+* **Added:** Description display option to Cards, Carousel, Coverflow, Cube, Scroller, Masonry, and Justified layouts.
+* **Added:** Above and Below positioning options for title, caption, description, and button in Masonry and Justified layouts.
+* **Improved:** Compatibility with WordPress 7.2.
 
 = 1.20.25 =
 = Updated: 25.11.2026 =
