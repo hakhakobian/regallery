@@ -1161,6 +1161,31 @@ to avoid a bug connected with preview.
   .reacg-crop-position-picker {
     margin: 0;
   }
+  .reacg-hover-image-picker__body {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .reacg-hover-image-picker__preview {
+    width: 56px;
+    height: 56px;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    overflow: hidden;
+    background: #f6f7f7;
+    flex-shrink: 0;
+  }
+  .reacg-hover-image-picker__preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .reacg-hover-image-picker__actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
   .reacg-crop-position-picker__label-row {
     align-items: center;
     display: flex;
@@ -1341,21 +1366,9 @@ to avoid a bug connected with preview.
   }
 
   .reacg-convert-format-btn {
-    display: inline-flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    box-sizing: border-box !important;
     margin: 0 !important;
-    height: 34px !important;
-    min-height: 34px !important;
-    line-height: 32px !important;
-    padding: 0 14px !important;
-    font-size: 13px !important;
-    font-weight: 500 !important;
-    border-radius: 4px !important;
     white-space: nowrap !important;
     flex-shrink: 0 !important;
-    vertical-align: middle !important;
   }
 
   .reacg-convert-format-btn.disabled,

@@ -278,6 +278,13 @@ class REACG_Gallery {
       'helps' => __('Controls which part of the image is retained when it is cropped to fit a gallery item.', 'regallery'),
     ];
 
+    $form_fields['hover_image_id'] = [
+      'label' => __('Hover image ID', 'regallery'),
+      'input' => 'text',
+      'value' => (int) get_post_meta($post->ID, 'hover_image_id', TRUE) ?: '',
+      'helps' => __('Attachment ID of the second image shown on hover.', 'regallery'),
+    ];
+
     return $form_fields;
   }
 
@@ -298,6 +305,14 @@ class REACG_Gallery {
     }
     if ( isset($attachment['crop_position']) ) {
       update_post_meta($post['ID'], 'crop_position', $this->sanitize_crop_position($attachment['crop_position']));
+    }
+    if ( isset($attachment['hover_image_id']) ) {
+      $hover_image_id = (int) $attachment['hover_image_id'];
+      if ( $hover_image_id > 0 && wp_attachment_is_image($hover_image_id) ) {
+        update_post_meta($post['ID'], 'hover_image_id', $hover_image_id);
+      } else {
+        delete_post_meta($post['ID'], 'hover_image_id');
+      }
     }
 
     $raw_categories = NULL;
@@ -373,6 +388,26 @@ class REACG_Gallery {
 
     $response['exif'] = html_entity_decode($exif);
     $response['crop_position'] = $this->get_crop_position($attachment->ID);
+
+    $hover_image_id = (int) get_post_meta($attachment->ID, 'hover_image_id', TRUE);
+    if ( $hover_image_id > 0 && wp_attachment_is_image($hover_image_id) ) {
+      $response['hover_image_id'] = $hover_image_id;
+      $hover_url = wp_get_attachment_image_url($hover_image_id, 'medium');
+      if ( empty($hover_url) ) {
+        $hover_url = wp_get_attachment_image_url($hover_image_id, 'full');
+      }
+      $response['hover_image_url'] = $hover_url ? $hover_url : '';
+      $hover_file = get_attached_file($hover_image_id, TRUE);
+      $hover_ext = !empty($hover_file) ? strtolower((string) pathinfo($hover_file, PATHINFO_EXTENSION)) : '';
+      if ( $hover_ext === 'jpeg' ) {
+        $hover_ext = 'jpg';
+      }
+      $response['hover_image_format'] = $hover_ext;
+    } else {
+      $response['hover_image_id'] = 0;
+      $response['hover_image_url'] = '';
+      $response['hover_image_format'] = '';
+    }
 
     $type = !empty($response['type']) ? $response['type'] : '';
     $mime = !empty($response['mime']) ? $response['mime'] : '';
@@ -1460,61 +1495,18 @@ class REACG_Gallery {
   }
 
   /**
-   * AJAX handler to convert an image attachment and its generated sizes to WebP or AVIF.
+   * Convert a single image attachment and its generated sizes to WebP or AVIF.
    *
-   * @return void
+   * @param int    $target_image_id Attachment ID to convert.
+   * @param string $target_format   Target extension ('webp' or 'avif').
+   * @param string $target_mime     Target MIME type.
+   * @param bool   $delete_original Whether to delete old format files.
+   * @return array|WP_Error
    */
-  public function ajax_convert_image() {
-    if ( !REACGLibrary::verify_nonce() ) {
-      wp_send_json_error([ 'message' => __('Invalid nonce.', 'regallery') ], 403);
-    }
-
-    $attachment_id = isset($_POST['attachment_id']) ? (int) $_POST['attachment_id'] : 0;
-    if ( $attachment_id <= 0 || get_post_type($attachment_id) !== 'attachment' ) {
-      wp_send_json_error([ 'message' => __('Invalid attachment.', 'regallery') ], 400);
-    }
-
-    $is_video = wp_attachment_is('video', $attachment_id);
-    $target_image_id = $attachment_id;
-
-    if ( $is_video ) {
-      $metadata = wp_get_attachment_metadata($attachment_id);
-      $cover_id = !empty($metadata['thumbnail_id']) ? (int) $metadata['thumbnail_id'] : 0;
-      if ( empty($cover_id) ) {
-        $cover_id = (int) get_post_thumbnail_id($attachment_id);
-      }
-      if ( empty($cover_id) || !wp_attachment_is_image($cover_id) ) {
-        wp_send_json_error([ 'message' => __('Video does not have a valid cover image to convert.', 'regallery') ], 400);
-      }
-      $target_image_id = $cover_id;
-    } elseif ( !wp_attachment_is_image($attachment_id) ) {
-      wp_send_json_error([ 'message' => __('Invalid image attachment.', 'regallery') ], 400);
-    }
-
-    if ( !current_user_can('edit_post', $attachment_id) || !current_user_can('edit_post', $target_image_id) || !current_user_can('upload_files') ) {
-      wp_send_json_error([ 'message' => __('You are not allowed to edit this image.', 'regallery') ], 403);
-    }
-
-    $target_format = isset($_POST['target_format']) ? strtolower(sanitize_text_field(wp_unslash($_POST['target_format']))) : '';
-    $allowed_formats = [
-      'webp' => 'image/webp',
-      'avif' => 'image/avif',
-    ];
-
-    if ( !isset($allowed_formats[$target_format]) ) {
-      wp_send_json_error([ 'message' => __('Invalid target image format.', 'regallery') ], 400);
-    }
-
-    $target_mime = $allowed_formats[$target_format];
-    if ( !function_exists('wp_image_editor_supports') || !wp_image_editor_supports([ 'mime_type' => $target_mime ]) ) {
-      wp_send_json_error([ 'message' => __('The selected image format is not supported by your server.', 'regallery') ], 400);
-    }
-
-    $delete_original = !empty($_POST['delete_original']) && $_POST['delete_original'] !== 'false' && $_POST['delete_original'] !== '0';
-
+  private function convert_single_image_attachment($target_image_id, $target_format, $target_mime, $delete_original) {
     $current_file = get_attached_file($target_image_id, TRUE);
     if ( empty($current_file) || !file_exists($current_file) ) {
-      wp_send_json_error([ 'message' => __('Image file does not exist on the server.', 'regallery') ], 404);
+      return new WP_Error('file_not_found', __('Image file does not exist on the server.', 'regallery'), [ 'status' => 404 ]);
     }
 
     $old_metadata = wp_get_attachment_metadata($target_image_id);
@@ -1528,26 +1520,14 @@ class REACG_Gallery {
         $thumbnail_url = wp_get_attachment_url($target_image_id);
       }
 
-      wp_send_json_success([
+      return [
         'skipped'                   => TRUE,
-        'attachment_id'             => $attachment_id,
-        'cover_id'                  => $is_video ? $target_image_id : 0,
-        'is_video'                  => $is_video,
         'filename'                  => wp_basename($current_file),
         'url'                       => wp_get_attachment_url($target_image_id),
         'thumbnail_url'             => $thumbnail_url,
-        'mime'                      => $target_mime,
-        'format'                    => strtoupper($target_format),
         'filesize'                  => $old_filesize,
-        'filesizeHumanReadable'     => size_format($old_filesize),
         'old_filesize'              => $old_filesize,
-        'old_filesizeHumanReadable' => size_format($old_filesize),
-        /* translators: %s: image format name (e.g. WEBP, AVIF) */
-        'message'                   => sprintf(
-          $is_video ? __('Video cover is already in %s format.', 'regallery') : __('Already in %s format.', 'regallery'),
-          strtoupper($target_format)
-        ),
-      ]);
+      ];
     }
 
     // Preserve readable EXIF text before converting in case the new format strips raw EXIF headers.
@@ -1580,7 +1560,7 @@ class REACG_Gallery {
 
     $editor = wp_get_image_editor($current_file);
     if ( is_wp_error($editor) ) {
-      wp_send_json_error([ 'message' => $editor->get_error_message() ], 500);
+      return new WP_Error($editor->get_error_code(), $editor->get_error_message(), [ 'status' => 500 ]);
     }
 
     $editor->set_quality(82);
@@ -1593,7 +1573,7 @@ class REACG_Gallery {
     $saved = $editor->save($target_file, $target_mime);
     if ( is_wp_error($saved) || empty($saved['path']) || !file_exists($saved['path']) ) {
       $err_msg = is_wp_error($saved) ? $saved->get_error_message() : __('Failed to convert image.', 'regallery');
-      wp_send_json_error([ 'message' => $err_msg ], 500);
+      return new WP_Error('convert_failed', $err_msg, [ 'status' => 500 ]);
     }
 
     $new_file = $saved['path'];
@@ -1669,7 +1649,83 @@ class REACG_Gallery {
     }
 
     clean_post_cache($target_image_id);
+
+    $thumbnail_url = wp_get_attachment_image_url($target_image_id, 'thumbnail');
+    if ( empty($thumbnail_url) ) {
+      $thumbnail_url = wp_get_attachment_url($target_image_id);
+    }
+
+    return [
+      'skipped'       => FALSE,
+      'filename'      => wp_basename($final_attached_file),
+      'url'           => wp_get_attachment_url($target_image_id),
+      'thumbnail_url' => $thumbnail_url,
+      'filesize'      => $new_filesize,
+      'old_filesize'  => $old_filesize,
+    ];
+  }
+
+  /**
+   * AJAX handler to convert an image attachment and its generated sizes to WebP or AVIF.
+   *
+   * @return void
+   */
+  public function ajax_convert_image() {
+    if ( !REACGLibrary::verify_nonce() ) {
+      wp_send_json_error([ 'message' => __('Invalid nonce.', 'regallery') ], 403);
+    }
+
+    $attachment_id = isset($_POST['attachment_id']) ? (int) $_POST['attachment_id'] : 0;
+    if ( $attachment_id <= 0 || get_post_type($attachment_id) !== 'attachment' ) {
+      wp_send_json_error([ 'message' => __('Invalid attachment.', 'regallery') ], 400);
+    }
+
+    $is_video = wp_attachment_is('video', $attachment_id);
+    $target_image_id = $attachment_id;
+
     if ( $is_video ) {
+      $metadata = wp_get_attachment_metadata($attachment_id);
+      $cover_id = !empty($metadata['thumbnail_id']) ? (int) $metadata['thumbnail_id'] : 0;
+      if ( empty($cover_id) ) {
+        $cover_id = (int) get_post_thumbnail_id($attachment_id);
+      }
+      if ( empty($cover_id) || !wp_attachment_is_image($cover_id) ) {
+        wp_send_json_error([ 'message' => __('Video does not have a valid cover image to convert.', 'regallery') ], 400);
+      }
+      $target_image_id = $cover_id;
+    } elseif ( !wp_attachment_is_image($attachment_id) ) {
+      wp_send_json_error([ 'message' => __('Invalid image attachment.', 'regallery') ], 400);
+    }
+
+    if ( !current_user_can('edit_post', $attachment_id) || !current_user_can('edit_post', $target_image_id) || !current_user_can('upload_files') ) {
+      wp_send_json_error([ 'message' => __('You are not allowed to edit this image.', 'regallery') ], 403);
+    }
+
+    $target_format = isset($_POST['target_format']) ? strtolower(sanitize_text_field(wp_unslash($_POST['target_format']))) : '';
+    $allowed_formats = [
+      'webp' => 'image/webp',
+      'avif' => 'image/avif',
+    ];
+
+    if ( !isset($allowed_formats[$target_format]) ) {
+      wp_send_json_error([ 'message' => __('Invalid target image format.', 'regallery') ], 400);
+    }
+
+    $target_mime = $allowed_formats[$target_format];
+    if ( !function_exists('wp_image_editor_supports') || !wp_image_editor_supports([ 'mime_type' => $target_mime ]) ) {
+      wp_send_json_error([ 'message' => __('The selected image format is not supported by your server.', 'regallery') ], 400);
+    }
+
+    $delete_original = !empty($_POST['delete_original']) && $_POST['delete_original'] !== 'false' && $_POST['delete_original'] !== '0';
+
+    $result = $this->convert_single_image_attachment($target_image_id, $target_format, $target_mime, $delete_original);
+    if ( is_wp_error($result) ) {
+      $err_data = $result->get_error_data();
+      $status = is_array($err_data) && !empty($err_data['status']) ? (int) $err_data['status'] : 500;
+      wp_send_json_error([ 'message' => $result->get_error_message() ], $status);
+    }
+
+    if ( $is_video && empty($result['skipped']) ) {
       clean_post_cache($attachment_id);
       $video_meta = wp_get_attachment_metadata($attachment_id);
       if ( !is_array($video_meta) ) {
@@ -1679,30 +1735,55 @@ class REACG_Gallery {
       wp_update_attachment_metadata($attachment_id, $video_meta);
     }
 
-    $thumbnail_url = wp_get_attachment_image_url($target_image_id, 'thumbnail');
-    if ( empty($thumbnail_url) ) {
-      $thumbnail_url = wp_get_attachment_url($target_image_id);
+    $hover_image_id = (int) get_post_meta($attachment_id, 'hover_image_id', TRUE);
+    $hover_image_url = '';
+    $hover_image_format = '';
+    $hover_converted = FALSE;
+    if ( $hover_image_id > 0 && $hover_image_id !== $target_image_id && wp_attachment_is_image($hover_image_id) && current_user_can('edit_post', $hover_image_id) ) {
+      $hover_result = $this->convert_single_image_attachment($hover_image_id, $target_format, $target_mime, $delete_original);
+      if ( !is_wp_error($hover_result) ) {
+        $hover_converted = empty($hover_result['skipped']);
+        $hover_medium_url = wp_get_attachment_image_url($hover_image_id, 'medium');
+        $hover_image_url = $hover_medium_url ? $hover_medium_url : $hover_result['url'];
+        $hover_image_format = $target_format;
+      }
+    }
+
+    $was_skipped = !empty($result['skipped']) && !$hover_converted;
+    if ( !empty($result['skipped']) && $hover_converted ) {
+      /* translators: %s: image format name (e.g. WEBP, AVIF) */
+      $message = sprintf(__('Hover image converted to %s.', 'regallery'), strtoupper($target_format));
+    } elseif ( !empty($result['skipped']) ) {
+      /* translators: %s: image format name (e.g. WEBP, AVIF) */
+      $message = sprintf(
+        $is_video ? __('Video cover is already in %s format.', 'regallery') : __('Already in %s format.', 'regallery'),
+        strtoupper($target_format)
+      );
+    } else {
+      /* translators: %s: image format name (e.g. WEBP, AVIF) */
+      $message = sprintf(
+        $is_video ? __('Video cover converted to %s.', 'regallery') : __('Converted to %s.', 'regallery'),
+        strtoupper($target_format)
+      );
     }
 
     wp_send_json_success([
-      'skipped'                   => FALSE,
+      'skipped'                   => $was_skipped,
       'attachment_id'             => $attachment_id,
       'cover_id'                  => $is_video ? $target_image_id : 0,
       'is_video'                  => $is_video,
-      'filename'                  => wp_basename($final_attached_file),
-      'url'                       => wp_get_attachment_url($target_image_id),
-      'thumbnail_url'             => $thumbnail_url,
+      'hover_image_url'           => $hover_image_url,
+      'hover_image_format'        => $hover_image_format,
+      'filename'                  => $result['filename'],
+      'url'                       => $result['url'],
+      'thumbnail_url'             => $result['thumbnail_url'],
       'mime'                      => $target_mime,
       'format'                    => strtoupper($target_format),
-      'filesize'                  => $new_filesize,
-      'filesizeHumanReadable'     => size_format($new_filesize),
-      'old_filesize'              => $old_filesize,
-      'old_filesizeHumanReadable' => $old_filesize > 0 ? size_format($old_filesize) : '',
-      /* translators: %s: image format name (e.g. WEBP, AVIF) */
-      'message'                   => sprintf(
-        $is_video ? __('Video cover converted to %s.', 'regallery') : __('Converted to %s.', 'regallery'),
-        strtoupper($target_format)
-      ),
+      'filesize'                  => $result['filesize'],
+      'filesizeHumanReadable'     => size_format($result['filesize']),
+      'old_filesize'              => $result['old_filesize'],
+      'old_filesizeHumanReadable' => $result['old_filesize'] > 0 ? size_format($result['old_filesize']) : '',
+      'message'                   => $message,
     ]);
   }
 
@@ -2561,6 +2642,16 @@ class REACG_Gallery {
       // Get the post featured image alt as image alt.
       $data['alt'] = html_entity_decode($this->get_the_alt($post_thumbnail_id));
       $data['crop_position'] = $this->get_crop_position($post_thumbnail_id);
+      $data['hover_image'] = $this->get_hover_image_data($post_thumbnail_id);
+      if ( empty($data['hover_image']) && $matches[1] === 'product' ) {
+        $product_gallery = get_post_meta($id, '_product_image_gallery', TRUE);
+        if ( !empty($product_gallery) ) {
+          $gallery_ids = array_filter(array_map('intval', explode(',', $product_gallery)));
+          if ( !empty($gallery_ids[0]) && wp_attachment_is_image($gallery_ids[0]) ) {
+            $data['hover_image'] = $this->get_image_urls($gallery_ids[0]);
+          }
+        }
+      }
       $data['categories'] = $this->get_item_categories($id, $matches[1]);
       $data['category'] = !empty($data['categories']) ? implode(', ', array_column($data['categories'], 'name')) : '';
 
@@ -2605,6 +2696,7 @@ class REACG_Gallery {
       // The crop position belongs to the video, while its thumbnail remains
       // independently editable as a media image.
       $data['crop_position'] = $this->get_crop_position($id);
+      $data['hover_image'] = $this->get_hover_image_data($id);
     }
     else {
       $data = $this->get_image_urls($id);
@@ -2618,6 +2710,7 @@ class REACG_Gallery {
       $data['alt'] = html_entity_decode($this->get_the_alt($id));
       $data['title'] = html_entity_decode(get_the_title($id));
       $data['crop_position'] = $this->get_crop_position($id);
+      $data['hover_image'] = $this->get_hover_image_data($id);
     }
 
     $data['categories'] = $this->get_item_categories($id, $data['type']);
@@ -2653,6 +2746,25 @@ class REACG_Gallery {
    */
   private function get_crop_position($attachment_id) {
     return $this->sanitize_crop_position(get_post_meta((int) $attachment_id, 'crop_position', TRUE));
+  }
+
+  /**
+   * Get an attachment's hover image URLs if configured.
+   *
+   * @param int $attachment_id Attachment ID.
+   * @return array|null
+   */
+  private function get_hover_image_data($attachment_id) {
+    $hover_image_id = (int) get_post_meta((int) $attachment_id, 'hover_image_id', TRUE);
+    if ( $hover_image_id > 0 && wp_attachment_is_image($hover_image_id) ) {
+      $hover_urls = $this->get_image_urls($hover_image_id);
+      if ( $hover_urls ) {
+        $hover_urls['id'] = $hover_image_id;
+        return $hover_urls;
+      }
+    }
+
+    return NULL;
   }
 
   /**
