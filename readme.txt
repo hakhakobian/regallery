@@ -5,7 +5,7 @@ Tags: gallery, photo gallery, image gallery, wordpress gallery plugin, responsiv
 Requires at least: 5.0
 Tested up to: 7.2
 Requires PHP: 7.0
-Stable tag: 1.20.26
+Stable tag: 1.20.27
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -213,12 +213,18 @@ Customize your website easily! Just upload images with the standard WordPress me
 
 
 == Upgrade Notice ==
-* 1.20.26: Added description display and above/below positioning options across multiple gallery layouts. Enjoy free functionality and add your suggestions via WP forum.
+* 1.20.27: Added Hover Image support. Enjoy free functionality and add your suggestions via WP forum.
 
 
 == Changelog ==
 
 For a detailed changelog and release history, visit [Re Gallery Changelog](https://regallery.team/changelog).
+
+= 1.20.27 =
+= Updated: 08.12.2026 =
+* **Added:** Hover Image support in the attachment edit modal to assign a second image per item.
+* **Added:** New hover effect options: Image Slide, Image Fade, Image Overlap, and Image Flip.
+* **Added:** Lookbook Slide and Day to Night templates.
 
 = 1.20.26 =
 = Updated: 01.12.2026 =
