@@ -761,3 +761,2643 @@ msgstr ""
 #: includes/posts.php:346
 msgid "No items found."
 msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "&rdquo; with images will replace the current media items in this gallery. Your existing files will remain in the Media Library."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Activate a search field that allows users to find gallery items by matching keywords in the title, description, alt text, or caption."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Active background color"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Active button color"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Active dot color"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Active text color"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Alignement"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Alignment"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "All button text"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Animation"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Animation speed"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Appearance"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Applies a non-destructive watermark overlay. The original image remains unchanged."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Arrows color"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Arrows size (px)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Aspect ratio"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Auto"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Auto height"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Auto: Buttons on desktop and dropdown on mobile."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Autoplay"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Autoplay speed"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Available images are automatically divided between rows, and adjacent rows scroll in opposite directions."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Background color"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Border"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Border (px)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Border color"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Border radius"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Border radius (%)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Border radius (px)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Bottom"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Browse Templates"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Button CSS class"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Button border color"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Button border radius"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Button border size"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Button color"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Button text"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Button text color"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Button text size"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Buttons"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Buttons: Pill buttons always visible."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Center"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Choose from 70+ ready-made gallery designs."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Choose how images fit their thumbnail box: Cover crops to fill the box (crop position can be changed for each image separately or in bulk during image edit), Auto height keeps original proportions by adjusting height, and Contain fits the entire image inside the box without cropping."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Choose how the slider height is determined: Fixed (exact height in px), Auto height (adapts to active image proportions), Aspect ratio (keeps a consistent ratio), or Full screen (fills the browser window height)."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Choose how thumbnails are sized. Enable “Fill Container” to let thumbnails scale automatically to fill the available space using Image aspect ratio and Columns. Disable to set fixed Image width and height manually (container may not always be filled)."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Choose where the watermark will be placed."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Click action"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Color"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Columns"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Contain"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Container padding (px)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Content"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Content full width"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Corner radius (px)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Counter"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Cover"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Coverflow supports only 3 or 4 visible images."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Disable right-click context menu on the gallery to prevent users from downloading or copying images."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Display a sorting dropdown control with the gallery so visitors can dynamically sort images."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Display category filter buttons or a dropdown with the gallery so visitors can filter images by category."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Distance (px)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Dots gap (px)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Dots position"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Dots size (px)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Download button"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Dropdown"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Dropdown: Dropdown menu list."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Empty gallery text"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Enable"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Enable category"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Enable search"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Enable sorting"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Enable this to display the cover image for video items, otherwise the video will be shown."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Enable this to invert the text color dynamically, ensuring it stays visible against any background."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Equal height"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Equal width"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Fill container"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Filter type"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Font family"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Font size"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Font size (px)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Full cover image"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Full screen mode stretches across the full browser window width (100vw) on published pages. In this edit screen, it is scaled to fit the preview container."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Full width"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Fullscreen button"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Gallery"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Gallery Layout Settings"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Gap (px)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Height"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Height (px)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Height mode"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Horizontal spacing"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Hover effect"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Image URL"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Image aspect ratio"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Image fit"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Image height"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Image position"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Image width"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Import this template along with its demo images into your gallery."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Importing &ldquo;"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Importing this template adds the layout only. Demo images won’t be imported. Add your own images to see the gallery."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Inactive background color"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Inactive button color"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Inactive dots color"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Inactive text color"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Invert color"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Items per page"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Layout mode"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Left"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Lightbox"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Loaded effect"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Loop"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Max rows count"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "More"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Multiple CSS class names should be separated with spaces."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Navigation"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Navigation type"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "No templates"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Open in new tab"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Opening animation"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Order direction"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Overlay text background"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Padding"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Padding (px)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Pause on hover"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Per slide offset %"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Placeholder text"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Play / Pause button"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Position"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Protection"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Provide the absolute URL of the image you would like to use as watermark."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Radius (%)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Replace existing media?"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Reset"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Reset options"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Right"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Right-Click Protection"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Rotate"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Row height"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Rows"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Save options"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Scroll by images count"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Scroll direction"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Scroll speed"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Scrolls by visible images when enabled, otherwise by one."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Search by title"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Set a background color for text displayed on the image."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Set the proportional aspect ratio (e.g. 16:9 widescreen, 4:3 landscape, or 1:1 square) for the slider container."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Set the scrolling direction of the first row. Each additional row automatically moves in the opposite direction of the previous row."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Sets the maximum media width used by the scroller layout."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Sets the maximum row height for scroller items."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Shadow"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Share button"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Show \"All\" button"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Show Play / Pause button"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Show all items"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Show button"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Show caption"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Show control buttons"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Show description"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Show item count"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Show title"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Show video controls"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Show video cover"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Shows poster image with play icon for videos."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Size (%)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Slides scale %"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Source"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Space between"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Spacing (px)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Stretch captions across the full width or match the width of the active image."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Stretch the text container across the full lightbox width or match the current image width."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Template Library"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Text background"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Text color"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "The Caption must be set by editing each image from \"Media\" section."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "The Description must be set by editing each image from \"Media\" section."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "The Title must be set by editing each image from \"Media\" section."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "The animation effect used to display the media, once it has loaded."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "To enable Lightbox, change the"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Top"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Transparency (%)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Type"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "URL source"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Vertical alignment"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Vertical spacing"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "View Demo"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "View Video"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Visibility"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "When enabled, all items will be displayed at once. Disable this option to specify how many items should be shown."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Width"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Width (%)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Width (px)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "YouTube video player"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Zoom button"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "from"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Gap"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Caption"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Description"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Embed Video"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "YouTube or Vimeo URL"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Fetch Video"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Paste a YouTube or Vimeo video URL to preview and add it to your gallery."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Please enter a valid YouTube or Vimeo URL."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Unable to fetch video details. Please check the URL and try again."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Above"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Access Control"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Add to Cart"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Always Show"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Arrows"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Arrows and Dots"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Author"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Below"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Blur"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Bottom Center"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Bottom Left"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Bottom Right"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Boxed"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Button"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Category"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Circle"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Classic (3:2)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Classic Portrait (2:3)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Container"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Controls"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Date Created"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Default"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Dots"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Drop"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "End"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Fade"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Fade In"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Fixed"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Flash"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Flip"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Fly"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Full screen"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Gray Scale"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Image Alt"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Image Caption"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Image Description"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Image EXIF"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Image Fade"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Image Flip"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Image Overlap"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Image Slide"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Image Title"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Inside"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Item Alt"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Item Caption"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Item Description"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Item Title"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Item URL"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Items"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Landscape (4:3)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Landscape Portrait (3:4)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Layout Settings"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Link source"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Listed"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Load More"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Middle Center"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Middle Left"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Middle Right"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "None"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Open Lightbox"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Open Link"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Open link in new tab"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Outside"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Overlay"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Overlay Cart Icon"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Overlay Fullscreen Icon"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Overlay Plus Icon"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Overlay Zoom Icon"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Paged"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Pagination"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Product Price"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Push"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Scale Up"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Scroll Load"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Sepia"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Shine"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Show on Hover"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Slide"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Slide Down"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Slide Horizontal"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Slide Left"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Slide Right"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Slide Up"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Slide Vertical"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Soft Light"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Sorting and filtering"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Square (1:1)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Staggered"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Start"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Swing Down"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Thumbnails"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Top Center"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Top Left"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Top Right"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Typography"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Watermark"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Widescreen (16:9)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Widescreen Portrait (9:16)"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Zoom"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Zoom In"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Zoom Out"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Open Lightbox:"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Clicking an image opens a lightbox. You can adjust settings in the \"Lightbox\" tab."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Open Link:"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Clicking an image redirects to a specified URL. The URL must be set by editing each image from \"Media\" section."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "My templates"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "My Templates"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Free"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Portfolio"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Business"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Shop"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Social"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Filter by layouts"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Pre-Designed Templates"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Look for a quick way to transform your gallery in seconds with our Pre-Designed Templates!"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Transparent"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Oops! Something went wrong. Just ping us, our support team is available 24/7 and happy to help."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Contact Us"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Success!"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "SUBMITTING..."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "UPGRADE"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Upgrade Now"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Unlock PRO features"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Get all PRO features for"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "less than $2.50/month"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Pre-Built Templates &amp; Template Library"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "AI Automation for Text &amp; Metadata"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Advanced Lightbox Options"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "eCommerce &amp; Mixed Galleries"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Branding, Watermarks &amp; White Labeling"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Advanced Customization &amp; Premium Support"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "View a Demo"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Compare PRO Features"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Upgrade"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Need Help?"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "We’re here 24/7. Reach out to us and we’ll get back to you promptly."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "See all Features"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "CONTACT US"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Need a little help?"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "If things feel unclear, no worries, our team is here to guide you step by step."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Use code"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "to"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "get 60% off"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Re Gallery Pro - for a limited time only!"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Unlock this PRO layout"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Get this layout and all PRO features for"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "No credit card required"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Try all PRO features risk-free for"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Enter your email to get started"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "youremail@domain.com"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Start Free Trial"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "with a"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "free trial"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Get full access to all PRO features."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "START FREE TRIAL"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Get this layout and all PRO features."
+msgstr ""
+
+#: regallery
+msgid "Gallery Settings"
+msgstr ""
+
+#: regallery
+msgid "Gallery ID"
+msgstr ""
+
+#: regallery
+msgid "Display responsive photo galleries."
+msgstr ""
+
+#: regallery
+msgid "Gallery settings and media are configured in the floating options panel.<br><br>Click on the gallery or placeholder in the canvas to edit.<br><br>Manage all galleries in %1$sDashboard%2$s."
+msgstr ""
+
+#: regallery
+msgid "No gallery selected yet. Select an existing gallery or create a new one."
+msgstr ""
+
+#: regallery
+msgid "Select or Create Gallery"
+msgstr ""
+
+#: regallery
+msgid "+ New"
+msgstr ""
+
+#: regallery
+msgid "Create New Gallery"
+msgstr ""
+
+#: regallery
+msgid "Enter gallery title..."
+msgstr ""
+
+#: regallery
+msgid "Create"
+msgstr ""
+
+#: regallery
+msgid "Close"
+msgstr ""
+
+#: regallery
+msgid "Drag to move panel"
+msgstr ""
+
+#: regallery
+msgid "Unable to create gallery."
+msgstr ""
+
+#: regallery
+msgid "No gallery selected. Choose an existing gallery above or click %1$s+ New%2$s to create one."
+msgstr ""
+
+#: regallery
+msgid "Saving..."
+msgstr ""
+
+#: regallery
+msgid "Saved"
+msgstr ""
+
+#: regallery
+msgid "Selected gallery:"
+msgstr ""
+
+#: regallery
+msgid "No gallery selected"
+msgstr ""
+
+#: regallery
+msgid "Loading gallery preview..."
+msgstr ""
+
+#: regallery
+msgid "Unable to load gallery preview. Please try again."
+msgstr ""
+
+#: regallery
+msgid "You do not have permission to preview this gallery."
+msgstr ""
+
+#: regallery
+msgid "Enter gallery title"
+msgstr ""
+
+#: regallery
+msgid "Edit Gallery in Modal"
+msgstr ""
+
+#: regallery
+msgid "Left top"
+msgstr ""
+
+#: regallery
+msgid "Center top"
+msgstr ""
+
+#: regallery
+msgid "Right top"
+msgstr ""
+
+#: regallery
+msgid "Left center"
+msgstr ""
+
+#: regallery
+msgid "Center center"
+msgstr ""
+
+#: regallery
+msgid "Right center"
+msgstr ""
+
+#: regallery
+msgid "Left bottom"
+msgstr ""
+
+#: regallery
+msgid "Center bottom"
+msgstr ""
+
+#: regallery
+msgid "Right bottom"
+msgstr ""
+
+#: regallery
+msgid "Invalid media item."
+msgstr ""
+
+#: regallery
+msgid "Invalid media URL."
+msgstr ""
+
+#: regallery
+msgid "Downloaded file is empty."
+msgstr ""
+
+#: regallery
+msgid "Invalid file name."
+msgstr ""
+
+#: regallery
+msgid "Unsupported media file type."
+msgstr ""
+
+#: regallery
+msgid "WebP conversion is disabled because neither the PHP Imagick nor GD extension is installed on your server."
+msgstr ""
+
+#: regallery
+msgid "Enable the \"imagick\" or \"gd\" PHP extension (with WebP support) in your php.ini file or hosting control panel."
+msgstr ""
+
+#: regallery
+msgid "WebP conversion is disabled because your server’s ImageMagick and GD libraries were compiled without WebP support."
+msgstr ""
+
+#: regallery
+msgid "Ask your hosting provider or server administrator to enable libwebp support in ImageMagick or PHP GD."
+msgstr ""
+
+#: regallery
+msgid "WebP conversion is disabled because your PHP GD extension was compiled without WebP support and the Imagick extension is not enabled."
+msgstr ""
+
+#: regallery
+msgid "Enable the PHP \"imagick\" extension, or enable WebP support (--with-webp) for the \"gd\" extension in your php.ini / hosting control panel."
+msgstr ""
+
+#: regallery
+msgid "AVIF conversion is disabled because neither the PHP Imagick nor GD extension is installed on your server."
+msgstr ""
+
+#: regallery
+msgid "Enable the \"imagick\" or \"gd\" PHP extension (with AVIF support) in your php.ini file or hosting control panel."
+msgstr ""
+
+#: regallery
+msgid "AVIF conversion is disabled because PHP GD requires PHP 8.1+ for AVIF support and the Imagick extension is not enabled."
+msgstr ""
+
+#: regallery
+msgid "Upgrade to PHP 8.1+ with GD AVIF support, or enable the PHP \"imagick\" extension compiled with libavif/libheif."
+msgstr ""
+
+#: regallery
+msgid "AVIF conversion is disabled because your server’s ImageMagick and GD libraries were compiled without AVIF support."
+msgstr ""
+
+#: regallery
+msgid "Ask your hosting provider or server administrator to enable libavif/libheif in ImageMagick or AVIF support (--with-avif) in PHP GD."
+msgstr ""
+
+#: regallery
+msgid "AVIF conversion is disabled because your PHP GD extension was compiled without AVIF support and the Imagick extension is not enabled."
+msgstr ""
+
+#: regallery
+msgid "Enable the PHP \"imagick\" extension (with libavif), or enable AVIF support (--with-avif) for PHP \"gd\" in your php.ini / hosting control panel."
+msgstr ""
+
+#: regallery
+msgid "Unable to load the Divi preview handler."
+msgstr ""
+
+#: regallery
+msgid "View more"
+msgstr ""
+
+#: regallery
+msgid "Filename"
+msgstr ""
+
+#: regallery
+msgid "Dimensions"
+msgstr ""
+
+#: regallery
+msgid "File size"
+msgstr ""
+
+#: regallery
+msgid "Alt text"
+msgstr ""
+
+#: regallery
+msgid "Categories"
+msgstr ""
+
+#: regallery
+msgid "Search or add categories..."
+msgstr ""
+
+#: regallery
+msgid "Crop position"
+msgstr ""
+
+#: regallery
+msgid "Choose which part of the image or video cover remains visible when it is cropped to fit a gallery item."
+msgstr ""
+
+#: regallery
+msgid "Bulk Edit"
+msgstr ""
+
+#: regallery
+msgid "Selected (%s)"
+msgstr ""
+
+#: regallery
+msgid "Update Image"
+msgstr ""
+
+#: regallery
+msgid "Update Item"
+msgstr ""
+
+#: regallery
+msgid "Image updated successfully."
+msgstr ""
+
+#: regallery
+msgid "Select all"
+msgstr ""
+
+#: regallery
+msgid "Deselect all"
+msgstr ""
+
+#: regallery
+msgid "%s items selected"
+msgstr ""
+
+#: regallery
+msgid "Items updated successfully."
+msgstr ""
+
+#: regallery
+msgid "No changes to apply."
+msgstr ""
+
+#: regallery
+msgid "— Multiple Values —"
+msgstr ""
+
+#: regallery
+msgid "— Empty —"
+msgstr ""
+
+#: regallery
+msgid "— Will be cleared —"
+msgstr ""
+
+#: regallery
+msgid "Clear"
+msgstr ""
+
+#: regallery
+msgid "Undo"
+msgstr ""
+
+#: regallery
+msgid "Add"
+msgstr ""
+
+#: regallery
+msgid "Replace"
+msgstr ""
+
+#: regallery
+msgid "Select categories to remove..."
+msgstr ""
+
+#: regallery
+msgid "Generate with AI"
+msgstr ""
+
+#: regallery
+msgid "Generating content..."
+msgstr ""
+
+#: regallery
+msgid "Updating items..."
+msgstr ""
+
+#: regallery
+msgid "Only empty fields"
+msgstr ""
+
+#: regallery
+msgid "Replace existing content"
+msgstr ""
+
+#: regallery
+msgid "Overwrite existing content?"
+msgstr ""
+
+#: regallery
+msgid "Choose what to generate for the gallery items"
+msgstr ""
+
+#: regallery
+msgid "AI Generate Content"
+msgstr ""
+
+#: regallery
+msgid "Processing"
+msgstr ""
+
+#: regallery
+msgid "Content generated successfully."
+msgstr ""
+
+#: regallery
+msgid "Nothing to generate for the items. All selected fields already contain content."
+msgstr ""
+
+#: regallery
+msgid "The content will be generated based on the image and will be automatically saved."
+msgstr ""
+
+#: regallery
+msgid "Unable to save image data."
+msgstr ""
+
+#: regallery
+msgid "Convert format"
+msgstr ""
+
+#: regallery
+msgid "Convert image, video cover and their generated sizes to a modern, lighter format."
+msgstr ""
+
+#: regallery
+msgid "Convert"
+msgstr ""
+
+#: regallery
+msgid "Converting..."
+msgstr ""
+
+#: regallery
+msgid "Delete old format files"
+msgstr ""
+
+#: regallery
+msgid "Converted to %s."
+msgstr ""
+
+#: regallery
+msgid "Already in %s format."
+msgstr ""
+
+#: regallery
+msgid "Video cover converted to %s."
+msgstr ""
+
+#: regallery
+msgid "Video cover is already in %s format."
+msgstr ""
+
+#: regallery
+msgid "Converted %1$s of %2$s images to %3$s."
+msgstr ""
+
+#: regallery
+msgid "All selected images are already in %s format."
+msgstr ""
+
+#: regallery
+msgid "Failed to convert image."
+msgstr ""
+
+#: regallery
+msgid "Not supported by server"
+msgstr ""
+
+#: regallery
+msgid "How to enable:"
+msgstr ""
+
+#: regallery
+msgid "current"
+msgstr ""
+
+#: regallery
+msgid "The description will be generated based on the image."
+msgstr ""
+
+#: regallery
+msgid "Generative AI Alt text"
+msgstr ""
+
+#: regallery
+msgid "Generated Alt text"
+msgstr ""
+
+#: regallery
+msgid "The alt text will be generated based on the image."
+msgstr ""
+
+#: regallery
+msgid "Provider"
+msgstr ""
+
+#: regallery
+msgid "Paste a YouTube or Vimeo video URL to preview and add it to the gallery."
+msgstr ""
+
+#: regallery
+msgid "That’s awesome! %s"
+msgstr ""
+
+#: regallery
+msgid "I'd like someone from the Re Gallery team to contact me"
+msgstr ""
+
+#: regallery
+msgid "Would you like to tell us more?"
+msgstr ""
+
+#: regallery
+msgid "What were you trying to accomplish? Was there a feature you expected, something that was confusing, or anything we could do better?"
+msgstr ""
+
+#: regallery
+msgid "View created gallery"
+msgstr ""
+
+#: regallery
+msgid "View created galleries"
+msgstr ""
+
+#: regallery
+msgid "Embedded Videos"
+msgstr ""
+
+#: regallery
+msgid "Please enter a valid HTTP or HTTPS URL."
+msgstr ""
+
+#: regallery
+msgid "Could not extract a YouTube video ID from this URL."
+msgstr ""
+
+#: regallery
+msgid "Could not extract a Vimeo video ID from this URL."
+msgstr ""
+
+#: regallery
+msgid "Only YouTube and Vimeo URLs are supported."
+msgstr ""
+
+#: regallery
+msgid "Invalid security token."
+msgstr ""
+
+#: regallery
+msgid "You do not have permission to add embedded videos."
+msgstr ""
+
+#: regallery
+msgid "Failed to save embedded video."
+msgstr ""
+
+#: regallery
+msgid "Embedded video not found."
+msgstr ""
+
+#: regallery
+msgid "Support"
+msgstr ""
+
+#: regallery
+msgid "Have a question or issue?"
+msgstr ""
+
+#: regallery
+msgid "Please post it on our support forum so we can help you faster."
+msgstr ""
+
+#: regallery
+msgid "We actively monitor and prioritize new questions to ensure quick responses."
+msgstr ""
+
+#: regallery
+msgid "Support Forum"
+msgstr ""
+
+#: regallery
+msgid "Gallery Categories"
+msgstr ""
+
+#: regallery
+msgid "Comma-separated category names for gallery filtering."
+msgstr ""
+
+#: regallery
+msgid "Controls which part of the image is retained when it is cropped to fit a gallery item."
+msgstr ""
+
+#: regallery
+msgid "Hover image ID"
+msgstr ""
+
+#: regallery
+msgid "Attachment ID of the second image shown on hover."
+msgstr ""
+
+#: regallery
+msgid "Invalid gallery."
+msgstr ""
+
+#: regallery
+msgid "Invalid template ID."
+msgstr ""
+
+#: regallery
+msgid "Failed to import template images."
+msgstr ""
+
+#: regallery
+msgid "You have no permission to use this template."
+msgstr ""
+
+#: regallery
+msgid "Failed to fetch template images."
+msgstr ""
+
+#: regallery
+msgid "Nonce verification failed!"
+msgstr ""
+
+#: regallery
+msgid "No gallery to duplicate has been provided!"
+msgstr ""
+
+#: regallery
+msgid "You are not allowed to duplicate this gallery."
+msgstr ""
+
+#: regallery
+msgid "Invalid video attachment."
+msgstr ""
+
+#: regallery
+msgid "You are not allowed to upload video covers."
+msgstr ""
+
+#: regallery
+msgid "No cover image was uploaded."
+msgstr ""
+
+#: regallery
+msgid "Image file does not exist on the server."
+msgstr ""
+
+#: regallery
+msgid "Invalid nonce."
+msgstr ""
+
+#: regallery
+msgid "Invalid attachment."
+msgstr ""
+
+#: regallery
+msgid "Video does not have a valid cover image to convert."
+msgstr ""
+
+#: regallery
+msgid "Invalid image attachment."
+msgstr ""
+
+#: regallery
+msgid "You are not allowed to edit this image."
+msgstr ""
+
+#: regallery
+msgid "Invalid target image format."
+msgstr ""
+
+#: regallery
+msgid "The selected image format is not supported by your server."
+msgstr ""
+
+#: regallery
+msgid "Hover image converted to %s."
+msgstr ""
+
+#: regallery
+msgid "Search Categories"
+msgstr ""
+
+#: regallery
+msgid "All Categories"
+msgstr ""
+
+#: regallery
+msgid "Parent Category"
+msgstr ""
+
+#: regallery
+msgid "Parent Category:"
+msgstr ""
+
+#: regallery
+msgid "Edit Category"
+msgstr ""
+
+#: regallery
+msgid "Update Category"
+msgstr ""
+
+#: regallery
+msgid "Add New Category"
+msgstr ""
+
+#: regallery
+msgid "New Category Name"
+msgstr ""
+
+#: regallery
+msgid "No categories found."
+msgstr ""
+
+#: regallery
+msgid "← Back to Categories"
+msgstr ""
+
+#: regallery
+msgid "Invalid nonce"
+msgstr ""
+
+#: regallery
+msgid "Permission denied"
+msgstr ""
+
+#: regallery
+msgid "Category name cannot be empty"
+msgstr ""
+
+#: regallery
+msgid "Main features"
+msgstr ""
+
+#: regallery
+msgid "Why upgrade"
+msgstr ""
+
+#: regallery
+msgid "Gallery layouts"
+msgstr ""
+
+#: regallery
+msgid "Re Gallery is a fast, responsive, and SEO-friendly photo gallery plugin with built-in AI tools."
+msgstr ""
+
+#: regallery
+msgid "From this screen, you can manage gallery media, configure layout and design settings, and generate image SEO metadata in minutes."
+msgstr ""
+
+#: regallery
+msgid "Media:"
+msgstr ""
+
+#: regallery
+msgid "Upload images, upload video, or add products, pages, posts. Drag and drop items to reorder them, edit titles, captions, and alt texts, or use the built-in AI generator."
+msgstr ""
+
+#: regallery
+msgid "Settings & Templates:"
+msgstr ""
+
+#: regallery
+msgid "Choose from 11 gallery layouts (Mosaic, Masonry, Grid, Carousel, Slider, and more) or pick a pre-made design from the Template Library. The live preview updates as you adjust settings."
+msgstr ""
+
+#: regallery
+msgid "Publishing:"
+msgstr ""
+
+#: regallery
+msgid "Once saved, easily embed your gallery into any page or post using your preferred page builder or the gallery shortcode."
+msgstr ""
+
+#: regallery
+msgid "Overview"
+msgstr ""
+
+#: regallery
+msgid "You can display your gallery on any page or post using one of the following methods:"
+msgstr ""
+
+#: regallery
+msgid "Page Builders & Block Editor"
+msgstr ""
+
+#: regallery
+msgid "Watch video tutorial"
+msgstr ""
+
+#: regallery
+msgid "Or just paste the shortcode into any builder widget:"
+msgstr ""
+
+#: regallery
+msgid "For theme template files, use the PHP code:"
+msgstr ""
+
+#: regallery
+msgid "Publishing"
+msgstr ""
+
+#: regallery
+msgid "For more information:"
+msgstr ""
+
+#: regallery
+msgid "Documentation"
+msgstr ""
+
+#: regallery
+msgid "Video Tutorials"
+msgstr ""
+
+#: regallery
+msgid "WordPress Support Forum"
+msgstr ""
+
+#: regallery
+msgid "Leave a Review"
+msgstr ""
+
+#: regallery
+msgid "Responsive & Mobile-Optimized Galleries"
+msgstr ""
+
+#: regallery
+msgid "Multiple Gallery Layouts"
+msgstr ""
+
+#: regallery
+msgid "Live Preview Builder"
+msgstr ""
+
+#: regallery
+msgid "Lightbox Viewing Experience"
+msgstr ""
+
+#: regallery
+msgid "SEO-Friendly & Performance-Focused"
+msgstr ""
+
+#: regallery
+msgid "Drag-and-Drop Simplicity"
+msgstr ""
+
+#: regallery
+msgid "Main Features & Solutions"
+msgstr ""
+
+#: regallery
+msgid "Create demo gallery"
+msgstr ""
+
+#: regallery
+msgid "Pre-Built Templates & Template Library"
+msgstr ""
+
+#: regallery
+msgid "AI Automation for Text & Metadata"
+msgstr ""
+
+#: regallery
+msgid "eCommerce & Mixed Galleries"
+msgstr ""
+
+#: regallery
+msgid "Branding, Watermarks & White Labeling"
+msgstr ""
+
+#: regallery
+msgid "Advanced Customization & Premium Support"
+msgstr ""
+
+#: regallery
+msgid "Why upgrade to %s Pro?"
+msgstr ""
+
+#: regallery
+msgid "Selected source is not available on this site."
+msgstr ""
+
+#: regallery
+msgid "Imported Gallery"
+msgstr ""
+
+#: regallery
+msgid "Gallery updated successfully."
+msgstr ""
+
+#: regallery
+msgid "Gallery imported successfully."
+msgstr ""
+
+#: regallery
+msgid "Imported image"
+msgstr ""
+
+#: regallery
+msgid "Failed to create Re Gallery post."
+msgstr ""
+
+#: regallery
+msgid "Failed to update Re Gallery post."
+msgstr ""
+
+#: regallery
+msgid "Migration source is not supported."
+msgstr ""
+
+#: regallery
+msgid "10Web Photo Gallery"
+msgstr ""
+
+#: regallery
+msgid "10Web Photo Gallery tables were not found."
+msgstr ""
+
+#: regallery
+msgid "Invalid 10Web gallery."
+msgstr ""
+
+#: regallery
+msgid "10Web gallery not found."
+msgstr ""
+
+#: regallery
+msgid "Imported 10Web Gallery"
+msgstr ""
+
+#: regallery
+msgid "Invalid 10Web gallery identifier."
+msgstr ""
+
+#: regallery
+msgid "(Shortcode #%d)"
+msgstr ""
+
+#: regallery
+msgid "Imported 10Web image"
+msgstr ""
+
+#: regallery
+msgid "Invalid Envira gallery."
+msgstr ""
+
+#: regallery
+msgid "Imported Envira Gallery"
+msgstr ""
+
+#: regallery
+msgid "Invalid FooGallery gallery."
+msgstr ""
+
+#: regallery
+msgid "Imported FooGallery"
+msgstr ""
+
+#: regallery
+msgid "Gutenberg Gallery"
+msgstr ""
+
+#: regallery
+msgid "Invalid Gutenberg gallery identifier."
+msgstr ""
+
+#: regallery
+msgid "Gutenberg source post not found."
+msgstr ""
+
+#: regallery
+msgid "Gutenberg gallery shortcode not found."
+msgstr ""
+
+#: regallery
+msgid "Imported Gutenberg Gallery"
+msgstr ""
+
+#: regallery
+msgid "Gutenberg gallery block not found."
+msgstr ""
+
+#: regallery
+msgid "Source post not found for Gutenberg gallery."
+msgstr ""
+
+#: regallery
+msgid "Migrate Galleries"
+msgstr ""
+
+#: regallery
+msgid "Loading..."
+msgstr ""
+
+#: regallery
+msgid "Loading sources..."
+msgstr ""
+
+#: regallery
+msgid "Loading galleries..."
+msgstr ""
+
+#: regallery
+msgid "Importing galleries..."
+msgstr ""
+
+#: regallery
+msgid "Load galleries"
+msgstr ""
+
+#: regallery
+msgid "Import selected"
+msgstr ""
+
+#: regallery
+msgid "No galleries found."
+msgstr ""
+
+#: regallery
+msgid "Select source"
+msgstr ""
+
+#: regallery
+msgid "Select galleries to import."
+msgstr ""
+
+#: regallery
+msgid "Only not migrated galleries were selected. Select at least one gallery that has not been migrated yet, or confirm importing migrated galleries too."
+msgstr ""
+
+#: regallery
+msgid "Migration finished."
+msgstr ""
+
+#: regallery
+msgid "One or more selected galleries have already been migrated. Confirm to migrate them again, or cancel to migrate only galleries that have not been migrated yet."
+msgstr ""
+
+#: regallery
+msgid "Migration notice"
+msgstr ""
+
+#: regallery
+msgid "Migrate all selected"
+msgstr ""
+
+#: regallery
+msgid "Only not migrated"
+msgstr ""
+
+#: regallery
+msgid "Close dialog"
+msgstr ""
+
+#: regallery
+msgid "Not installed"
+msgstr ""
+
+#: regallery
+msgid "All sources"
+msgstr ""
+
+#: regallery
+msgid "Gallery title"
+msgstr ""
+
+#: regallery
+msgid "Status"
+msgstr ""
+
+#: regallery
+msgid "Replace shortcode"
+msgstr ""
+
+#: regallery
+msgid "Migrated"
+msgstr ""
+
+#: regallery
+msgid "Not migrated"
+msgstr ""
+
+#: regallery
+msgid "Replaced"
+msgstr ""
+
+#: regallery
+msgid "Not supported"
+msgstr ""
+
+#: regallery
+msgid "Replacing shortcodes..."
+msgstr ""
+
+#: regallery
+msgid "Galleries replaced successfully."
+msgstr ""
+
+#: regallery
+msgid "No matching galleries were found."
+msgstr ""
+
+#: regallery
+msgid "Confirm replacement"
+msgstr ""
+
+#: regallery
+msgid "Replace all matching galleries with the migrated gallery?"
+msgstr ""
+
+#: regallery
+msgid "Replace now"
+msgstr ""
+
+#: regallery
+msgid "items"
+msgstr ""
+
+#: regallery
+msgid "First page"
+msgstr ""
+
+#: regallery
+msgid "Previous page"
+msgstr ""
+
+#: regallery
+msgid "Next page"
+msgstr ""
+
+#: regallery
+msgid "Last page"
+msgstr ""
+
+#: regallery
+msgid "Current page"
+msgstr ""
+
+#: regallery
+msgid "of"
+msgstr ""
+
+#: regallery
+msgid "Something went wrong."
+msgstr ""
+
+#: regallery
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+#: regallery
+msgid "Universal Gallery Migration"
+msgstr ""
+
+#: regallery
+msgid "Filter by source"
+msgstr ""
+
+#: regallery
+msgid "Filter"
+msgstr ""
+
+#: regallery
+msgid "Replace gallery"
+msgstr ""
+
+#: regallery
+msgid "Migrate"
+msgstr ""
+
+#: regallery
+msgid "Only migrate not migrated"
+msgstr ""
+
+#: regallery
+msgid "Please provide gallery IDs to import."
+msgstr ""
+
+#: regallery
+msgid "Missing source or gallery IDs."
+msgstr ""
+
+#: regallery
+msgid "No migrated gallery was found for this source gallery."
+msgstr ""
+
+#: regallery
+msgid "Shortcode/block replacement is not supported for this source."
+msgstr ""
+
+#: regallery
+msgid "Permission denied."
+msgstr ""
+
+#: regallery
+msgid "Missing nonce."
+msgstr ""
+
+#: gallery.php
+msgid "URL"
+msgstr ""
+
+#: gallery.php
+msgid "Hover Image"
+msgstr ""
+
+#: gallery.php
+msgid "Optional second image shown on hover when a Second Image hover effect is selected."
+msgstr ""
+
+#: gallery.php
+msgid "Change"
+msgstr ""
+
+#: gallery.php
+msgid "Select Image"
+msgstr ""
+
+#: gallery.php
+msgid "Select Hover Image"
+msgstr ""
+
+#: gallery.php
+msgid "Use as Hover Image"
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "Try all PRO features risk-free for %d days."
+msgstr ""
+
+#: assets/js/wp-gallery.js
+msgid "with a %d-day free trial"
+msgstr ""

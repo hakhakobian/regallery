@@ -19,89 +19,89 @@ msgstr ""
 
 #: assets/js/wp-gallery/wp-gallery.70.fe24d916.chunk.js:1
 msgid "number"
-msgstr ""
+msgstr "liczba"
 
 #: builders/beaverbuilder/beaverbuilder.php:7
 msgid "General"
-msgstr ""
+msgstr "Ogólne"
 
 #: builders/beaverbuilder/beaverbuilder.php:13 builders/bricks/bricks.php:16
 #: builders/bricks/bricks.php:23 builders/wpbakery/wpbakery.php:27
 #: framework/REACGLibrary.php:178 framework/REACGLibrary.php:201
 msgid "Select gallery"
-msgstr ""
+msgstr "Wybierz galerię"
 
 #: builders/beaverbuilder/beaverbuilder.php:16 builders/bricks/bricks.php:25
 #: builders/divi/includes/REACGDiviModule.php:45
 #: builders/elementor/elementor.php:60 builders/wpbakery/wpbakery.php:31
 #, php-format
 msgid "Add/edit galleries %1$shere%2$s."
-msgstr ""
+msgstr "Dodaj lub edytuj galerie %1$stutaj%2$s."
 
 #: builders/beaverbuilder/beaverbuilder.php:30
 msgid "Media"
-msgstr ""
+msgstr "Media"
 
 #: builders/bricks/bricks.php:31 builders/divi/includes/REACGDiviModule.php:48
 #: builders/elementor/elementor.php:69
 msgid "Enable options section"
-msgstr ""
+msgstr "Włącz sekcję opcji"
 
 #: builders/bricks/bricks.php:34
 msgid "Visible only in editor mode."
-msgstr ""
+msgstr "Widoczne tylko w trybie edytora."
 
 #: builders/divi/includes/REACGDiviModule.php:52
 #: builders/elementor/elementor.php:73
 msgid "No"
-msgstr ""
+msgstr "Nie"
 
 #: builders/divi/includes/REACGDiviModule.php:53
 #: builders/elementor/elementor.php:72
 msgid "Yes"
-msgstr ""
+msgstr "Tak"
 
 #: builders/divi/includes/REACGDiviModule.php:58
 #: builders/elementor/elementor.php:75
 msgid "The options will be visible only in editor mode."
-msgstr ""
+msgstr "Opcje będą widoczne tylko w trybie edytora."
 
 #: builders/elementor/elementor.php:49
 msgid "Basic"
-msgstr ""
+msgstr "Podstawowe"
 
 #: framework/REACGLibrary.php:185 framework/REACGLibrary.php:204
 msgid "All Images"
-msgstr ""
+msgstr "Wszystkie obrazy"
 
 #: framework/REACGLibrary.php:193 framework/REACGLibrary.php:207
 #: includes/gallery.php:459 includes/gallery.php:1675 includes/posts.php:178
 msgid "(no title)"
-msgstr ""
+msgstr "(bez tytułu)"
 
 #: framework/REACGLibrary.php:226
 msgid "Missing gallery ID."
-msgstr ""
+msgstr "Brak identyfikatora galerii."
 
 #: framework/REACGLibrary.php:231
 msgid "There is no such a gallery."
-msgstr ""
+msgstr "Taka galeria nie istnieje."
 
 #: gallery.php:142 gallery.php:144
 msgid "Posts"
-msgstr ""
+msgstr "Wpisy"
 
 #: gallery.php:143 gallery.php:145
 msgid "Pages"
-msgstr ""
+msgstr "Strony"
 
 #: gallery.php:149 gallery.php:150
 msgid "WooCommerce Products"
-msgstr ""
+msgstr "Produkty WooCommerce"
 
 #: gallery.php:154
 msgid "Upgrade to Pro"
-msgstr ""
+msgstr "Przejdź na Pro"
 
 #: gallery.php:288
 msgid "Load more"
@@ -117,125 +117,125 @@ msgstr "Nie ma danych."
 
 #: gallery.php:320
 msgid "Insert"
-msgstr ""
+msgstr "Wstaw"
 
 #: gallery.php:321
 msgid "Update"
-msgstr ""
+msgstr "Aktualizuj"
 
 #: gallery.php:322
 msgid "Update video cover"
-msgstr ""
+msgstr "Aktualizuj okładkę wideo"
 
 #: gallery.php:323 includes/gallery.php:1612
 msgid "Edit"
-msgstr ""
+msgstr "Edytuj"
 
 #: gallery.php:324 includes/gallery.php:1611
 msgid "Edit video cover"
-msgstr ""
+msgstr "Edytuj okładkę wideo"
 
 #: gallery.php:325
 msgid "Choose images"
-msgstr ""
+msgstr "Wybierz obrazy"
 
 #: gallery.php:326
 msgid "Generate"
-msgstr ""
+msgstr "Generuj"
 
 #: gallery.php:327
 msgid "Regenerate"
-msgstr ""
+msgstr "Wygeneruj ponownie"
 
 #: gallery.php:328
 msgid "Proceed"
-msgstr ""
+msgstr "Kontynuuj"
 
 #: gallery.php:329
 msgid "Title is required. Make sure it accurately describes the image."
-msgstr ""
+msgstr "Tytuł jest wymagany. Upewnij się, że dokładnie opisuje obraz."
 
 #: gallery.php:330
 msgid "Additional Notes"
-msgstr ""
+msgstr "Dodatkowe uwagi"
 
 #: gallery.php:331
 msgid ""
 "You can add additional notes here to help generate a more accurate text."
-msgstr ""
+msgstr "Możesz dodać tutaj dodatkowe uwagi, aby pomóc wygenerować dokładniejszy tekst."
 
 #: gallery.php:332
 msgid "Generative AI Title"
-msgstr ""
+msgstr "Tytuł generowany przez AI"
 
 #: gallery.php:333
 msgid "Generated Title"
-msgstr ""
+msgstr "Wygenerowany tytuł"
 
 #: gallery.php:334
 msgid "The title will be generated based on the image."
-msgstr ""
+msgstr "Tytuł zostanie wygenerowany na podstawie obrazu."
 
 #: gallery.php:335
 msgid "Generative AI Caption"
-msgstr ""
+msgstr "Podpis generowany przez AI"
 
 #: gallery.php:336
 msgid "Generated Caption"
-msgstr ""
+msgstr "Wygenerowany podpis"
 
 #: gallery.php:337
 msgid "The caption will be generated based on the image."
-msgstr ""
+msgstr "Podpis zostanie wygenerowany na podstawie obrazu."
 
 #: gallery.php:338
 msgid ""
 "The text will be generated based on the image title. Please ensure that the "
 "title is not empty and accurately describes the image."
-msgstr ""
+msgstr "Tekst zostanie wygenerowany na podstawie tytułu obrazu. Upewnij się, że tytuł nie jest pusty i dokładnie opisuje obraz."
 
 #: gallery.php:339
 msgid "Generative AI Description"
-msgstr ""
+msgstr "Opis generowany przez AI"
 
 #: gallery.php:340
 msgid "Generated Description"
-msgstr ""
+msgstr "Wygenerowany opis"
 
 #: gallery.php:341
 msgid "Generative AI Alt"
-msgstr ""
+msgstr "Tekst alternatywny generowany przez AI"
 
 #: gallery.php:342
 msgid "Generated Alt"
-msgstr ""
+msgstr "Wygenerowany tekst alternatywny"
 
 #: gallery.php:343
 msgid ""
 "Use our built-in AI tools to instantly generate a Title, Caption, "
 "Description, and Alt text. Ideal for better SEO and accessibility."
-msgstr ""
+msgstr "Użyj naszych wbudowanych narzędzi AI, aby natychmiast wygenerować tytuł, podpis, opis i tekst alternatywny. Idealne dla lepszego SEO i dostępności."
 
 #: gallery.php:344
 msgid "Please enter license key."
-msgstr ""
+msgstr "Wprowadź klucz licencyjny."
 
 #: gallery.php:389
 msgid "Display images with various visual effects in responsive gallery."
-msgstr ""
+msgstr "Wyświetlaj obrazy z różnymi efektami wizualnymi w responsywnej galerii."
 
 #: gallery.php:390
 msgid "Create new gallery or select the existing one."
-msgstr ""
+msgstr "Utwórz nową galerię lub wybierz istniejącą."
 
 #: gallery.php:391
 msgid "Create new gallery"
-msgstr ""
+msgstr "Utwórz nową galerię"
 
 #: includes/admin-notices.php:42
 #, php-format
 msgid "That’s awesome!%s"
-msgstr ""
+msgstr "To świetnie!%s"
 
 #: includes/admin-notices.php:44
 #, php-format
@@ -244,521 +244,3161 @@ msgid ""
 "we’d really appreciate it if you could share your experience by leaving a "
 "quick review on WordPress.org.%3$sYour feedback helps us improve and helps "
 "others discover out plugin!"
-msgstr ""
+msgstr "Zauważyliśmy, że korzystasz z %1$s już od jakiegoś czasu.%2$sJeśli wtyczka Ci się podoba, będziemy bardzo wdzięczni za podzielenie się opinią i wystawienie krótkiej recenzji w serwisie WordPress.org.%3$sTwoja opinia pomaga nam się rozwijać i ułatwia innym odkrycie naszej wtyczki!"
 
 #: includes/admin-notices.php:50
 msgid "Yes, I’d love to!"
-msgstr ""
+msgstr "Tak, chętnie!"
 
 #: includes/admin-notices.php:59
 msgid "Maybe later"
-msgstr ""
+msgstr "Może później"
 
 #: includes/admin-notices.php:85
 msgid "Dismiss this notice."
-msgstr ""
+msgstr "Ukryj to powiadomienie."
 
 #: includes/deactivate.php:23
 msgid "It is hard to use"
-msgstr ""
+msgstr "Jest trudna w użyciu"
 
 #: includes/deactivate.php:24
 msgid "I didn't find the features I needed"
-msgstr ""
+msgstr "Nie znalazłem potrzebnych funkcji"
 
 #: includes/deactivate.php:25
 msgid "It's a temporary deactivation"
-msgstr ""
+msgstr "To tymczasowa dezaktywacja"
 
 #: includes/deactivate.php:26
 msgid "I'm open to a quick call to fix this together"
-msgstr ""
+msgstr "Jestem otwarty na krótką rozmowę, aby wspólnie to rozwiązać"
 
 #: includes/deactivate.php:34
 msgid "Quick feedback"
-msgstr ""
+msgstr "Szybka opinia"
 
 #: includes/deactivate.php:39
 msgid "We are sorry to see you go!"
-msgstr ""
+msgstr "Przykro nam, że odchodzisz!"
 
 #: includes/deactivate.php:40
 msgid ""
 "If you have a moment, please share your thoughts: it helps us improve and "
 "make things better for everyone."
-msgstr ""
+msgstr "Jeśli masz chwilę, podziel się swoimi uwagami: pomaga nam to ulepszać wtyczkę dla wszystkich użytkowników."
 
 #: includes/deactivate.php:58
 msgid "Please describe the deactivation reason:"
-msgstr ""
+msgstr "Opisz powód dezaktywacji:"
 
 #: includes/deactivate.php:65 includes/form.php:59 includes/gallery.php:1726
 msgid "Please enter your email"
-msgstr ""
+msgstr "Wpisz swój adres e-mail"
 
 #: includes/deactivate.php:70
 msgid "By submitting this form your email and website URL will be collected!"
-msgstr ""
+msgstr "Przesłanie tego formularza spowoduje zapisanie Twojego adresu e-mail oraz adresu URL witryny!"
 
 #: includes/deactivate.php:75
 msgid "Submit and Deactivate"
-msgstr ""
+msgstr "Wyślij i dezaktywuj"
 
 #: includes/deactivate.php:79
 msgid "Skip and Deactivate"
-msgstr ""
+msgstr "Pomiń i dezaktywuj"
 
 #: includes/deactivate.php:103
 msgid "Ask a question"
-msgstr ""
+msgstr "Zadaj pytanie"
 
 #: includes/deactivate.php:105
 msgid "Rate"
-msgstr ""
+msgstr "Oceń"
 
 #: includes/deactivate.php:123
 msgid "FAQ"
-msgstr ""
+msgstr "FAQ"
 
 #: includes/deactivate.php:124 includes/gallery.php:1165
 msgid "Help"
-msgstr ""
+msgstr "Pomoc"
 
 #: includes/demo.php:450
 msgid "There was a problem with creating the demo galleries!"
-msgstr ""
+msgstr "Wystąpił problem podczas tworzenia galerii demonstracyjnych!"
 
 #: includes/form.php:18
 msgid "Explore Re Gallery Pro with an Expert"
-msgstr ""
+msgstr "Poznaj Re Gallery Pro z ekspertem"
 
 #: includes/form.php:19
 msgid "Technical Question"
-msgstr ""
+msgstr "Pytanie techniczne"
 
 #: includes/form.php:20
 msgid "Plugin Demo"
-msgstr ""
+msgstr "Demo wtyczki"
 
 #: includes/form.php:21
 msgid "I have an issue"
-msgstr ""
+msgstr "Mam problem"
 
 #: includes/form.php:29 includes/gallery.php:234
 msgid "Talk to a Gallery Expert"
-msgstr ""
+msgstr "Porozmawiaj z ekspertem ds. galerii"
 
 #: includes/form.php:34
 msgid ""
 "Choose the reason for your call so we can prepare in advance and help you "
 "faster."
-msgstr ""
+msgstr "Wybierz powód rozmowy, abyśmy mogli wcześniej się przygotować i szybciej Ci pomóc."
 
 #: includes/form.php:52
 msgid "Please describe the issue:"
-msgstr ""
+msgstr "Opisz problem:"
 
 #: includes/form.php:66
 #, php-format
 msgid ""
 "I agree to the %1$sprivacy policy%2$s and allow Re Gallery to contact me "
 "regarding this request."
-msgstr ""
+msgstr "Akceptuję %1$spolitykę prywatności%2$s i wyrażam zgodę na kontakt ze strony Re Gallery w sprawie tego zgłoszenia."
 
 #: includes/form.php:72
 msgid "Schedule My Demo"
-msgstr ""
+msgstr "Zaplanuj moje demo"
 
 #: includes/form.php:76
 msgid "Cancel"
-msgstr ""
+msgstr "Anuluj"
 
 #: includes/gallery.php:118
 msgid ""
 "HEIC images cannot be uploaded because the Imagick PHP extension is not "
 "installed on this server. Please contact your hosting provider."
-msgstr ""
+msgstr "Obrazy HEIC nie mogą zostać przesłane, ponieważ rozszerzenie PHP Imagick nie jest zainstalowane na tym serwerze. Skontaktuj się z dostawcą hostingu."
 
 #: includes/gallery.php:123
 msgid ""
 "HEIC images are not supported by the server’s ImageMagick configuration. "
 "Please contact your hosting provider."
-msgstr ""
+msgstr "Obrazy HEIC nie są obsługiwane przez konfigurację ImageMagick na serwerze. Skontaktuj się z dostawcą hostingu."
 
 #: includes/gallery.php:187
 msgid "Action URL"
-msgstr ""
+msgstr "Adres URL akcji"
 
 #: includes/gallery.php:200
 msgid "Metadata (EXIF)"
-msgstr ""
+msgstr "Metadane (EXIF)"
 
 #: includes/gallery.php:203
 msgid ""
 "Auto-generated from image metadata on upload. You can edit this text if "
 "needed."
-msgstr ""
+msgstr "Wygenerowano automatycznie z metadanych obrazu podczas przesyłania. W razie potrzeby możesz edytować ten tekst."
 
 #: includes/gallery.php:235
 msgid "About Us"
-msgstr ""
+msgstr "O nas"
 
 #: includes/gallery.php:338
 msgid "Thumbnail"
-msgstr ""
+msgstr "Miniatura"
 
 #: includes/gallery.php:339
 msgid "Shortcode"
-msgstr ""
+msgstr "Shortcode"
 
 #: includes/gallery.php:339
 msgid "Images count"
-msgstr ""
+msgstr "Liczba obrazów"
 
 #: includes/gallery.php:419
 msgid "No image"
-msgstr ""
+msgstr "Brak obrazu"
 
 #: includes/gallery.php:459
 #, php-format
 msgid "Duplicate “%s”"
-msgstr ""
+msgstr "Duplikuj „%s”"
 
 #: includes/gallery.php:461
 msgid "Duplicate"
-msgstr ""
+msgstr "Duplikuj"
 
 #: includes/gallery.php:486
 msgid "(Copy)"
-msgstr ""
+msgstr "(Kopia)"
 
 #: includes/gallery.php:1090 includes/gallery.php:1091
 msgid "Add New Gallery"
-msgstr ""
+msgstr "Dodaj nową galerię"
 
 #: includes/gallery.php:1092
 msgid "Edit Gallery"
-msgstr ""
+msgstr "Edytuj galerię"
 
 #: includes/gallery.php:1093
 msgid "New Gallery"
-msgstr ""
+msgstr "Nowa galeria"
 
 #: includes/gallery.php:1094
 msgid "View Gallery"
-msgstr ""
+msgstr "Zobacz galerię"
 
 #: includes/gallery.php:1095
 msgid "View Galleries"
-msgstr ""
+msgstr "Zobacz galerie"
 
 #: includes/gallery.php:1096
 msgid "Search Galleries"
-msgstr ""
+msgstr "Szukaj galerii"
 
 #: includes/gallery.php:1097
 msgid "No galleries found"
-msgstr ""
+msgstr "Nie znaleziono galerii"
 
 #: includes/gallery.php:1098
 msgid "No galleries found in Trash"
-msgstr ""
+msgstr "Nie znaleziono galerii w koszu"
 
 #: includes/gallery.php:1099
 msgid "All Galleries"
-msgstr ""
+msgstr "Wszystkie galerie"
 
 #: includes/gallery.php:1100
 msgid "Filter galleries list"
-msgstr ""
+msgstr "Filtruj listę galerii"
 
 #: includes/gallery.php:1101
 msgid "Galleries list navigation"
-msgstr ""
+msgstr "Nawigacja listy galerii"
 
 #: includes/gallery.php:1102
 msgid "Galleries list"
-msgstr ""
+msgstr "Lista galerii"
 
 #: includes/gallery.php:1103
 msgid "Gallery Archives"
-msgstr ""
+msgstr "Archiwa galerii"
 
 #: includes/gallery.php:1104
 msgid "Gallery Attributes"
-msgstr ""
+msgstr "Atrybuty galerii"
 
 #: includes/gallery.php:1105
 msgid "Insert into gallery"
-msgstr ""
+msgstr "Wstaw do galerii"
 
 #: includes/gallery.php:1106
 msgid "Uploaded to this gallery"
-msgstr ""
+msgstr "Przesłano do tej galerii"
 
 #: includes/gallery.php:1107
 msgid "Gallery published."
-msgstr ""
+msgstr "Galeria opublikowana."
 
 #: includes/gallery.php:1108
 msgid "Gallery published privately."
-msgstr ""
+msgstr "Galeria opublikowana jako prywatna."
 
 #: includes/gallery.php:1109
 msgid "Gallery reverted to draft."
-msgstr ""
+msgstr "Galeria przywrócona do szkicu."
 
 #: includes/gallery.php:1110
 msgid "Gallery trashed."
-msgstr ""
+msgstr "Galeria przeniesiona do kosza."
 
 #: includes/gallery.php:1111
 msgid "Gallery scheduled."
-msgstr ""
+msgstr "Publikacja galerii zaplanowana."
 
 #: includes/gallery.php:1112
 msgid "Gallery updated."
-msgstr ""
+msgstr "Galeria zaktualizowana."
 
 #: includes/gallery.php:1113
 msgid "Gallery Link"
-msgstr ""
+msgstr "Odnośnik do galerii"
 
 #: includes/gallery.php:1114
 msgid "A link to a gallery"
-msgstr ""
+msgstr "Odnośnik do galerii"
 
 #: includes/gallery.php:1152
 msgid "Images"
-msgstr ""
+msgstr "Obrazy"
 
 #: includes/gallery.php:1153
 msgid "Settings"
-msgstr ""
+msgstr "Ustawienia"
 
 #: includes/gallery.php:1154
 msgid "Preview"
-msgstr ""
+msgstr "Podgląd"
 
 #: includes/gallery.php:1158
 msgid "License"
-msgstr ""
+msgstr "Licencja"
 
 #: includes/gallery.php:1167
 msgid "Custom CSS"
-msgstr ""
+msgstr "Własny CSS"
 
 #: includes/gallery.php:1185
 msgid "Gutenberg Block"
-msgstr ""
+msgstr "Blok Gutenberga"
 
 #: includes/gallery.php:1191
 msgid "Elementor Widget"
-msgstr ""
+msgstr "Widżet Elementora"
 
 #: includes/gallery.php:1197
 msgid "Divi Builder Module"
-msgstr ""
+msgstr "Moduł Divi Builder"
 
 #: includes/gallery.php:1203
 msgid "WPBakery Builder Element"
-msgstr ""
+msgstr "Element WPBakery Builder"
 
 #: includes/gallery.php:1209
 msgid "Beaver Builder Module"
-msgstr ""
+msgstr "Moduł Beaver Builder"
 
 #: includes/gallery.php:1215
 msgid "Bricks Builder Element"
-msgstr ""
+msgstr "Element Bricks Builder"
 
 #: includes/gallery.php:1222
 msgid "You can insert the gallery into a post or page using:"
-msgstr ""
+msgstr "Możesz wstawić galerię do wpisu lub strony za pomocą:"
 
 #: includes/gallery.php:1232
 msgid "How to"
-msgstr ""
+msgstr "Instrukcja"
 
 #: includes/gallery.php:1249
 msgid "Or just paste the shortcode into any builder:"
-msgstr ""
+msgstr "Lub po prostu wklej shortcode w dowolnym kreatorze stron:"
 
 #: includes/gallery.php:1253
 msgid "Paste the shortcode into a post or page to show the gallery:"
-msgstr ""
+msgstr "Wklej shortcode we wpisie lub na stronie, aby wyświetlić galerię:"
 
 #: includes/gallery.php:1278
 #, php-format
 msgid "You're using the free version of %s - no license needed. Enjoy!"
-msgstr ""
+msgstr "Korzystasz z darmowej wersji %s – licencja nie jest wymagana. Miłego użytkowania!"
 
 #: includes/gallery.php:1285
 #, php-format
 msgid "To unlock more features consider %s."
-msgstr ""
+msgstr "Aby odblokować więcej funkcji, rozważ %s."
 
 #: includes/gallery.php:1285
 msgid "upgrading to PRO"
-msgstr ""
+msgstr "przejście na wersję PRO"
 
 #: includes/gallery.php:1292
 #, php-format
 msgid ""
 "Already purchased? Simply enter your license key below to activate %s PRO!"
-msgstr ""
+msgstr "Już kupiłeś? Wpisz poniżej swój klucz licencyjny, aby aktywować %s PRO!"
 
 #: includes/gallery.php:1296
 msgid "Paste license key here"
-msgstr ""
+msgstr "Wklej tutaj klucz licencyjny"
 
 #: includes/gallery.php:1301
 msgid "Activate Pro version"
-msgstr ""
+msgstr "Aktywuj wersję Pro"
 
 #: includes/gallery.php:1309
 #, php-format
 msgid "%s PRO version is active!"
-msgstr ""
+msgstr "Wersja %s PRO jest aktywna!"
 
 #: includes/gallery.php:1315
 msgid "Deactivate Pro version"
-msgstr ""
+msgstr "Dezaktywuj wersję Pro"
 
 #: includes/gallery.php:1613
 msgid "Remove"
-msgstr ""
+msgstr "Usuń"
 
 #: includes/gallery.php:1680
 msgid "All Images Template"
-msgstr ""
+msgstr "Szablon Wszystkie obrazy"
 
 #: includes/gallery.php:1687
 msgid "There is no such a template."
-msgstr ""
+msgstr "Taki szablon nie istnieje."
 
 #: includes/gallery.php:1718
 msgid "Important updates & improvements"
-msgstr ""
+msgstr "Ważne aktualizacje i ulepszenia"
 
 #: includes/gallery.php:1721
 msgid ""
 "Opt in to receive email notifications about security and feature updates, "
 "helpful tips, and occasional offers. Sharing basic WordPress environment "
 "info helps us improve compatibility and deliver a better gallery experience."
-msgstr ""
+msgstr "Wyraź zgodę na otrzymywanie powiadomień e-mail o aktualizacjach zabezpieczeń i funkcji, przydatnych wskazówkach oraz okazjonalnych ofertach. Udostępnianie podstawowych informacji o środowisku WordPress pomaga nam poprawiać zgodność i zapewniać lepsze działanie galerii."
 
 #: includes/gallery.php:1730
 msgid "Allow & Continue"
-msgstr ""
+msgstr "Zezwól i kontynuuj"
 
 #: includes/gallery.php:1734
 msgid "Skip"
-msgstr ""
+msgstr "Pomiń"
 
 #: includes/options.php:660
 msgid "Nothing to save."
-msgstr ""
+msgstr "Brak zmian do zapisania."
 
 #: includes/options.php:689
 msgid "Nothing saved."
-msgstr ""
+msgstr "Nic nie zapisano."
 
 #: includes/options.php:1040
 msgid "Settings successfully reset."
-msgstr ""
+msgstr "Ustawienia zostały pomyślnie zresetowane."
 
 #: includes/options.php:1044
 msgid "Settings already reset."
-msgstr ""
+msgstr "Ustawienia są już zresetowane."
 
 #: includes/posts.php:85
 msgid "Manual selection"
-msgstr ""
+msgstr "Wybór ręczny"
 
 #: includes/posts.php:93
 msgid "Dynamic gallery already added"
-msgstr ""
+msgstr "Galeria dynamiczna została już dodana"
 
 #: includes/posts.php:100
 msgid "Dynamic"
-msgstr ""
+msgstr "Dynamiczna"
 
 #: includes/posts.php:109
 msgid "OR"
-msgstr ""
+msgstr "LUB"
 
 #: includes/posts.php:109
 msgid "AND"
-msgstr ""
+msgstr "ORAZ"
 
 #: includes/posts.php:131
 msgid "Taxonomies"
-msgstr ""
+msgstr "Taksonomie"
 
 #: includes/posts.php:154
 msgid "Relation"
-msgstr ""
+msgstr "Relacja"
 
 #: includes/posts.php:170
 #, php-format
 msgid "Exclude %s"
-msgstr ""
+msgstr "Wyklucz %s"
 
 #: includes/posts.php:197
 #, php-format
 msgid "Exclude %s without images"
-msgstr ""
+msgstr "Wyklucz %s bez obrazów"
 
 #: includes/posts.php:205
 #, php-format
 msgid "%s count"
-msgstr ""
+msgstr "Liczba: %s"
 
 #: includes/posts.php:208
 msgid "All"
-msgstr ""
+msgstr "Wszystkie"
 
 #: includes/posts.php:215
 msgid "Custom"
-msgstr ""
+msgstr "Własne"
 
 #: includes/posts.php:239
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #: includes/posts.php:240
 msgid "Title"
-msgstr ""
+msgstr "Tytuł"
 
 #: includes/posts.php:241
 msgid "Comment count"
-msgstr ""
+msgstr "Liczba komentarzy"
 
 #: includes/posts.php:242
 msgid "Menu order"
-msgstr ""
+msgstr "Kolejność w menu"
 
 #: includes/posts.php:253
 msgid "Ascending"
-msgstr ""
+msgstr "Rosnąco"
 
 #: includes/posts.php:254
 msgid "Descending"
-msgstr ""
+msgstr "Malejąco"
 
 #: includes/posts.php:279
 msgid "Order"
-msgstr ""
+msgstr "Kolejność"
 
 #: includes/posts.php:280
 msgid "Order by"
-msgstr ""
+msgstr "Sortuj według"
 
 #: includes/posts.php:333
 msgid "Deselect"
-msgstr ""
+msgstr "Odznacz"
 
 #: includes/posts.php:346
 msgid "No items found."
-msgstr ""
+msgstr "Nie znaleziono elementów."
+
+#: assets/js/wp-gallery.js
+msgid "&rdquo; with images will replace the current media items in this gallery. Your existing files will remain in the Media Library."
+msgstr "&rdquo; ze zdjęciami zastąpi bieżące elementy multimedialne w tej galerii. Istniejące pliki pozostaną w Bibliotece mediów."
+
+#: assets/js/wp-gallery.js
+msgid "Activate a search field that allows users to find gallery items by matching keywords in the title, description, alt text, or caption."
+msgstr "Włącz pole wyszukiwania umożliwiające użytkownikom znajdowanie elementów galerii po słowach kluczowych w tytule, opisie, tekście alternatywnym lub podpisie."
+
+#: assets/js/wp-gallery.js
+msgid "Active background color"
+msgstr "Aktywny kolor tła"
+
+#: assets/js/wp-gallery.js
+msgid "Active button color"
+msgstr "Aktywny kolor przycisku"
+
+#: assets/js/wp-gallery.js
+msgid "Active dot color"
+msgstr "Aktywny kolor kropki"
+
+#: assets/js/wp-gallery.js
+msgid "Active text color"
+msgstr "Aktywny kolor tekstu"
+
+#: assets/js/wp-gallery.js
+msgid "Alignement"
+msgstr "Wyrównanie"
+
+#: assets/js/wp-gallery.js
+msgid "Alignment"
+msgstr "Wyrównanie"
+
+#: assets/js/wp-gallery.js
+msgid "All button text"
+msgstr "Tekst przycisku „Wszystkie”"
+
+#: assets/js/wp-gallery.js
+msgid "Animation"
+msgstr "Animacja"
+
+#: assets/js/wp-gallery.js
+msgid "Animation speed"
+msgstr "Prędkość animacji"
+
+#: assets/js/wp-gallery.js
+msgid "Appearance"
+msgstr "Wygląd"
+
+#: assets/js/wp-gallery.js
+msgid "Applies a non-destructive watermark overlay. The original image remains unchanged."
+msgstr "Nakłada nieniszczącą nakładkę znaku wodnego. Oryginalny obraz pozostaje niezmieniony."
+
+#: assets/js/wp-gallery.js
+msgid "Arrows color"
+msgstr "Kolor strzałek"
+
+#: assets/js/wp-gallery.js
+msgid "Arrows size (px)"
+msgstr "Rozmiar strzałek (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Aspect ratio"
+msgstr "Proporcje obrazu"
+
+#: assets/js/wp-gallery.js
+msgid "Auto"
+msgstr "Automatycznie"
+
+#: assets/js/wp-gallery.js
+msgid "Auto height"
+msgstr "Automatyczna wysokość"
+
+#: assets/js/wp-gallery.js
+msgid "Auto: Buttons on desktop and dropdown on mobile."
+msgstr "Automatycznie: przyciski na komputerze i lista rozwijana na urządzeniach mobilnych."
+
+#: assets/js/wp-gallery.js
+msgid "Autoplay"
+msgstr "Autoodtwarzanie"
+
+#: assets/js/wp-gallery.js
+msgid "Autoplay speed"
+msgstr "Prędkość autoodtwarzania"
+
+#: assets/js/wp-gallery.js
+msgid "Available images are automatically divided between rows, and adjacent rows scroll in opposite directions."
+msgstr "Dostępne obrazy są automatycznie dzielone między wiersze, a sąsiednie wiersze przewijają się w przeciwnych kierunkach."
+
+#: assets/js/wp-gallery.js
+msgid "Background color"
+msgstr "Kolor tła"
+
+#: assets/js/wp-gallery.js
+msgid "Border"
+msgstr "Obramowanie"
+
+#: assets/js/wp-gallery.js
+msgid "Border (px)"
+msgstr "Obramowanie (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Border color"
+msgstr "Kolor obramowania"
+
+#: assets/js/wp-gallery.js
+msgid "Border radius"
+msgstr "Zaokrąglenie rogów"
+
+#: assets/js/wp-gallery.js
+msgid "Border radius (%)"
+msgstr "Zaokrąglenie rogów (%)"
+
+#: assets/js/wp-gallery.js
+msgid "Border radius (px)"
+msgstr "Zaokrąglenie rogów (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Bottom"
+msgstr "Dół"
+
+#: assets/js/wp-gallery.js
+msgid "Browse Templates"
+msgstr "Przeglądaj szablony"
+
+#: assets/js/wp-gallery.js
+msgid "Button CSS class"
+msgstr "Klasa CSS przycisku"
+
+#: assets/js/wp-gallery.js
+msgid "Button border color"
+msgstr "Kolor obramowania przycisku"
+
+#: assets/js/wp-gallery.js
+msgid "Button border radius"
+msgstr "Zaokrąglenie rogów przycisku"
+
+#: assets/js/wp-gallery.js
+msgid "Button border size"
+msgstr "Grubość obramowania przycisku"
+
+#: assets/js/wp-gallery.js
+msgid "Button color"
+msgstr "Kolor przycisku"
+
+#: assets/js/wp-gallery.js
+msgid "Button text"
+msgstr "Tekst przycisku"
+
+#: assets/js/wp-gallery.js
+msgid "Button text color"
+msgstr "Kolor tekstu przycisku"
+
+#: assets/js/wp-gallery.js
+msgid "Button text size"
+msgstr "Rozmiar tekstu przycisku"
+
+#: assets/js/wp-gallery.js
+msgid "Buttons"
+msgstr "Przyciski"
+
+#: assets/js/wp-gallery.js
+msgid "Buttons: Pill buttons always visible."
+msgstr "Przyciski: przyciski w kształcie pigułki zawsze widoczne."
+
+#: assets/js/wp-gallery.js
+msgid "Center"
+msgstr "Środek"
+
+#: assets/js/wp-gallery.js
+msgid "Choose from 70+ ready-made gallery designs."
+msgstr "Wybierz spośród ponad 70 gotowych projektów galerii."
+
+#: assets/js/wp-gallery.js
+msgid "Choose how images fit their thumbnail box: Cover crops to fill the box (crop position can be changed for each image separately or in bulk during image edit), Auto height keeps original proportions by adjusting height, and Contain fits the entire image inside the box without cropping."
+msgstr "Wybierz sposób dopasowania obrazów do ramki miniatury: Wypełnienie przycina obraz, aby wypełnić ramkę (pozycję kadrowania można zmienić dla każdego obrazu osobno lub zbiorczo podczas edycji), Automatyczna wysokość zachowuje oryginalne proporcje przez dopasowanie wysokości, a Dopasowanie mieści cały obraz w ramce bez przycinania."
+
+#: assets/js/wp-gallery.js
+msgid "Choose how the slider height is determined: Fixed (exact height in px), Auto height (adapts to active image proportions), Aspect ratio (keeps a consistent ratio), or Full screen (fills the browser window height)."
+msgstr "Wybierz sposób określania wysokości slidera: Stała (dokładna wysokość w px), Automatyczna wysokość (dostosowuje się do proporcji aktywnego obrazu), Proporcje obrazu (zachowuje stałe proporcje) lub Pełny ekran (wypełnia wysokość okna przeglądarki)."
+
+#: assets/js/wp-gallery.js
+msgid "Choose how thumbnails are sized. Enable “Fill Container” to let thumbnails scale automatically to fill the available space using Image aspect ratio and Columns. Disable to set fixed Image width and height manually (container may not always be filled)."
+msgstr "Wybierz sposób określania rozmiaru miniatur. Włącz „Wypełnij kontener”, aby miniatury skalowały się automatycznie, wypełniając dostępną przestrzeń za pomocą proporcji obrazu i liczby kolumn. Wyłącz, aby ręcznie ustawić stałą szerokość i wysokość obrazu (kontener może nie zawsze być wypełniony)."
+
+#: assets/js/wp-gallery.js
+msgid "Choose where the watermark will be placed."
+msgstr "Wybierz miejsce umieszczenia znaku wodnego."
+
+#: assets/js/wp-gallery.js
+msgid "Click action"
+msgstr "Akcja kliknięcia"
+
+#: assets/js/wp-gallery.js
+msgid "Color"
+msgstr "Kolor"
+
+#: assets/js/wp-gallery.js
+msgid "Columns"
+msgstr "Kolumny"
+
+#: assets/js/wp-gallery.js
+msgid "Contain"
+msgstr "Dopasowanie"
+
+#: assets/js/wp-gallery.js
+msgid "Container padding (px)"
+msgstr "Odstęp wewnętrzny kontenera (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Content"
+msgstr "Treść"
+
+#: assets/js/wp-gallery.js
+msgid "Content full width"
+msgstr "Pełna szerokość treści"
+
+#: assets/js/wp-gallery.js
+msgid "Corner radius (px)"
+msgstr "Zaokrąglenie narożników (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Counter"
+msgstr "Licznik"
+
+#: assets/js/wp-gallery.js
+msgid "Cover"
+msgstr "Wypełnienie"
+
+#: assets/js/wp-gallery.js
+msgid "Coverflow supports only 3 or 4 visible images."
+msgstr "Efekt Coverflow obsługuje tylko 3 lub 4 widoczne obrazy."
+
+#: assets/js/wp-gallery.js
+msgid "Disable right-click context menu on the gallery to prevent users from downloading or copying images."
+msgstr "Wyłącz menu kontekstowe prawego przycisku myszy w galerii, aby uniemożliwić użytkownikom pobieranie lub kopiowanie obrazów."
+
+#: assets/js/wp-gallery.js
+msgid "Display a sorting dropdown control with the gallery so visitors can dynamically sort images."
+msgstr "Wyświetl rozwijaną listę sortowania przy galerii, aby odwiedzający mogli dynamicznie sortować obrazy."
+
+#: assets/js/wp-gallery.js
+msgid "Display category filter buttons or a dropdown with the gallery so visitors can filter images by category."
+msgstr "Wyświetl przyciski filtrowania kategorii lub listę rozwijaną przy galerii, aby odwiedzający mogli filtrować obrazy według kategorii."
+
+#: assets/js/wp-gallery.js
+msgid "Distance (px)"
+msgstr "Odległość (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Dots gap (px)"
+msgstr "Odstęp między kropkami (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Dots position"
+msgstr "Pozycja kropek"
+
+#: assets/js/wp-gallery.js
+msgid "Dots size (px)"
+msgstr "Rozmiar kropek (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Download button"
+msgstr "Przycisk pobierania"
+
+#: assets/js/wp-gallery.js
+msgid "Dropdown"
+msgstr "Lista rozwijana"
+
+#: assets/js/wp-gallery.js
+msgid "Dropdown: Dropdown menu list."
+msgstr "Lista rozwijana: rozwijana lista menu."
+
+#: assets/js/wp-gallery.js
+msgid "Empty gallery text"
+msgstr "Tekst pustej galerii"
+
+#: assets/js/wp-gallery.js
+msgid "Enable"
+msgstr "Włącz"
+
+#: assets/js/wp-gallery.js
+msgid "Enable category"
+msgstr "Włącz kategorie"
+
+#: assets/js/wp-gallery.js
+msgid "Enable search"
+msgstr "Włącz wyszukiwanie"
+
+#: assets/js/wp-gallery.js
+msgid "Enable sorting"
+msgstr "Włącz sortowanie"
+
+#: assets/js/wp-gallery.js
+msgid "Enable this to display the cover image for video items, otherwise the video will be shown."
+msgstr "Włącz tę opcję, aby wyświetlać obraz okładki dla elementów wideo; w przeciwnym razie zostanie wyświetlone samo wideo."
+
+#: assets/js/wp-gallery.js
+msgid "Enable this to invert the text color dynamically, ensuring it stays visible against any background."
+msgstr "Włącz tę opcję, aby dynamicznie odwracać kolor tekstu, zapewniając jego czytelność na dowolnym tle."
+
+#: assets/js/wp-gallery.js
+msgid "Equal height"
+msgstr "Równa wysokość"
+
+#: assets/js/wp-gallery.js
+msgid "Equal width"
+msgstr "Równa szerokość"
+
+#: assets/js/wp-gallery.js
+msgid "Fill container"
+msgstr "Wypełnij kontener"
+
+#: assets/js/wp-gallery.js
+msgid "Filter type"
+msgstr "Typ filtra"
+
+#: assets/js/wp-gallery.js
+msgid "Font family"
+msgstr "Krój czcionki"
+
+#: assets/js/wp-gallery.js
+msgid "Font size"
+msgstr "Rozmiar czcionki"
+
+#: assets/js/wp-gallery.js
+msgid "Font size (px)"
+msgstr "Rozmiar czcionki (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Full cover image"
+msgstr "Pełny obraz okładki"
+
+#: assets/js/wp-gallery.js
+msgid "Full screen mode stretches across the full browser window width (100vw) on published pages. In this edit screen, it is scaled to fit the preview container."
+msgstr "Tryb pełnoekranowy rozciąga się na całą szerokość okna przeglądarki (100vw) na opublikowanych stronach. Na tym ekranie edycji jest skalowany do rozmiaru kontenera podglądu."
+
+#: assets/js/wp-gallery.js
+msgid "Full width"
+msgstr "Pełna szerokość"
+
+#: assets/js/wp-gallery.js
+msgid "Fullscreen button"
+msgstr "Przycisk pełnego ekranu"
+
+#: assets/js/wp-gallery.js
+msgid "Gallery"
+msgstr "Galeria"
+
+#: assets/js/wp-gallery.js
+msgid "Gallery Layout Settings"
+msgstr "Ustawienia układu galerii"
+
+#: assets/js/wp-gallery.js
+msgid "Gap (px)"
+msgstr "Odstęp (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Height"
+msgstr "Wysokość"
+
+#: assets/js/wp-gallery.js
+msgid "Height (px)"
+msgstr "Wysokość (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Height mode"
+msgstr "Tryb wysokości"
+
+#: assets/js/wp-gallery.js
+msgid "Horizontal spacing"
+msgstr "Odstęp poziomy"
+
+#: assets/js/wp-gallery.js
+msgid "Hover effect"
+msgstr "Efekt po najechaniu"
+
+#: assets/js/wp-gallery.js
+msgid "Image URL"
+msgstr "Adres URL obrazu"
+
+#: assets/js/wp-gallery.js
+msgid "Image aspect ratio"
+msgstr "Proporcje obrazu"
+
+#: assets/js/wp-gallery.js
+msgid "Image fit"
+msgstr "Dopasowanie obrazu"
+
+#: assets/js/wp-gallery.js
+msgid "Image height"
+msgstr "Wysokość obrazu"
+
+#: assets/js/wp-gallery.js
+msgid "Image position"
+msgstr "Pozycja obrazu"
+
+#: assets/js/wp-gallery.js
+msgid "Image width"
+msgstr "Szerokość obrazu"
+
+#: assets/js/wp-gallery.js
+msgid "Import this template along with its demo images into your gallery."
+msgstr "Zaimportuj ten szablon wraz z jego obrazami demonstracyjnymi do swojej galerii."
+
+#: assets/js/wp-gallery.js
+msgid "Importing &ldquo;"
+msgstr "Importowanie &ldquo;"
+
+#: assets/js/wp-gallery.js
+msgid "Importing this template adds the layout only. Demo images won’t be imported. Add your own images to see the gallery."
+msgstr "Import tego szablonu dodaje wyłącznie układ. Obrazy demonstracyjne nie zostaną zaimportowane. Dodaj własne obrazy, aby zobaczyć galerię."
+
+#: assets/js/wp-gallery.js
+msgid "Inactive background color"
+msgstr "Nieaktywny kolor tła"
+
+#: assets/js/wp-gallery.js
+msgid "Inactive button color"
+msgstr "Nieaktywny kolor przycisku"
+
+#: assets/js/wp-gallery.js
+msgid "Inactive dots color"
+msgstr "Nieaktywny kolor kropek"
+
+#: assets/js/wp-gallery.js
+msgid "Inactive text color"
+msgstr "Nieaktywny kolor tekstu"
+
+#: assets/js/wp-gallery.js
+msgid "Invert color"
+msgstr "Odwróć kolor"
+
+#: assets/js/wp-gallery.js
+msgid "Items per page"
+msgstr "Elementów na stronę"
+
+#: assets/js/wp-gallery.js
+msgid "Layout mode"
+msgstr "Tryb układu"
+
+#: assets/js/wp-gallery.js
+msgid "Left"
+msgstr "Lewo"
+
+#: assets/js/wp-gallery.js
+msgid "Lightbox"
+msgstr "Lightbox"
+
+#: assets/js/wp-gallery.js
+msgid "Loaded effect"
+msgstr "Efekt ładowania"
+
+#: assets/js/wp-gallery.js
+msgid "Loop"
+msgstr "Zapętlenie"
+
+#: assets/js/wp-gallery.js
+msgid "Max rows count"
+msgstr "Maks. liczba wierszy"
+
+#: assets/js/wp-gallery.js
+msgid "More"
+msgstr "Więcej"
+
+#: assets/js/wp-gallery.js
+msgid "Multiple CSS class names should be separated with spaces."
+msgstr "Wiele nazw klas CSS należy oddzielić spacjami."
+
+#: assets/js/wp-gallery.js
+msgid "Navigation"
+msgstr "Nawigacja"
+
+#: assets/js/wp-gallery.js
+msgid "Navigation type"
+msgstr "Typ nawigacji"
+
+#: assets/js/wp-gallery.js
+msgid "No templates"
+msgstr "Brak szablonów"
+
+#: assets/js/wp-gallery.js
+msgid "Open in new tab"
+msgstr "Otwórz w nowej karcie"
+
+#: assets/js/wp-gallery.js
+msgid "Opening animation"
+msgstr "Animacja otwierania"
+
+#: assets/js/wp-gallery.js
+msgid "Order direction"
+msgstr "Kierunek sortowania"
+
+#: assets/js/wp-gallery.js
+msgid "Overlay text background"
+msgstr "Tło tekstu nakładki"
+
+#: assets/js/wp-gallery.js
+msgid "Padding"
+msgstr "Odstęp wewnętrzny"
+
+#: assets/js/wp-gallery.js
+msgid "Padding (px)"
+msgstr "Odstęp wewnętrzny (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Pause on hover"
+msgstr "Wstrzymaj po najechaniu"
+
+#: assets/js/wp-gallery.js
+msgid "Per slide offset %"
+msgstr "Przesunięcie na slajd %"
+
+#: assets/js/wp-gallery.js
+msgid "Placeholder text"
+msgstr "Tekst zastępczy"
+
+#: assets/js/wp-gallery.js
+msgid "Play / Pause button"
+msgstr "Przycisk Odtwarzaj / Wstrzymaj"
+
+#: assets/js/wp-gallery.js
+msgid "Position"
+msgstr "Pozycja"
+
+#: assets/js/wp-gallery.js
+msgid "Protection"
+msgstr "Ochrona"
+
+#: assets/js/wp-gallery.js
+msgid "Provide the absolute URL of the image you would like to use as watermark."
+msgstr "Podaj bezwzględny adres URL obrazu, którego chcesz użyć jako znaku wodnego."
+
+#: assets/js/wp-gallery.js
+msgid "Radius (%)"
+msgstr "Promień (%)"
+
+#: assets/js/wp-gallery.js
+msgid "Replace existing media?"
+msgstr "Zastąpić istniejące media?"
+
+#: assets/js/wp-gallery.js
+msgid "Reset"
+msgstr "Resetuj"
+
+#: assets/js/wp-gallery.js
+msgid "Reset options"
+msgstr "Resetuj opcje"
+
+#: assets/js/wp-gallery.js
+msgid "Right"
+msgstr "Prawo"
+
+#: assets/js/wp-gallery.js
+msgid "Right-Click Protection"
+msgstr "Ochrona przed prawym kliknięciem"
+
+#: assets/js/wp-gallery.js
+msgid "Rotate"
+msgstr "Obrót"
+
+#: assets/js/wp-gallery.js
+msgid "Row height"
+msgstr "Wysokość wiersza"
+
+#: assets/js/wp-gallery.js
+msgid "Rows"
+msgstr "Wiersze"
+
+#: assets/js/wp-gallery.js
+msgid "Save options"
+msgstr "Zapisz opcje"
+
+#: assets/js/wp-gallery.js
+msgid "Scroll by images count"
+msgstr "Przewijaj według liczby obrazów"
+
+#: assets/js/wp-gallery.js
+msgid "Scroll direction"
+msgstr "Kierunek przewijania"
+
+#: assets/js/wp-gallery.js
+msgid "Scroll speed"
+msgstr "Prędkość przewijania"
+
+#: assets/js/wp-gallery.js
+msgid "Scrolls by visible images when enabled, otherwise by one."
+msgstr "Po włączeniu przewija o liczbę widocznych obrazów, w przeciwnym razie o jeden."
+
+#: assets/js/wp-gallery.js
+msgid "Search by title"
+msgstr "Szukaj według tytułu"
+
+#: assets/js/wp-gallery.js
+msgid "Set a background color for text displayed on the image."
+msgstr "Ustaw kolor tła dla tekstu wyświetlanego na obrazie."
+
+#: assets/js/wp-gallery.js
+msgid "Set the proportional aspect ratio (e.g. 16:9 widescreen, 4:3 landscape, or 1:1 square) for the slider container."
+msgstr "Ustaw proporcje obrazu (np. 16:9 panoramiczny, 4:3 poziomy lub 1:1 kwadratowy) dla kontenera slidera."
+
+#: assets/js/wp-gallery.js
+msgid "Set the scrolling direction of the first row. Each additional row automatically moves in the opposite direction of the previous row."
+msgstr "Ustaw kierunek przewijania pierwszego wiersza. Każdy kolejny wiersz automatycznie porusza się w kierunku przeciwnym do poprzedniego."
+
+#: assets/js/wp-gallery.js
+msgid "Sets the maximum media width used by the scroller layout."
+msgstr "Ustawia maksymalną szerokość multimediów używaną przez układ scroller."
+
+#: assets/js/wp-gallery.js
+msgid "Sets the maximum row height for scroller items."
+msgstr "Ustawia maksymalną wysokość wiersza dla elementów w układzie scroller."
+
+#: assets/js/wp-gallery.js
+msgid "Shadow"
+msgstr "Cień"
+
+#: assets/js/wp-gallery.js
+msgid "Share button"
+msgstr "Przycisk udostępniania"
+
+#: assets/js/wp-gallery.js
+msgid "Show \"All\" button"
+msgstr "Pokaż przycisk \"Wszystkie\""
+
+#: assets/js/wp-gallery.js
+msgid "Show Play / Pause button"
+msgstr "Pokaż przycisk Odtwarzaj / Wstrzymaj"
+
+#: assets/js/wp-gallery.js
+msgid "Show all items"
+msgstr "Pokaż wszystkie elementy"
+
+#: assets/js/wp-gallery.js
+msgid "Show button"
+msgstr "Pokaż przycisk"
+
+#: assets/js/wp-gallery.js
+msgid "Show caption"
+msgstr "Pokaż podpis"
+
+#: assets/js/wp-gallery.js
+msgid "Show control buttons"
+msgstr "Pokaż przyciski sterowania"
+
+#: assets/js/wp-gallery.js
+msgid "Show description"
+msgstr "Pokaż opis"
+
+#: assets/js/wp-gallery.js
+msgid "Show item count"
+msgstr "Pokaż liczbę elementów"
+
+#: assets/js/wp-gallery.js
+msgid "Show title"
+msgstr "Pokaż tytuł"
+
+#: assets/js/wp-gallery.js
+msgid "Show video controls"
+msgstr "Pokaż elementy sterowania wideo"
+
+#: assets/js/wp-gallery.js
+msgid "Show video cover"
+msgstr "Pokaż okładkę wideo"
+
+#: assets/js/wp-gallery.js
+msgid "Shows poster image with play icon for videos."
+msgstr "Wyświetla obraz podglądu z ikoną odtwarzania dla filmów."
+
+#: assets/js/wp-gallery.js
+msgid "Size (%)"
+msgstr "Rozmiar (%)"
+
+#: assets/js/wp-gallery.js
+msgid "Slides scale %"
+msgstr "Skala slajdów %"
+
+#: assets/js/wp-gallery.js
+msgid "Source"
+msgstr "Źródło"
+
+#: assets/js/wp-gallery.js
+msgid "Space between"
+msgstr "Odstęp między"
+
+#: assets/js/wp-gallery.js
+msgid "Spacing (px)"
+msgstr "Odstęp (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Stretch captions across the full width or match the width of the active image."
+msgstr "Rozciągnij podpisy na całą szerokość lub dopasuj je do szerokości aktywnego obrazu."
+
+#: assets/js/wp-gallery.js
+msgid "Stretch the text container across the full lightbox width or match the current image width."
+msgstr "Rozciągnij kontener tekstu na całą szerokość lightboxa lub dopasuj do szerokości bieżącego obrazu."
+
+#: assets/js/wp-gallery.js
+msgid "Template Library"
+msgstr "Biblioteka szablonów"
+
+#: assets/js/wp-gallery.js
+msgid "Text background"
+msgstr "Tło tekstu"
+
+#: assets/js/wp-gallery.js
+msgid "Text color"
+msgstr "Kolor tekstu"
+
+#: assets/js/wp-gallery.js
+msgid "The Caption must be set by editing each image from \"Media\" section."
+msgstr "Podpis należy ustawić, edytując każdy obraz w sekcji \"Media\"."
+
+#: assets/js/wp-gallery.js
+msgid "The Description must be set by editing each image from \"Media\" section."
+msgstr "Opis należy ustawić, edytując każdy obraz w sekcji \"Media\"."
+
+#: assets/js/wp-gallery.js
+msgid "The Title must be set by editing each image from \"Media\" section."
+msgstr "Tytuł należy ustawić, edytując każdy obraz w sekcji \"Media\"."
+
+#: assets/js/wp-gallery.js
+msgid "The animation effect used to display the media, once it has loaded."
+msgstr "Efekt animacji używany do wyświetlania multimediów po ich załadowaniu."
+
+#: assets/js/wp-gallery.js
+msgid "To enable Lightbox, change the"
+msgstr "Aby włączyć Lightbox, zmień opcję"
+
+#: assets/js/wp-gallery.js
+msgid "Top"
+msgstr "Góra"
+
+#: assets/js/wp-gallery.js
+msgid "Transparency (%)"
+msgstr "Przezroczystość (%)"
+
+#: assets/js/wp-gallery.js
+msgid "Type"
+msgstr "Typ"
+
+#: assets/js/wp-gallery.js
+msgid "URL source"
+msgstr "Źródło URL"
+
+#: assets/js/wp-gallery.js
+msgid "Vertical alignment"
+msgstr "Wyrównanie pionowe"
+
+#: assets/js/wp-gallery.js
+msgid "Vertical spacing"
+msgstr "Odstęp pionowy"
+
+#: assets/js/wp-gallery.js
+msgid "View Demo"
+msgstr "Zobacz demo"
+
+#: assets/js/wp-gallery.js
+msgid "View Video"
+msgstr "Zobacz wideo"
+
+#: assets/js/wp-gallery.js
+msgid "Visibility"
+msgstr "Widoczność"
+
+#: assets/js/wp-gallery.js
+msgid "When enabled, all items will be displayed at once. Disable this option to specify how many items should be shown."
+msgstr "Po włączeniu wszystkie elementy będą wyświetlane jednocześnie. Wyłącz tę opcję, aby określić liczbę wyświetlanych elementów."
+
+#: assets/js/wp-gallery.js
+msgid "Width"
+msgstr "Szerokość"
+
+#: assets/js/wp-gallery.js
+msgid "Width (%)"
+msgstr "Szerokość (%)"
+
+#: assets/js/wp-gallery.js
+msgid "Width (px)"
+msgstr "Szerokość (px)"
+
+#: assets/js/wp-gallery.js
+msgid "YouTube video player"
+msgstr "Odtwarzacz wideo YouTube"
+
+#: assets/js/wp-gallery.js
+msgid "Zoom button"
+msgstr "Przycisk powiększenia"
+
+#: assets/js/wp-gallery.js
+msgid "from"
+msgstr "w zakładce"
+
+#: assets/js/wp-gallery.js
+msgid "Gap"
+msgstr "Odstęp"
+
+#: assets/js/wp-gallery.js
+msgid "Caption"
+msgstr "Podpis"
+
+#: assets/js/wp-gallery.js
+msgid "Description"
+msgstr "Opis"
+
+#: assets/js/wp-gallery.js
+msgid "Embed Video"
+msgstr "Osadź wideo"
+
+#: assets/js/wp-gallery.js
+msgid "YouTube or Vimeo URL"
+msgstr "Adres URL YouTube lub Vimeo"
+
+#: assets/js/wp-gallery.js
+msgid "Fetch Video"
+msgstr "Pobierz wideo"
+
+#: assets/js/wp-gallery.js
+msgid "Paste a YouTube or Vimeo video URL to preview and add it to your gallery."
+msgstr "Wklej adres URL filmu z YouTube lub Vimeo, aby wyświetlić podgląd i dodać go do galerii."
+
+#: assets/js/wp-gallery.js
+msgid "Please enter a valid YouTube or Vimeo URL."
+msgstr "Wprowadź prawidłowy adres URL z YouTube lub Vimeo."
+
+#: assets/js/wp-gallery.js
+msgid "Unable to fetch video details. Please check the URL and try again."
+msgstr "Nie udało się pobrać szczegółów wideo. Sprawdź adres URL i spróbuj ponownie."
+
+#: assets/js/wp-gallery.js
+msgid "Above"
+msgstr "Powyżej"
+
+#: assets/js/wp-gallery.js
+msgid "Access Control"
+msgstr "Kontrola dostępu"
+
+#: assets/js/wp-gallery.js
+msgid "Add to Cart"
+msgstr "Dodaj do koszyka"
+
+#: assets/js/wp-gallery.js
+msgid "Always Show"
+msgstr "Zawsze pokazuj"
+
+#: assets/js/wp-gallery.js
+msgid "Arrows"
+msgstr "Strzałki"
+
+#: assets/js/wp-gallery.js
+msgid "Arrows and Dots"
+msgstr "Strzałki i kropki"
+
+#: assets/js/wp-gallery.js
+msgid "Author"
+msgstr "Autor"
+
+#: assets/js/wp-gallery.js
+msgid "Below"
+msgstr "Poniżej"
+
+#: assets/js/wp-gallery.js
+msgid "Blur"
+msgstr "Rozmycie"
+
+#: assets/js/wp-gallery.js
+msgid "Bottom Center"
+msgstr "Dół środek"
+
+#: assets/js/wp-gallery.js
+msgid "Bottom Left"
+msgstr "Dół lewo"
+
+#: assets/js/wp-gallery.js
+msgid "Bottom Right"
+msgstr "Dół prawo"
+
+#: assets/js/wp-gallery.js
+msgid "Boxed"
+msgstr "W ramce"
+
+#: assets/js/wp-gallery.js
+msgid "Button"
+msgstr "Przycisk"
+
+#: assets/js/wp-gallery.js
+msgid "Category"
+msgstr "Kategoria"
+
+#: assets/js/wp-gallery.js
+msgid "Circle"
+msgstr "Koło"
+
+#: assets/js/wp-gallery.js
+msgid "Classic (3:2)"
+msgstr "Klasyczny (3:2)"
+
+#: assets/js/wp-gallery.js
+msgid "Classic Portrait (2:3)"
+msgstr "Klasyczny pionowy (2:3)"
+
+#: assets/js/wp-gallery.js
+msgid "Container"
+msgstr "Kontener"
+
+#: assets/js/wp-gallery.js
+msgid "Controls"
+msgstr "Sterowanie"
+
+#: assets/js/wp-gallery.js
+msgid "Date Created"
+msgstr "Data utworzenia"
+
+#: assets/js/wp-gallery.js
+msgid "Default"
+msgstr "Domyślnie"
+
+#: assets/js/wp-gallery.js
+msgid "Dots"
+msgstr "Kropki"
+
+#: assets/js/wp-gallery.js
+msgid "Drop"
+msgstr "Opuszczenie"
+
+#: assets/js/wp-gallery.js
+msgid "End"
+msgstr "Koniec"
+
+#: assets/js/wp-gallery.js
+msgid "Fade"
+msgstr "Przenikanie"
+
+#: assets/js/wp-gallery.js
+msgid "Fade In"
+msgstr "Pojawienie się"
+
+#: assets/js/wp-gallery.js
+msgid "Fixed"
+msgstr "Stała"
+
+#: assets/js/wp-gallery.js
+msgid "Flash"
+msgstr "Błysk"
+
+#: assets/js/wp-gallery.js
+msgid "Flip"
+msgstr "Obrót 3D"
+
+#: assets/js/wp-gallery.js
+msgid "Fly"
+msgstr "Przelot"
+
+#: assets/js/wp-gallery.js
+msgid "Full screen"
+msgstr "Pełny ekran"
+
+#: assets/js/wp-gallery.js
+msgid "Gray Scale"
+msgstr "Skala szarości"
+
+#: assets/js/wp-gallery.js
+msgid "Image Alt"
+msgstr "Tekst alternatywny obrazu"
+
+#: assets/js/wp-gallery.js
+msgid "Image Caption"
+msgstr "Podpis obrazu"
+
+#: assets/js/wp-gallery.js
+msgid "Image Description"
+msgstr "Opis obrazu"
+
+#: assets/js/wp-gallery.js
+msgid "Image EXIF"
+msgstr "Dane EXIF obrazu"
+
+#: assets/js/wp-gallery.js
+msgid "Image Fade"
+msgstr "Przenikanie obrazu"
+
+#: assets/js/wp-gallery.js
+msgid "Image Flip"
+msgstr "Odwrócenie obrazu"
+
+#: assets/js/wp-gallery.js
+msgid "Image Overlap"
+msgstr "Nakładanie obrazu"
+
+#: assets/js/wp-gallery.js
+msgid "Image Slide"
+msgstr "Przesunięcie obrazu"
+
+#: assets/js/wp-gallery.js
+msgid "Image Title"
+msgstr "Tytuł obrazu"
+
+#: assets/js/wp-gallery.js
+msgid "Inside"
+msgstr "Wewnątrz"
+
+#: assets/js/wp-gallery.js
+msgid "Item Alt"
+msgstr "Tekst alternatywny elementu"
+
+#: assets/js/wp-gallery.js
+msgid "Item Caption"
+msgstr "Podpis elementu"
+
+#: assets/js/wp-gallery.js
+msgid "Item Description"
+msgstr "Opis elementu"
+
+#: assets/js/wp-gallery.js
+msgid "Item Title"
+msgstr "Tytuł elementu"
+
+#: assets/js/wp-gallery.js
+msgid "Item URL"
+msgstr "Adres URL elementu"
+
+#: assets/js/wp-gallery.js
+msgid "Items"
+msgstr "Elementy"
+
+#: assets/js/wp-gallery.js
+msgid "Landscape (4:3)"
+msgstr "Poziomy (4:3)"
+
+#: assets/js/wp-gallery.js
+msgid "Landscape Portrait (3:4)"
+msgstr "Pionowy (3:4)"
+
+#: assets/js/wp-gallery.js
+msgid "Layout Settings"
+msgstr "Ustawienia układu"
+
+#: assets/js/wp-gallery.js
+msgid "Link source"
+msgstr "Źródło odnośnika"
+
+#: assets/js/wp-gallery.js
+msgid "Listed"
+msgstr "Lista"
+
+#: assets/js/wp-gallery.js
+msgid "Load More"
+msgstr "Załaduj więcej"
+
+#: assets/js/wp-gallery.js
+msgid "Middle Center"
+msgstr "Środek"
+
+#: assets/js/wp-gallery.js
+msgid "Middle Left"
+msgstr "Środek lewo"
+
+#: assets/js/wp-gallery.js
+msgid "Middle Right"
+msgstr "Środek prawo"
+
+#: assets/js/wp-gallery.js
+msgid "None"
+msgstr "Brak"
+
+#: assets/js/wp-gallery.js
+msgid "Open Lightbox"
+msgstr "Otwórz Lightbox"
+
+#: assets/js/wp-gallery.js
+msgid "Open Link"
+msgstr "Otwórz odnośnik"
+
+#: assets/js/wp-gallery.js
+msgid "Open link in new tab"
+msgstr "Otwórz odnośnik w nowej karcie"
+
+#: assets/js/wp-gallery.js
+msgid "Outside"
+msgstr "Na zewnątrz"
+
+#: assets/js/wp-gallery.js
+msgid "Overlay"
+msgstr "Nakładka"
+
+#: assets/js/wp-gallery.js
+msgid "Overlay Cart Icon"
+msgstr "Ikona koszyka na nakładce"
+
+#: assets/js/wp-gallery.js
+msgid "Overlay Fullscreen Icon"
+msgstr "Ikona pełnego ekranu na nakładce"
+
+#: assets/js/wp-gallery.js
+msgid "Overlay Plus Icon"
+msgstr "Ikona plusa na nakładce"
+
+#: assets/js/wp-gallery.js
+msgid "Overlay Zoom Icon"
+msgstr "Ikona powiększenia na nakładce"
+
+#: assets/js/wp-gallery.js
+msgid "Paged"
+msgstr "Stronicowanie"
+
+#: assets/js/wp-gallery.js
+msgid "Pagination"
+msgstr "Paginacja"
+
+#: assets/js/wp-gallery.js
+msgid "Product Price"
+msgstr "Cena produktu"
+
+#: assets/js/wp-gallery.js
+msgid "Push"
+msgstr "Wypchnięcie"
+
+#: assets/js/wp-gallery.js
+msgid "Scale Up"
+msgstr "Powiększenie"
+
+#: assets/js/wp-gallery.js
+msgid "Scroll Load"
+msgstr "Ładowanie przy przewijaniu"
+
+#: assets/js/wp-gallery.js
+msgid "Sepia"
+msgstr "Sepia"
+
+#: assets/js/wp-gallery.js
+msgid "Shine"
+msgstr "Blask"
+
+#: assets/js/wp-gallery.js
+msgid "Show on Hover"
+msgstr "Pokaż po najechaniu"
+
+#: assets/js/wp-gallery.js
+msgid "Slide"
+msgstr "Przesunięcie"
+
+#: assets/js/wp-gallery.js
+msgid "Slide Down"
+msgstr "Przesunięcie w dół"
+
+#: assets/js/wp-gallery.js
+msgid "Slide Horizontal"
+msgstr "Przesunięcie poziome"
+
+#: assets/js/wp-gallery.js
+msgid "Slide Left"
+msgstr "Przesunięcie w lewo"
+
+#: assets/js/wp-gallery.js
+msgid "Slide Right"
+msgstr "Przesunięcie w prawo"
+
+#: assets/js/wp-gallery.js
+msgid "Slide Up"
+msgstr "Przesunięcie w górę"
+
+#: assets/js/wp-gallery.js
+msgid "Slide Vertical"
+msgstr "Przesunięcie pionowe"
+
+#: assets/js/wp-gallery.js
+msgid "Soft Light"
+msgstr "Miękkie światło"
+
+#: assets/js/wp-gallery.js
+msgid "Sorting and filtering"
+msgstr "Sortowanie i filtrowanie"
+
+#: assets/js/wp-gallery.js
+msgid "Square (1:1)"
+msgstr "Kwadrat (1:1)"
+
+#: assets/js/wp-gallery.js
+msgid "Staggered"
+msgstr "Naprzemiennie"
+
+#: assets/js/wp-gallery.js
+msgid "Start"
+msgstr "Początek"
+
+#: assets/js/wp-gallery.js
+msgid "Swing Down"
+msgstr "Rozwinięcie w dół"
+
+#: assets/js/wp-gallery.js
+msgid "Thumbnails"
+msgstr "Miniatury"
+
+#: assets/js/wp-gallery.js
+msgid "Top Center"
+msgstr "Góra środek"
+
+#: assets/js/wp-gallery.js
+msgid "Top Left"
+msgstr "Góra lewo"
+
+#: assets/js/wp-gallery.js
+msgid "Top Right"
+msgstr "Góra prawo"
+
+#: assets/js/wp-gallery.js
+msgid "Typography"
+msgstr "Typografia"
+
+#: assets/js/wp-gallery.js
+msgid "Watermark"
+msgstr "Znak wodny"
+
+#: assets/js/wp-gallery.js
+msgid "Widescreen (16:9)"
+msgstr "Panoramiczny (16:9)"
+
+#: assets/js/wp-gallery.js
+msgid "Widescreen Portrait (9:16)"
+msgstr "Panoramiczny pionowy (9:16)"
+
+#: assets/js/wp-gallery.js
+msgid "Zoom"
+msgstr "Powiększenie"
+
+#: assets/js/wp-gallery.js
+msgid "Zoom In"
+msgstr "Przybliżenie"
+
+#: assets/js/wp-gallery.js
+msgid "Zoom Out"
+msgstr "Oddalenie"
+
+#: assets/js/wp-gallery.js
+msgid "Open Lightbox:"
+msgstr "Otwórz Lightbox:"
+
+#: assets/js/wp-gallery.js
+msgid "Clicking an image opens a lightbox. You can adjust settings in the \"Lightbox\" tab."
+msgstr "Kliknięcie obrazu otwiera okno lightbox. Ustawienia można dostosować w zakładce \"Lightbox\"."
+
+#: assets/js/wp-gallery.js
+msgid "Open Link:"
+msgstr "Otwórz odnośnik:"
+
+#: assets/js/wp-gallery.js
+msgid "Clicking an image redirects to a specified URL. The URL must be set by editing each image from \"Media\" section."
+msgstr "Kliknięcie obrazu przekierowuje pod określony adres URL. Adres URL należy ustawić, edytując każdy obraz w sekcji \"Media\"."
+
+#: assets/js/wp-gallery.js
+msgid "My templates"
+msgstr "Moje szablony"
+
+#: assets/js/wp-gallery.js
+msgid "My Templates"
+msgstr "Moje szablony"
+
+#: assets/js/wp-gallery.js
+msgid "Free"
+msgstr "Darmowe"
+
+#: assets/js/wp-gallery.js
+msgid "Portfolio"
+msgstr "Portfolio"
+
+#: assets/js/wp-gallery.js
+msgid "Business"
+msgstr "Biznes"
+
+#: assets/js/wp-gallery.js
+msgid "Shop"
+msgstr "Sklep"
+
+#: assets/js/wp-gallery.js
+msgid "Social"
+msgstr "Społecznościowe"
+
+#: assets/js/wp-gallery.js
+msgid "Filter by layouts"
+msgstr "Filtruj według układów"
+
+#: assets/js/wp-gallery.js
+msgid "Pre-Designed Templates"
+msgstr "Gotowe szablony"
+
+#: assets/js/wp-gallery.js
+msgid "Look for a quick way to transform your gallery in seconds with our Pre-Designed Templates!"
+msgstr "Szukasz szybkiego sposobu na odmianę swojej galerii w kilka sekund dzięki naszym gotowym szablonom!"
+
+#: assets/js/wp-gallery.js
+msgid "Transparent"
+msgstr "Przezroczyste"
+
+#: assets/js/wp-gallery.js
+msgid "Oops! Something went wrong. Just ping us, our support team is available 24/7 and happy to help."
+msgstr "Ups! Coś poszło nie tak. Napisz do nas – nasz zespół wsparcia jest dostępny 24/7 i chętnie pomoże."
+
+#: assets/js/wp-gallery.js
+msgid "Contact Us"
+msgstr "Skontaktuj się z nami"
+
+#: assets/js/wp-gallery.js
+msgid "Success!"
+msgstr "Sukces!"
+
+#: assets/js/wp-gallery.js
+msgid "SUBMITTING..."
+msgstr "WYSYŁANIE..."
+
+#: assets/js/wp-gallery.js
+msgid "UPGRADE"
+msgstr "ULEPSZ"
+
+#: assets/js/wp-gallery.js
+msgid "Upgrade Now"
+msgstr "Ulepsz teraz"
+
+#: assets/js/wp-gallery.js
+msgid "Unlock PRO features"
+msgstr "Odblokuj funkcje PRO"
+
+#: assets/js/wp-gallery.js
+msgid "Get all PRO features for"
+msgstr "Zyskaj wszystkie funkcje PRO za"
+
+#: assets/js/wp-gallery.js
+msgid "less than $2.50/month"
+msgstr "mniej niż $2.50/miesiąc"
+
+#: assets/js/wp-gallery.js
+msgid "Pre-Built Templates &amp; Template Library"
+msgstr "Gotowe szablony &amp; biblioteka szablonów"
+
+#: assets/js/wp-gallery.js
+msgid "AI Automation for Text &amp; Metadata"
+msgstr "Automatyzacja AI dla tekstów &amp; metadanych"
+
+#: assets/js/wp-gallery.js
+msgid "Advanced Lightbox Options"
+msgstr "Zaawansowane opcje Lightbox"
+
+#: assets/js/wp-gallery.js
+msgid "eCommerce &amp; Mixed Galleries"
+msgstr "Galerie eCommerce &amp; mieszane"
+
+#: assets/js/wp-gallery.js
+msgid "Branding, Watermarks &amp; White Labeling"
+msgstr "Branding, znaki wodne &amp; White Label"
+
+#: assets/js/wp-gallery.js
+msgid "Advanced Customization &amp; Premium Support"
+msgstr "Zaawansowana personalizacja &amp; wsparcie premium"
+
+#: assets/js/wp-gallery.js
+msgid "View a Demo"
+msgstr "Zobacz demo"
+
+#: assets/js/wp-gallery.js
+msgid "Compare PRO Features"
+msgstr "Porównaj funkcje PRO"
+
+#: assets/js/wp-gallery.js
+msgid "Upgrade"
+msgstr "Ulepsz"
+
+#: assets/js/wp-gallery.js
+msgid "Need Help?"
+msgstr "Potrzebujesz pomocy?"
+
+#: assets/js/wp-gallery.js
+msgid "We’re here 24/7. Reach out to us and we’ll get back to you promptly."
+msgstr "Jesteśmy dostępni 24/7. Skontaktuj się z nami, a szybko odpowiemy."
+
+#: assets/js/wp-gallery.js
+msgid "See all Features"
+msgstr "Zobacz wszystkie funkcje"
+
+#: assets/js/wp-gallery.js
+msgid "CONTACT US"
+msgstr "SKONTAKTUJ SIĘ Z NAMI"
+
+#: assets/js/wp-gallery.js
+msgid "Need a little help?"
+msgstr "Potrzebujesz pomocy?"
+
+#: assets/js/wp-gallery.js
+msgid "If things feel unclear, no worries, our team is here to guide you step by step."
+msgstr "Jeśli coś jest niejasne, nie martw się – nasz zespół poprowadzi Cię krok po kroku."
+
+#: assets/js/wp-gallery.js
+msgid "Use code"
+msgstr "Użyj kodu"
+
+#: assets/js/wp-gallery.js
+msgid "to"
+msgstr "aby"
+
+#: assets/js/wp-gallery.js
+msgid "get 60% off"
+msgstr "uzyskać 60% zniżki na"
+
+#: assets/js/wp-gallery.js
+msgid "Re Gallery Pro - for a limited time only!"
+msgstr "Re Gallery Pro – oferta ograniczona czasowo!"
+
+#: assets/js/wp-gallery.js
+msgid "Unlock this PRO layout"
+msgstr "Odblokuj ten układ PRO"
+
+#: assets/js/wp-gallery.js
+msgid "Get this layout and all PRO features for"
+msgstr "Zyskaj ten układ i wszystkie funkcje PRO za"
+
+#: assets/js/wp-gallery.js
+msgid "No credit card required"
+msgstr "Karta płatnicza nie jest wymagana"
+
+#: assets/js/wp-gallery.js
+msgid "Try all PRO features risk-free for"
+msgstr "Wypróbuj wszystkie funkcje PRO bez ryzyka"
+
+#: assets/js/wp-gallery.js
+msgid "Enter your email to get started"
+msgstr "Wpisz swój adres e-mail, aby rozpocząć"
+
+#: assets/js/wp-gallery.js
+msgid "youremail@domain.com"
+msgstr "twojemail@domena.pl"
+
+#: assets/js/wp-gallery.js
+msgid "Start Free Trial"
+msgstr "Rozpocznij bezpłatny okres próbny"
+
+#: assets/js/wp-gallery.js
+msgid "with a"
+msgstr "z"
+
+#: assets/js/wp-gallery.js
+msgid "free trial"
+msgstr "bezpłatnym okresem próbnym"
+
+#: assets/js/wp-gallery.js
+msgid "Get full access to all PRO features."
+msgstr "Uzyskaj pełny dostęp do wszystkich funkcji PRO."
+
+#: assets/js/wp-gallery.js
+msgid "START FREE TRIAL"
+msgstr "ROZPOCZNIJ BEZPŁATNY OKRES PRÓBNY"
+
+#: assets/js/wp-gallery.js
+msgid "Get this layout and all PRO features."
+msgstr "Zyskaj ten układ i wszystkie funkcje PRO."
+
+#: regallery
+msgid "Gallery Settings"
+msgstr "Ustawienia galerii"
+
+#: regallery
+msgid "Gallery ID"
+msgstr "ID galerii"
+
+#: regallery
+msgid "Display responsive photo galleries."
+msgstr "Wyświetlaj responsywne galerie zdjęć."
+
+#: regallery
+msgid "Gallery settings and media are configured in the floating options panel.<br><br>Click on the gallery or placeholder in the canvas to edit.<br><br>Manage all galleries in %1$sDashboard%2$s."
+msgstr "Ustawienia galerii i media konfiguruje się w pływającym panelu opcji.<br><br>Kliknij galerię lub obszar roboczy, aby edytować.<br><br>Zarządzaj wszystkimi galeriami w %1$sKokpicie%2$s."
+
+#: regallery
+msgid "No gallery selected yet. Select an existing gallery or create a new one."
+msgstr "Nie wybrano jeszcze galerii. Wybierz istniejącą galerię lub utwórz nową."
+
+#: regallery
+msgid "Select or Create Gallery"
+msgstr "Wybierz lub utwórz galerię"
+
+#: regallery
+msgid "+ New"
+msgstr "+ Nowa"
+
+#: regallery
+msgid "Create New Gallery"
+msgstr "Utwórz nową galerię"
+
+#: regallery
+msgid "Enter gallery title..."
+msgstr "Wpisz tytuł galerii..."
+
+#: regallery
+msgid "Create"
+msgstr "Utwórz"
+
+#: regallery
+msgid "Close"
+msgstr "Zamknij"
+
+#: regallery
+msgid "Drag to move panel"
+msgstr "Przeciągnij, aby przenieść panel"
+
+#: regallery
+msgid "Unable to create gallery."
+msgstr "Nie udało się utworzyć galerii."
+
+#: regallery
+msgid "No gallery selected. Choose an existing gallery above or click %1$s+ New%2$s to create one."
+msgstr "Nie wybrano galerii. Wybierz istniejącą galerię powyżej lub kliknij %1$s+ Nowa%2$s, aby utworzyć nową."
+
+#: regallery
+msgid "Saving..."
+msgstr "Zapisywanie..."
+
+#: regallery
+msgid "Saved"
+msgstr "Zapisano"
+
+#: regallery
+msgid "Selected gallery:"
+msgstr "Wybrana galeria:"
+
+#: regallery
+msgid "No gallery selected"
+msgstr "Nie wybrano galerii"
+
+#: regallery
+msgid "Loading gallery preview..."
+msgstr "Ładowanie podglądu galerii..."
+
+#: regallery
+msgid "Unable to load gallery preview. Please try again."
+msgstr "Nie udało się załadować podglądu galerii. Spróbuj ponownie."
+
+#: regallery
+msgid "You do not have permission to preview this gallery."
+msgstr "Nie masz uprawnień do podglądu tej galerii."
+
+#: regallery
+msgid "Enter gallery title"
+msgstr "Wpisz tytuł galerii"
+
+#: regallery
+msgid "Edit Gallery in Modal"
+msgstr "Edytuj galerię w oknie modalnym"
+
+#: regallery
+msgid "Left top"
+msgstr "Góra lewo"
+
+#: regallery
+msgid "Center top"
+msgstr "Góra środek"
+
+#: regallery
+msgid "Right top"
+msgstr "Góra prawo"
+
+#: regallery
+msgid "Left center"
+msgstr "Środek lewo"
+
+#: regallery
+msgid "Center center"
+msgstr "Środek"
+
+#: regallery
+msgid "Right center"
+msgstr "Środek prawo"
+
+#: regallery
+msgid "Left bottom"
+msgstr "Dół lewo"
+
+#: regallery
+msgid "Center bottom"
+msgstr "Dół środek"
+
+#: regallery
+msgid "Right bottom"
+msgstr "Dół prawo"
+
+#: regallery
+msgid "Invalid media item."
+msgstr "Nieprawidłowy element multimedialny."
+
+#: regallery
+msgid "Invalid media URL."
+msgstr "Nieprawidłowy adres URL multimediów."
+
+#: regallery
+msgid "Downloaded file is empty."
+msgstr "Pobrany plik jest pusty."
+
+#: regallery
+msgid "Invalid file name."
+msgstr "Nieprawidłowa nazwa pliku."
+
+#: regallery
+msgid "Unsupported media file type."
+msgstr "Nieobsługiwany typ pliku multimedialnego."
+
+#: regallery
+msgid "WebP conversion is disabled because neither the PHP Imagick nor GD extension is installed on your server."
+msgstr "Konwersja do formatu WebP jest wyłączona, ponieważ na serwerze nie zainstalowano rozszerzenia PHP Imagick ani GD."
+
+#: regallery
+msgid "Enable the \"imagick\" or \"gd\" PHP extension (with WebP support) in your php.ini file or hosting control panel."
+msgstr "Włącz rozszerzenie PHP \"imagick\" lub \"gd\" (z obsługą WebP) w pliku php.ini lub panelu sterowania hostingu."
+
+#: regallery
+msgid "WebP conversion is disabled because your server’s ImageMagick and GD libraries were compiled without WebP support."
+msgstr "Konwersja do formatu WebP jest wyłączona, ponieważ biblioteki ImageMagick i GD na Twoim serwerze zostały skompilowane bez obsługi WebP."
+
+#: regallery
+msgid "Ask your hosting provider or server administrator to enable libwebp support in ImageMagick or PHP GD."
+msgstr "Poproś dostawcę hostingu lub administratora serwera o włączenie obsługi libwebp w ImageMagick lub PHP GD."
+
+#: regallery
+msgid "WebP conversion is disabled because your PHP GD extension was compiled without WebP support and the Imagick extension is not enabled."
+msgstr "Konwersja do formatu WebP jest wyłączona, ponieważ rozszerzenie PHP GD zostało skompilowane bez obsługi WebP, a rozszerzenie Imagick nie jest włączone."
+
+#: regallery
+msgid "Enable the PHP \"imagick\" extension, or enable WebP support (--with-webp) for the \"gd\" extension in your php.ini / hosting control panel."
+msgstr "Włącz rozszerzenie PHP \"imagick\" lub włącz obsługę WebP (--with-webp) dla rozszerzenia \"gd\" w pliku php.ini / panelu hostingu."
+
+#: regallery
+msgid "AVIF conversion is disabled because neither the PHP Imagick nor GD extension is installed on your server."
+msgstr "Konwersja do formatu AVIF jest wyłączona, ponieważ na serwerze nie zainstalowano rozszerzenia PHP Imagick ani GD."
+
+#: regallery
+msgid "Enable the \"imagick\" or \"gd\" PHP extension (with AVIF support) in your php.ini file or hosting control panel."
+msgstr "Włącz rozszerzenie PHP \"imagick\" lub \"gd\" (z obsługą AVIF) w pliku php.ini lub panelu sterowania hostingu."
+
+#: regallery
+msgid "AVIF conversion is disabled because PHP GD requires PHP 8.1+ for AVIF support and the Imagick extension is not enabled."
+msgstr "Konwersja do formatu AVIF jest wyłączona, ponieważ PHP GD wymaga PHP 8.1+ do obsługi AVIF, a rozszerzenie Imagick nie jest włączone."
+
+#: regallery
+msgid "Upgrade to PHP 8.1+ with GD AVIF support, or enable the PHP \"imagick\" extension compiled with libavif/libheif."
+msgstr "Zaktualizuj PHP do wersji 8.1+ z obsługą GD AVIF lub włącz rozszerzenie PHP \"imagick\" skompilowane z libavif/libheif."
+
+#: regallery
+msgid "AVIF conversion is disabled because your server’s ImageMagick and GD libraries were compiled without AVIF support."
+msgstr "Konwersja do formatu AVIF jest wyłączona, ponieważ biblioteki ImageMagick i GD na Twoim serwerze zostały skompilowane bez obsługi AVIF."
+
+#: regallery
+msgid "Ask your hosting provider or server administrator to enable libavif/libheif in ImageMagick or AVIF support (--with-avif) in PHP GD."
+msgstr "Poproś dostawcę hostingu lub administratora serwera o włączenie obsługi libavif/libheif w ImageMagick lub obsługi AVIF (--with-avif) w PHP GD."
+
+#: regallery
+msgid "AVIF conversion is disabled because your PHP GD extension was compiled without AVIF support and the Imagick extension is not enabled."
+msgstr "Konwersja do formatu AVIF jest wyłączona, ponieważ rozszerzenie PHP GD zostało skompilowane bez obsługi AVIF, a rozszerzenie Imagick nie jest włączone."
+
+#: regallery
+msgid "Enable the PHP \"imagick\" extension (with libavif), or enable AVIF support (--with-avif) for PHP \"gd\" in your php.ini / hosting control panel."
+msgstr "Włącz rozszerzenie PHP \"imagick\" (z libavif) lub włącz obsługę AVIF (--with-avif) dla PHP \"gd\" w pliku php.ini / panelu hostingu."
+
+#: regallery
+msgid "Unable to load the Divi preview handler."
+msgstr "Nie udało się załadować obsługi podglądu Divi."
+
+#: regallery
+msgid "View more"
+msgstr "Zobacz więcej"
+
+#: regallery
+msgid "Filename"
+msgstr "Nazwa pliku"
+
+#: regallery
+msgid "Dimensions"
+msgstr "Wymiary"
+
+#: regallery
+msgid "File size"
+msgstr "Rozmiar pliku"
+
+#: regallery
+msgid "Alt text"
+msgstr "Tekst alternatywny"
+
+#: regallery
+msgid "Categories"
+msgstr "Kategorie"
+
+#: regallery
+msgid "Search or add categories..."
+msgstr "Szukaj lub dodaj kategorie..."
+
+#: regallery
+msgid "Crop position"
+msgstr "Pozycja kadrowania"
+
+#: regallery
+msgid "Choose which part of the image or video cover remains visible when it is cropped to fit a gallery item."
+msgstr "Wybierz, która część obrazu lub okładki wideo pozostanie widoczna po przycięciu do elementu galerii."
+
+#: regallery
+msgid "Bulk Edit"
+msgstr "Edycja zbiorcza"
+
+#: regallery
+msgid "Selected (%s)"
+msgstr "Wybrano (%s)"
+
+#: regallery
+msgid "Update Image"
+msgstr "Aktualizuj obraz"
+
+#: regallery
+msgid "Update Item"
+msgstr "Aktualizuj element"
+
+#: regallery
+msgid "Image updated successfully."
+msgstr "Obraz został pomyślnie zaktualizowany."
+
+#: regallery
+msgid "Select all"
+msgstr "Zaznacz wszystko"
+
+#: regallery
+msgid "Deselect all"
+msgstr "Odznacz wszystko"
+
+#: regallery
+msgid "%s items selected"
+msgstr "Zaznaczono elementów: %s"
+
+#: regallery
+msgid "Items updated successfully."
+msgstr "Elementy zostały pomyślnie zaktualizowane."
+
+#: regallery
+msgid "No changes to apply."
+msgstr "Brak zmian do zastosowania."
+
+#: regallery
+msgid "— Multiple Values —"
+msgstr "— Wiele wartości —"
+
+#: regallery
+msgid "— Empty —"
+msgstr "— Puste —"
+
+#: regallery
+msgid "— Will be cleared —"
+msgstr "— Zostanie wyczyszczone —"
+
+#: regallery
+msgid "Clear"
+msgstr "Wyczyść"
+
+#: regallery
+msgid "Undo"
+msgstr "Cofnij"
+
+#: regallery
+msgid "Add"
+msgstr "Dodaj"
+
+#: regallery
+msgid "Replace"
+msgstr "Zastąp"
+
+#: regallery
+msgid "Select categories to remove..."
+msgstr "Wybierz kategorie do usunięcia..."
+
+#: regallery
+msgid "Generate with AI"
+msgstr "Wygeneruj za pomocą AI"
+
+#: regallery
+msgid "Generating content..."
+msgstr "Generowanie treści..."
+
+#: regallery
+msgid "Updating items..."
+msgstr "Aktualizowanie elementów..."
+
+#: regallery
+msgid "Only empty fields"
+msgstr "Tylko puste pola"
+
+#: regallery
+msgid "Replace existing content"
+msgstr "Zastąp istniejącą treść"
+
+#: regallery
+msgid "Overwrite existing content?"
+msgstr "Nadpisać istniejącą treść?"
+
+#: regallery
+msgid "Choose what to generate for the gallery items"
+msgstr "Wybierz, co wygenerować dla elementów galerii"
+
+#: regallery
+msgid "AI Generate Content"
+msgstr "Generowanie treści AI"
+
+#: regallery
+msgid "Processing"
+msgstr "Przetwarzanie"
+
+#: regallery
+msgid "Content generated successfully."
+msgstr "Treść została pomyślnie wygenerowana."
+
+#: regallery
+msgid "Nothing to generate for the items. All selected fields already contain content."
+msgstr "Brak pól do wygenerowania. Wszystkie wybrane pola zawierają już treść."
+
+#: regallery
+msgid "The content will be generated based on the image and will be automatically saved."
+msgstr "Treść zostanie wygenerowana na podstawie obrazu i automatycznie zapisana."
+
+#: regallery
+msgid "Unable to save image data."
+msgstr "Nie udało się zapisać danych obrazu."
+
+#: regallery
+msgid "Convert format"
+msgstr "Konwertuj format"
+
+#: regallery
+msgid "Convert image, video cover and their generated sizes to a modern, lighter format."
+msgstr "Przekonwertuj obraz, okładkę wideo oraz wygenerowane rozmiary do nowoczesnego, lżejszego formatu."
+
+#: regallery
+msgid "Convert"
+msgstr "Konwertuj"
+
+#: regallery
+msgid "Converting..."
+msgstr "Konwertowanie..."
+
+#: regallery
+msgid "Delete old format files"
+msgstr "Usuń pliki w starym formacie"
+
+#: regallery
+msgid "Converted to %s."
+msgstr "Przekonwertowano do formatu %s."
+
+#: regallery
+msgid "Already in %s format."
+msgstr "Już w formacie %s."
+
+#: regallery
+msgid "Video cover converted to %s."
+msgstr "Okładka wideo przekonwertowana do formatu %s."
+
+#: regallery
+msgid "Video cover is already in %s format."
+msgstr "Okładka wideo jest już w formacie %s."
+
+#: regallery
+msgid "Converted %1$s of %2$s images to %3$s."
+msgstr "Przekonwertowano %1$s z %2$s obrazów do formatu %3$s."
+
+#: regallery
+msgid "All selected images are already in %s format."
+msgstr "Wszystkie wybrane obrazy są już w formacie %s."
+
+#: regallery
+msgid "Failed to convert image."
+msgstr "Nie udało się przekonwertować obrazu."
+
+#: regallery
+msgid "Not supported by server"
+msgstr "Nieobsługiwane przez serwer"
+
+#: regallery
+msgid "How to enable:"
+msgstr "Jak włączyć:"
+
+#: regallery
+msgid "current"
+msgstr "bieżący"
+
+#: regallery
+msgid "The description will be generated based on the image."
+msgstr "Opis zostanie wygenerowany na podstawie obrazu."
+
+#: regallery
+msgid "Generative AI Alt text"
+msgstr "Tekst alternatywny generowany przez AI"
+
+#: regallery
+msgid "Generated Alt text"
+msgstr "Wygenerowany tekst alternatywny"
+
+#: regallery
+msgid "The alt text will be generated based on the image."
+msgstr "Tekst alternatywny zostanie wygenerowany na podstawie obrazu."
+
+#: regallery
+msgid "Provider"
+msgstr "Dostawca"
+
+#: regallery
+msgid "Paste a YouTube or Vimeo video URL to preview and add it to the gallery."
+msgstr "Wklej adres URL filmu z YouTube lub Vimeo, aby wyświetlić podgląd i dodać go do galerii."
+
+#: regallery
+msgid "That’s awesome! %s"
+msgstr "To świetnie! %s"
+
+#: regallery
+msgid "I'd like someone from the Re Gallery team to contact me"
+msgstr "Chciałbym, aby ktoś z zespołu Re Gallery skontaktował się ze mną"
+
+#: regallery
+msgid "Would you like to tell us more?"
+msgstr "Chcesz nam powiedzieć coś więcej?"
+
+#: regallery
+msgid "What were you trying to accomplish? Was there a feature you expected, something that was confusing, or anything we could do better?"
+msgstr "Co próbowałeś osiągnąć? Czy zabrakło funkcji, której oczekiwałeś, coś było niejasne albo jest coś, co możemy zrobić lepiej?"
+
+#: regallery
+msgid "View created gallery"
+msgstr "Zobacz utworzoną galerię"
+
+#: regallery
+msgid "View created galleries"
+msgstr "Zobacz utworzone galerie"
+
+#: regallery
+msgid "Embedded Videos"
+msgstr "Osadzone filmy"
+
+#: regallery
+msgid "Please enter a valid HTTP or HTTPS URL."
+msgstr "Wprowadź prawidłowy adres URL HTTP lub HTTPS."
+
+#: regallery
+msgid "Could not extract a YouTube video ID from this URL."
+msgstr "Nie udało się wyodrębnić identyfikatora filmu YouTube z tego adresu URL."
+
+#: regallery
+msgid "Could not extract a Vimeo video ID from this URL."
+msgstr "Nie udało się wyodrębnić identyfikatora filmu Vimeo z tego adresu URL."
+
+#: regallery
+msgid "Only YouTube and Vimeo URLs are supported."
+msgstr "Obsługiwane są tylko adresy URL z YouTube i Vimeo."
+
+#: regallery
+msgid "Invalid security token."
+msgstr "Nieprawidłowy token zabezpieczający."
+
+#: regallery
+msgid "You do not have permission to add embedded videos."
+msgstr "Nie masz uprawnień do dodawania osadzonych filmów."
+
+#: regallery
+msgid "Failed to save embedded video."
+msgstr "Nie udało się zapisać osadzonego filmu."
+
+#: regallery
+msgid "Embedded video not found."
+msgstr "Nie znaleziono osadzonego filmu."
+
+#: regallery
+msgid "Support"
+msgstr "Wsparcie"
+
+#: regallery
+msgid "Have a question or issue?"
+msgstr "Masz pytanie lub problem?"
+
+#: regallery
+msgid "Please post it on our support forum so we can help you faster."
+msgstr "Opisz go na naszym forum wsparcia, abyśmy mogli pomóc Ci szybciej."
+
+#: regallery
+msgid "We actively monitor and prioritize new questions to ensure quick responses."
+msgstr "Aktywnie monitorujemy nowe pytania i nadajemy im priorytet, aby zapewnić szybkie odpowiedzi."
+
+#: regallery
+msgid "Support Forum"
+msgstr "Forum wsparcia"
+
+#: regallery
+msgid "Gallery Categories"
+msgstr "Kategorie galerii"
+
+#: regallery
+msgid "Comma-separated category names for gallery filtering."
+msgstr "Nazwy kategorii oddzielone przecinkami do filtrowania galerii."
+
+#: regallery
+msgid "Controls which part of the image is retained when it is cropped to fit a gallery item."
+msgstr "Określa, która część obrazu jest zachowywana podczas przycinania go do rozmiaru elementu galerii."
+
+#: regallery
+msgid "Hover image ID"
+msgstr "ID obrazu po najechaniu"
+
+#: regallery
+msgid "Attachment ID of the second image shown on hover."
+msgstr "ID załącznika drugiego obrazu wyświetlanego po najechaniu kursorem."
+
+#: regallery
+msgid "Invalid gallery."
+msgstr "Nieprawidłowa galeria."
+
+#: regallery
+msgid "Invalid template ID."
+msgstr "Nieprawidłowy identyfikator szablonu."
+
+#: regallery
+msgid "Failed to import template images."
+msgstr "Nie udało się zaimportować obrazów szablonu."
+
+#: regallery
+msgid "You have no permission to use this template."
+msgstr "Nie masz uprawnień do użycia tego szablonu."
+
+#: regallery
+msgid "Failed to fetch template images."
+msgstr "Nie udało się pobrać obrazów szablonu."
+
+#: regallery
+msgid "Nonce verification failed!"
+msgstr "Weryfikacja klucza nonce nie powiodła się!"
+
+#: regallery
+msgid "No gallery to duplicate has been provided!"
+msgstr "Nie wskazano galerii do zduplikowania!"
+
+#: regallery
+msgid "You are not allowed to duplicate this gallery."
+msgstr "Nie masz uprawnień do duplikowania tej galerii."
+
+#: regallery
+msgid "Invalid video attachment."
+msgstr "Nieprawidłowy załącznik wideo."
+
+#: regallery
+msgid "You are not allowed to upload video covers."
+msgstr "Nie masz uprawnień do przesyłania okładek wideo."
+
+#: regallery
+msgid "No cover image was uploaded."
+msgstr "Nie przesłano obrazu okładki."
+
+#: regallery
+msgid "Image file does not exist on the server."
+msgstr "Plik obrazu nie istnieje na serwerze."
+
+#: regallery
+msgid "Invalid nonce."
+msgstr "Nieprawidłowy nonce."
+
+#: regallery
+msgid "Invalid attachment."
+msgstr "Nieprawidłowy załącznik."
+
+#: regallery
+msgid "Video does not have a valid cover image to convert."
+msgstr "Wideo nie ma prawidłowego obrazu okładki do konwersji."
+
+#: regallery
+msgid "Invalid image attachment."
+msgstr "Nieprawidłowy załącznik obrazu."
+
+#: regallery
+msgid "You are not allowed to edit this image."
+msgstr "Nie masz uprawnień do edycji tego obrazu."
+
+#: regallery
+msgid "Invalid target image format."
+msgstr "Nieprawidłowy docelowy format obrazu."
+
+#: regallery
+msgid "The selected image format is not supported by your server."
+msgstr "Wybrany format obrazu nie jest obsługiwany przez Twój serwer."
+
+#: regallery
+msgid "Hover image converted to %s."
+msgstr "Obraz po najechaniu przekonwertowany do formatu %s."
+
+#: regallery
+msgid "Search Categories"
+msgstr "Szukaj kategorii"
+
+#: regallery
+msgid "All Categories"
+msgstr "Wszystkie kategorie"
+
+#: regallery
+msgid "Parent Category"
+msgstr "Kategoria nadrzędna"
+
+#: regallery
+msgid "Parent Category:"
+msgstr "Kategoria nadrzędna:"
+
+#: regallery
+msgid "Edit Category"
+msgstr "Edytuj kategorię"
+
+#: regallery
+msgid "Update Category"
+msgstr "Aktualizuj kategorię"
+
+#: regallery
+msgid "Add New Category"
+msgstr "Dodaj nową kategorię"
+
+#: regallery
+msgid "New Category Name"
+msgstr "Nazwa nowej kategorii"
+
+#: regallery
+msgid "No categories found."
+msgstr "Nie znaleziono kategorii."
+
+#: regallery
+msgid "← Back to Categories"
+msgstr "← Powrót do kategorii"
+
+#: regallery
+msgid "Invalid nonce"
+msgstr "Nieprawidłowy nonce"
+
+#: regallery
+msgid "Permission denied"
+msgstr "Brak uprawnień"
+
+#: regallery
+msgid "Category name cannot be empty"
+msgstr "Nazwa kategorii nie może być pusta"
+
+#: regallery
+msgid "Main features"
+msgstr "Główne funkcje"
+
+#: regallery
+msgid "Why upgrade"
+msgstr "Dlaczego warto ulepszyć"
+
+#: regallery
+msgid "Gallery layouts"
+msgstr "Układy galerii"
+
+#: regallery
+msgid "Re Gallery is a fast, responsive, and SEO-friendly photo gallery plugin with built-in AI tools."
+msgstr "Re Gallery to szybka, responsywna i przyjazna dla SEO wtyczka galerii zdjęć z wbudowanymi narzędziami AI."
+
+#: regallery
+msgid "From this screen, you can manage gallery media, configure layout and design settings, and generate image SEO metadata in minutes."
+msgstr "Z tego ekranu możesz zarządzać mediami galerii, konfigurować układ i wygląd oraz generować metadane SEO obrazów w kilka minut."
+
+#: regallery
+msgid "Media:"
+msgstr "Media:"
+
+#: regallery
+msgid "Upload images, upload video, or add products, pages, posts. Drag and drop items to reorder them, edit titles, captions, and alt texts, or use the built-in AI generator."
+msgstr "Przesyłaj obrazy, filmy albo dodawaj produkty, strony i wpisy. Przeciągaj i upuszczaj elementy, aby zmienić ich kolejność, edytuj tytuły, podpisy i teksty alternatywne lub użyj wbudowanego generatora AI."
+
+#: regallery
+msgid "Settings & Templates:"
+msgstr "Ustawienia i szablony:"
+
+#: regallery
+msgid "Choose from 11 gallery layouts (Mosaic, Masonry, Grid, Carousel, Slider, and more) or pick a pre-made design from the Template Library. The live preview updates as you adjust settings."
+msgstr "Wybierz spośród 11 układów galerii (Mozaika, Masonry, Siatka, Karuzela, Slider i inne) lub wybierz gotowy projekt z Biblioteki szablonów. Podgląd na żywo aktualizuje się w trakcie zmiany ustawień."
+
+#: regallery
+msgid "Publishing:"
+msgstr "Publikowanie:"
+
+#: regallery
+msgid "Once saved, easily embed your gallery into any page or post using your preferred page builder or the gallery shortcode."
+msgstr "Po zapisaniu łatwo osadzisz galerię na dowolnej stronie lub we wpisie za pomocą ulubionego kreatora stron albo shortcode'u galerii."
+
+#: regallery
+msgid "Overview"
+msgstr "Przegląd"
+
+#: regallery
+msgid "You can display your gallery on any page or post using one of the following methods:"
+msgstr "Możesz wyświetlić galerię na dowolnej stronie lub we wpisie, używając jednej z poniższych metod:"
+
+#: regallery
+msgid "Page Builders & Block Editor"
+msgstr "Kreatory stron i Edytor blokowy"
+
+#: regallery
+msgid "Watch video tutorial"
+msgstr "Obejrzyj poradnik wideo"
+
+#: regallery
+msgid "Or just paste the shortcode into any builder widget:"
+msgstr "Lub po prostu wklej shortcode w dowolnym widżecie kreatora stron:"
+
+#: regallery
+msgid "For theme template files, use the PHP code:"
+msgstr "W plikach szablonów motywu użyj kodu PHP:"
+
+#: regallery
+msgid "Publishing"
+msgstr "Publikowanie"
+
+#: regallery
+msgid "For more information:"
+msgstr "Więcej informacji:"
+
+#: regallery
+msgid "Documentation"
+msgstr "Dokumentacja"
+
+#: regallery
+msgid "Video Tutorials"
+msgstr "Poradniki wideo"
+
+#: regallery
+msgid "WordPress Support Forum"
+msgstr "Forum wsparcia WordPress"
+
+#: regallery
+msgid "Leave a Review"
+msgstr "Wystaw opinię"
+
+#: regallery
+msgid "Responsive & Mobile-Optimized Galleries"
+msgstr "Responsywne galerie zoptymalizowane pod kątem urządzeń mobilnych"
+
+#: regallery
+msgid "Multiple Gallery Layouts"
+msgstr "Wiele układów galerii"
+
+#: regallery
+msgid "Live Preview Builder"
+msgstr "Kreator z podglądem na żywo"
+
+#: regallery
+msgid "Lightbox Viewing Experience"
+msgstr "Wygodne przeglądanie w oknie Lightbox"
+
+#: regallery
+msgid "SEO-Friendly & Performance-Focused"
+msgstr "Przyjazne dla SEO i zorientowane na wydajność"
+
+#: regallery
+msgid "Drag-and-Drop Simplicity"
+msgstr "Prostota przeciągania i upuszczania"
+
+#: regallery
+msgid "Main Features & Solutions"
+msgstr "Główne funkcje i rozwiązania"
+
+#: regallery
+msgid "Create demo gallery"
+msgstr "Utwórz galerię demonstracyjną"
+
+#: regallery
+msgid "Pre-Built Templates & Template Library"
+msgstr "Gotowe szablony i biblioteka szablonów"
+
+#: regallery
+msgid "AI Automation for Text & Metadata"
+msgstr "Automatyzacja AI dla tekstów i metadanych"
+
+#: regallery
+msgid "eCommerce & Mixed Galleries"
+msgstr "Galerie eCommerce i mieszane"
+
+#: regallery
+msgid "Branding, Watermarks & White Labeling"
+msgstr "Branding, znaki wodne i White Label"
+
+#: regallery
+msgid "Advanced Customization & Premium Support"
+msgstr "Zaawansowana personalizacja i wsparcie premium"
+
+#: regallery
+msgid "Why upgrade to %s Pro?"
+msgstr "Dlaczego warto przejść na %s Pro?"
+
+#: regallery
+msgid "Selected source is not available on this site."
+msgstr "Wybrane źródło nie jest dostępne w tej witrynie."
+
+#: regallery
+msgid "Imported Gallery"
+msgstr "Zaimportowana galeria"
+
+#: regallery
+msgid "Gallery updated successfully."
+msgstr "Galeria została pomyślnie zaktualizowana."
+
+#: regallery
+msgid "Gallery imported successfully."
+msgstr "Galeria została pomyślnie zaimportowana."
+
+#: regallery
+msgid "Imported image"
+msgstr "Zaimportowany obraz"
+
+#: regallery
+msgid "Failed to create Re Gallery post."
+msgstr "Nie udało się utworzyć wpisu Re Gallery."
+
+#: regallery
+msgid "Failed to update Re Gallery post."
+msgstr "Nie udało się zaktualizować wpisu Re Gallery."
+
+#: regallery
+msgid "Migration source is not supported."
+msgstr "Źródło migracji nie jest obsługiwane."
+
+#: regallery
+msgid "10Web Photo Gallery"
+msgstr "10Web Photo Gallery"
+
+#: regallery
+msgid "10Web Photo Gallery tables were not found."
+msgstr "Nie znaleziono tabel 10Web Photo Gallery."
+
+#: regallery
+msgid "Invalid 10Web gallery."
+msgstr "Nieprawidłowa galeria 10Web."
+
+#: regallery
+msgid "10Web gallery not found."
+msgstr "Nie znaleziono galerii 10Web."
+
+#: regallery
+msgid "Imported 10Web Gallery"
+msgstr "Zaimportowana galeria 10Web"
+
+#: regallery
+msgid "Invalid 10Web gallery identifier."
+msgstr "Nieprawidłowy identyfikator galerii 10Web."
+
+#: regallery
+msgid "(Shortcode #%d)"
+msgstr "(Shortcode #%d)"
+
+#: regallery
+msgid "Imported 10Web image"
+msgstr "Zaimportowany obraz 10Web"
+
+#: regallery
+msgid "Invalid Envira gallery."
+msgstr "Nieprawidłowa galeria Envira."
+
+#: regallery
+msgid "Imported Envira Gallery"
+msgstr "Zaimportowana galeria Envira"
+
+#: regallery
+msgid "Invalid FooGallery gallery."
+msgstr "Nieprawidłowa galeria FooGallery."
+
+#: regallery
+msgid "Imported FooGallery"
+msgstr "Zaimportowana galeria FooGallery"
+
+#: regallery
+msgid "Gutenberg Gallery"
+msgstr "Galeria Gutenberga"
+
+#: regallery
+msgid "Invalid Gutenberg gallery identifier."
+msgstr "Nieprawidłowy identyfikator galerii Gutenberga."
+
+#: regallery
+msgid "Gutenberg source post not found."
+msgstr "Nie znaleziono wpisu źródłowego Gutenberga."
+
+#: regallery
+msgid "Gutenberg gallery shortcode not found."
+msgstr "Nie znaleziono shortcode'u galerii Gutenberga."
+
+#: regallery
+msgid "Imported Gutenberg Gallery"
+msgstr "Zaimportowana galeria Gutenberga"
+
+#: regallery
+msgid "Gutenberg gallery block not found."
+msgstr "Nie znaleziono bloku galerii Gutenberga."
+
+#: regallery
+msgid "Source post not found for Gutenberg gallery."
+msgstr "Nie znaleziono wpisu źródłowego dla galerii Gutenberga."
+
+#: regallery
+msgid "Migrate Galleries"
+msgstr "Migracja galerii"
+
+#: regallery
+msgid "Loading..."
+msgstr "Ładowanie..."
+
+#: regallery
+msgid "Loading sources..."
+msgstr "Ładowanie źródeł..."
+
+#: regallery
+msgid "Loading galleries..."
+msgstr "Ładowanie galerii..."
+
+#: regallery
+msgid "Importing galleries..."
+msgstr "Importowanie galerii..."
+
+#: regallery
+msgid "Load galleries"
+msgstr "Wczytaj galerie"
+
+#: regallery
+msgid "Import selected"
+msgstr "Importuj zaznaczone"
+
+#: regallery
+msgid "No galleries found."
+msgstr "Nie znaleziono galerii."
+
+#: regallery
+msgid "Select source"
+msgstr "Wybierz źródło"
+
+#: regallery
+msgid "Select galleries to import."
+msgstr "Wybierz galerie do zaimportowania."
+
+#: regallery
+msgid "Only not migrated galleries were selected. Select at least one gallery that has not been migrated yet, or confirm importing migrated galleries too."
+msgstr "Wybrano wyłącznie niezmigrowane galerie. Wybierz co najmniej jedną galerię, która nie została jeszcze zmigrowana, lub potwierdź również import zmigrowanych galerii."
+
+#: regallery
+msgid "Migration finished."
+msgstr "Migracja zakończona."
+
+#: regallery
+msgid "One or more selected galleries have already been migrated. Confirm to migrate them again, or cancel to migrate only galleries that have not been migrated yet."
+msgstr "Co najmniej jedna z wybranych galerii została już zmigrowana. Potwierdź, aby zmigrować je ponownie, lub anuluj, aby zmigrować tylko te galerie, które nie zostały jeszcze zmigrowane."
+
+#: regallery
+msgid "Migration notice"
+msgstr "Powiadomienie o migracji"
+
+#: regallery
+msgid "Migrate all selected"
+msgstr "Migruj wszystkie zaznaczone"
+
+#: regallery
+msgid "Only not migrated"
+msgstr "Tylko niezmigrowane"
+
+#: regallery
+msgid "Close dialog"
+msgstr "Zamknij okno"
+
+#: regallery
+msgid "Not installed"
+msgstr "Niezainstalowano"
+
+#: regallery
+msgid "All sources"
+msgstr "Wszystkie źródła"
+
+#: regallery
+msgid "Gallery title"
+msgstr "Tytuł galerii"
+
+#: regallery
+msgid "Status"
+msgstr "Status"
+
+#: regallery
+msgid "Replace shortcode"
+msgstr "Zastąp shortcode"
+
+#: regallery
+msgid "Migrated"
+msgstr "Zmigrowana"
+
+#: regallery
+msgid "Not migrated"
+msgstr "Niezmigrowana"
+
+#: regallery
+msgid "Replaced"
+msgstr "Zastąpiono"
+
+#: regallery
+msgid "Not supported"
+msgstr "Nieobsługiwane"
+
+#: regallery
+msgid "Replacing shortcodes..."
+msgstr "Zastępowanie shortcode'ów..."
+
+#: regallery
+msgid "Galleries replaced successfully."
+msgstr "Galerie zostały pomyślnie zastąpione."
+
+#: regallery
+msgid "No matching galleries were found."
+msgstr "Nie znaleziono pasujących galerii."
+
+#: regallery
+msgid "Confirm replacement"
+msgstr "Potwierdź zastąpienie"
+
+#: regallery
+msgid "Replace all matching galleries with the migrated gallery?"
+msgstr "Zastąpić wszystkie pasujące galerie zmigrowaną galerią?"
+
+#: regallery
+msgid "Replace now"
+msgstr "Zastąp teraz"
+
+#: regallery
+msgid "items"
+msgstr "elementów"
+
+#: regallery
+msgid "First page"
+msgstr "Pierwsza strona"
+
+#: regallery
+msgid "Previous page"
+msgstr "Poprzednia strona"
+
+#: regallery
+msgid "Next page"
+msgstr "Następna strona"
+
+#: regallery
+msgid "Last page"
+msgstr "Ostatnia strona"
+
+#: regallery
+msgid "Current page"
+msgstr "Bieżąca strona"
+
+#: regallery
+msgid "of"
+msgstr "z"
+
+#: regallery
+msgid "Something went wrong."
+msgstr "Coś poszło nie tak."
+
+#: regallery
+msgid "You do not have sufficient permissions to access this page."
+msgstr "Nie masz wystarczających uprawnień, aby uzyskać dostęp do tej strony."
+
+#: regallery
+msgid "Universal Gallery Migration"
+msgstr "Uniwersalna migracja galerii"
+
+#: regallery
+msgid "Filter by source"
+msgstr "Filtruj według źródła"
+
+#: regallery
+msgid "Filter"
+msgstr "Filtruj"
+
+#: regallery
+msgid "Replace gallery"
+msgstr "Zastąp galerię"
+
+#: regallery
+msgid "Migrate"
+msgstr "Migruj"
+
+#: regallery
+msgid "Only migrate not migrated"
+msgstr "Migruj tylko niezmigrowane"
+
+#: regallery
+msgid "Please provide gallery IDs to import."
+msgstr "Podaj identyfikatory galerii do zaimportowania."
+
+#: regallery
+msgid "Missing source or gallery IDs."
+msgstr "Brak źródła lub identyfikatorów galerii."
+
+#: regallery
+msgid "No migrated gallery was found for this source gallery."
+msgstr "Nie znaleziono zmigrowanej galerii dla tej galerii źródłowej."
+
+#: regallery
+msgid "Shortcode/block replacement is not supported for this source."
+msgstr "Zastępowanie shortcode'ów/bloków nie jest obsługiwane dla tego źródła."
+
+#: regallery
+msgid "Permission denied."
+msgstr "Brak uprawnień."
+
+#: regallery
+msgid "Missing nonce."
+msgstr "Brak klucza nonce."
+
+#: gallery.php
+msgid "URL"
+msgstr "Adres URL"
+
+#: gallery.php
+msgid "Hover Image"
+msgstr "Obraz po najechaniu"
+
+#: gallery.php
+msgid "Optional second image shown on hover when a Second Image hover effect is selected."
+msgstr "Opcjonalny drugi obraz wyświetlany po najechaniu kursorem, gdy wybrano efekt najechania z drugim obrazem."
+
+#: gallery.php
+msgid "Change"
+msgstr "Zmień"
+
+#: gallery.php
+msgid "Select Image"
+msgstr "Wybierz obraz"
+
+#: gallery.php
+msgid "Select Hover Image"
+msgstr "Wybierz obraz po najechaniu"
+
+#: gallery.php
+msgid "Use as Hover Image"
+msgstr "Użyj jako obrazu po najechaniu"
+
+#: assets/js/wp-gallery.js
+msgid "Try all PRO features risk-free for %d days."
+msgstr "Wypróbuj wszystkie funkcje PRO bez ryzyka przez %d dni."
+
+#: assets/js/wp-gallery.js
+msgid "with a %d-day free trial"
+msgstr "z %d-dniowym bezpłatnym okresem próbnym"

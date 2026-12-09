@@ -18,89 +18,89 @@ msgstr ""
 
 #: assets/js/wp-gallery/wp-gallery.70.fe24d916.chunk.js:1
 msgid "number"
-msgstr ""
+msgstr "数値"
 
 #: builders/beaverbuilder/beaverbuilder.php:7
 msgid "General"
-msgstr ""
+msgstr "一般"
 
 #: builders/beaverbuilder/beaverbuilder.php:13 builders/bricks/bricks.php:16
 #: builders/bricks/bricks.php:23 builders/wpbakery/wpbakery.php:27
 #: framework/REACGLibrary.php:178 framework/REACGLibrary.php:201
 msgid "Select gallery"
-msgstr ""
+msgstr "ギャラリーを選択"
 
 #: builders/beaverbuilder/beaverbuilder.php:16 builders/bricks/bricks.php:25
 #: builders/divi/includes/REACGDiviModule.php:45
 #: builders/elementor/elementor.php:60 builders/wpbakery/wpbakery.php:31
 #, php-format
 msgid "Add/edit galleries %1$shere%2$s."
-msgstr ""
+msgstr "ギャラリーの追加・編集は%1$sこちら%2$s。"
 
 #: builders/beaverbuilder/beaverbuilder.php:30
 msgid "Media"
-msgstr ""
+msgstr "メディア"
 
 #: builders/bricks/bricks.php:31 builders/divi/includes/REACGDiviModule.php:48
 #: builders/elementor/elementor.php:69
 msgid "Enable options section"
-msgstr ""
+msgstr "オプションセクションを有効にする"
 
 #: builders/bricks/bricks.php:34
 msgid "Visible only in editor mode."
-msgstr ""
+msgstr "エディターモードでのみ表示されます。"
 
 #: builders/divi/includes/REACGDiviModule.php:52
 #: builders/elementor/elementor.php:73
 msgid "No"
-msgstr ""
+msgstr "いいえ"
 
 #: builders/divi/includes/REACGDiviModule.php:53
 #: builders/elementor/elementor.php:72
 msgid "Yes"
-msgstr ""
+msgstr "はい"
 
 #: builders/divi/includes/REACGDiviModule.php:58
 #: builders/elementor/elementor.php:75
 msgid "The options will be visible only in editor mode."
-msgstr ""
+msgstr "オプションはエディターモードでのみ表示されます。"
 
 #: builders/elementor/elementor.php:49
 msgid "Basic"
-msgstr ""
+msgstr "基本"
 
 #: framework/REACGLibrary.php:185 framework/REACGLibrary.php:204
 msgid "All Images"
-msgstr ""
+msgstr "すべての画像"
 
 #: framework/REACGLibrary.php:193 framework/REACGLibrary.php:207
 #: includes/gallery.php:459 includes/gallery.php:1675 includes/posts.php:178
 msgid "(no title)"
-msgstr ""
+msgstr "(タイトルなし)"
 
 #: framework/REACGLibrary.php:226
 msgid "Missing gallery ID."
-msgstr ""
+msgstr "ギャラリーIDがありません。"
 
 #: framework/REACGLibrary.php:231
 msgid "There is no such a gallery."
-msgstr ""
+msgstr "そのようなギャラリーはありません。"
 
 #: gallery.php:142 gallery.php:144
 msgid "Posts"
-msgstr ""
+msgstr "投稿"
 
 #: gallery.php:143 gallery.php:145
 msgid "Pages"
-msgstr ""
+msgstr "固定ページ"
 
 #: gallery.php:149 gallery.php:150
 msgid "WooCommerce Products"
-msgstr ""
+msgstr "WooCommerce 商品"
 
 #: gallery.php:154
 msgid "Upgrade to Pro"
-msgstr ""
+msgstr "Proにアップグレード"
 
 #: gallery.php:288
 msgid "Load more"
@@ -116,125 +116,125 @@ msgstr "データがありません。"
 
 #: gallery.php:320
 msgid "Insert"
-msgstr ""
+msgstr "挿入"
 
 #: gallery.php:321
 msgid "Update"
-msgstr ""
+msgstr "更新"
 
 #: gallery.php:322
 msgid "Update video cover"
-msgstr ""
+msgstr "動画カバーを更新"
 
 #: gallery.php:323 includes/gallery.php:1612
 msgid "Edit"
-msgstr ""
+msgstr "編集"
 
 #: gallery.php:324 includes/gallery.php:1611
 msgid "Edit video cover"
-msgstr ""
+msgstr "動画カバーを編集"
 
 #: gallery.php:325
 msgid "Choose images"
-msgstr ""
+msgstr "画像を選択"
 
 #: gallery.php:326
 msgid "Generate"
-msgstr ""
+msgstr "生成"
 
 #: gallery.php:327
 msgid "Regenerate"
-msgstr ""
+msgstr "再生成"
 
 #: gallery.php:328
 msgid "Proceed"
-msgstr ""
+msgstr "続行"
 
 #: gallery.php:329
 msgid "Title is required. Make sure it accurately describes the image."
-msgstr ""
+msgstr "タイトルは必須です。画像を正確に説明する内容にしてください。"
 
 #: gallery.php:330
 msgid "Additional Notes"
-msgstr ""
+msgstr "追加メモ"
 
 #: gallery.php:331
 msgid ""
 "You can add additional notes here to help generate a more accurate text."
-msgstr ""
+msgstr "より正確なテキストを生成するために、ここに追加メモを入力できます。"
 
 #: gallery.php:332
 msgid "Generative AI Title"
-msgstr ""
+msgstr "生成AI タイトル"
 
 #: gallery.php:333
 msgid "Generated Title"
-msgstr ""
+msgstr "生成されたタイトル"
 
 #: gallery.php:334
 msgid "The title will be generated based on the image."
-msgstr ""
+msgstr "タイトルは画像に基づいて生成されます。"
 
 #: gallery.php:335
 msgid "Generative AI Caption"
-msgstr ""
+msgstr "生成AI キャプション"
 
 #: gallery.php:336
 msgid "Generated Caption"
-msgstr ""
+msgstr "生成されたキャプション"
 
 #: gallery.php:337
 msgid "The caption will be generated based on the image."
-msgstr ""
+msgstr "キャプションは画像に基づいて生成されます。"
 
 #: gallery.php:338
 msgid ""
 "The text will be generated based on the image title. Please ensure that the "
 "title is not empty and accurately describes the image."
-msgstr ""
+msgstr "テキストは画像タイトルに基づいて生成されます。タイトルが空でなく、画像を正確に説明していることを確認してください。"
 
 #: gallery.php:339
 msgid "Generative AI Description"
-msgstr ""
+msgstr "生成AI 説明"
 
 #: gallery.php:340
 msgid "Generated Description"
-msgstr ""
+msgstr "生成された説明"
 
 #: gallery.php:341
 msgid "Generative AI Alt"
-msgstr ""
+msgstr "生成AI Alt"
 
 #: gallery.php:342
 msgid "Generated Alt"
-msgstr ""
+msgstr "生成されたAlt"
 
 #: gallery.php:343
 msgid ""
 "Use our built-in AI tools to instantly generate a Title, Caption, "
 "Description, and Alt text. Ideal for better SEO and accessibility."
-msgstr ""
+msgstr "内蔵のAIツールを使用して、タイトル、キャプション、説明、代替テキストを即座に生成します。SEOとアクセシビリティの向上に最適です。"
 
 #: gallery.php:344
 msgid "Please enter license key."
-msgstr ""
+msgstr "ライセンスキーを入力してください。"
 
 #: gallery.php:389
 msgid "Display images with various visual effects in responsive gallery."
-msgstr ""
+msgstr "レスポンシブギャラリーでさまざまな視覚効果を使って画像を表示します。"
 
 #: gallery.php:390
 msgid "Create new gallery or select the existing one."
-msgstr ""
+msgstr "新しいギャラリーを作成するか、既存のギャラリーを選択してください。"
 
 #: gallery.php:391
 msgid "Create new gallery"
-msgstr ""
+msgstr "新しいギャラリーを作成"
 
 #: includes/admin-notices.php:42
 #, php-format
 msgid "That’s awesome!%s"
-msgstr ""
+msgstr "素晴らしいですね！%s"
 
 #: includes/admin-notices.php:44
 #, php-format
@@ -243,521 +243,3161 @@ msgid ""
 "we’d really appreciate it if you could share your experience by leaving a "
 "quick review on WordPress.org.%3$sYour feedback helps us improve and helps "
 "others discover out plugin!"
-msgstr ""
+msgstr "%1$s をしばらくご利用いただきありがとうございます。%2$sお気に召していただけましたら、WordPress.org に簡単なレビューをご投稿いただけると大変励みになります。%3$s皆様のご意見がプラグインの改善と、他のユーザーへの紹介につながります！"
 
 #: includes/admin-notices.php:50
 msgid "Yes, I’d love to!"
-msgstr ""
+msgstr "はい、ぜひ！"
 
 #: includes/admin-notices.php:59
 msgid "Maybe later"
-msgstr ""
+msgstr "後でする"
 
 #: includes/admin-notices.php:85
 msgid "Dismiss this notice."
-msgstr ""
+msgstr "この通知を閉じる。"
 
 #: includes/deactivate.php:23
 msgid "It is hard to use"
-msgstr ""
+msgstr "使いにくい"
 
 #: includes/deactivate.php:24
 msgid "I didn't find the features I needed"
-msgstr ""
+msgstr "必要な機能が見つからなかった"
 
 #: includes/deactivate.php:25
 msgid "It's a temporary deactivation"
-msgstr ""
+msgstr "一時的な無効化"
 
 #: includes/deactivate.php:26
 msgid "I'm open to a quick call to fix this together"
-msgstr ""
+msgstr "一緒に解決するため短時間の通話に対応可能"
 
 #: includes/deactivate.php:34
 msgid "Quick feedback"
-msgstr ""
+msgstr "簡単なフィードバック"
 
 #: includes/deactivate.php:39
 msgid "We are sorry to see you go!"
-msgstr ""
+msgstr "ご利用終了は残念です！"
 
 #: includes/deactivate.php:40
 msgid ""
 "If you have a moment, please share your thoughts: it helps us improve and "
 "make things better for everyone."
-msgstr ""
+msgstr "お時間がありましたら、ご意見をお聞かせください。皆様にとってより良いプラグインにするための改善に役立てます。"
 
 #: includes/deactivate.php:58
 msgid "Please describe the deactivation reason:"
-msgstr ""
+msgstr "無効化の理由をご記入ください："
 
 #: includes/deactivate.php:65 includes/form.php:59 includes/gallery.php:1726
 msgid "Please enter your email"
-msgstr ""
+msgstr "メールアドレスを入力してください"
 
 #: includes/deactivate.php:70
 msgid "By submitting this form your email and website URL will be collected!"
-msgstr ""
+msgstr "このフォームを送信すると、メールアドレスとウェブサイトのURLが収集されます。"
 
 #: includes/deactivate.php:75
 msgid "Submit and Deactivate"
-msgstr ""
+msgstr "送信して無効化"
 
 #: includes/deactivate.php:79
 msgid "Skip and Deactivate"
-msgstr ""
+msgstr "スキップして無効化"
 
 #: includes/deactivate.php:103
 msgid "Ask a question"
-msgstr ""
+msgstr "質問する"
 
 #: includes/deactivate.php:105
 msgid "Rate"
-msgstr ""
+msgstr "評価する"
 
 #: includes/deactivate.php:123
 msgid "FAQ"
-msgstr ""
+msgstr "よくある質問"
 
 #: includes/deactivate.php:124 includes/gallery.php:1165
 msgid "Help"
-msgstr ""
+msgstr "ヘルプ"
 
 #: includes/demo.php:450
 msgid "There was a problem with creating the demo galleries!"
-msgstr ""
+msgstr "デモギャラリーの作成中に問題が発生しました！"
 
 #: includes/form.php:18
 msgid "Explore Re Gallery Pro with an Expert"
-msgstr ""
+msgstr "エキスパートと一緒に Re Gallery Pro を体験"
 
 #: includes/form.php:19
 msgid "Technical Question"
-msgstr ""
+msgstr "技術的な質問"
 
 #: includes/form.php:20
 msgid "Plugin Demo"
-msgstr ""
+msgstr "プラグインのデモ"
 
 #: includes/form.php:21
 msgid "I have an issue"
-msgstr ""
+msgstr "問題が発生している"
 
 #: includes/form.php:29 includes/gallery.php:234
 msgid "Talk to a Gallery Expert"
-msgstr ""
+msgstr "ギャラリーエキスパートに相談する"
 
 #: includes/form.php:34
 msgid ""
 "Choose the reason for your call so we can prepare in advance and help you "
 "faster."
-msgstr ""
+msgstr "事前に準備してより迅速にサポートできるよう、通話の理由をお選びください。"
 
 #: includes/form.php:52
 msgid "Please describe the issue:"
-msgstr ""
+msgstr "問題の詳細をご記入ください："
 
 #: includes/form.php:66
 #, php-format
 msgid ""
 "I agree to the %1$sprivacy policy%2$s and allow Re Gallery to contact me "
 "regarding this request."
-msgstr ""
+msgstr "%1$sプライバシーポリシー%2$sに同意し、このリクエストに関して Re Gallery から連絡を受けることを許可します。"
 
 #: includes/form.php:72
 msgid "Schedule My Demo"
-msgstr ""
+msgstr "デモを予約する"
 
 #: includes/form.php:76
 msgid "Cancel"
-msgstr ""
+msgstr "キャンセル"
 
 #: includes/gallery.php:118
 msgid ""
 "HEIC images cannot be uploaded because the Imagick PHP extension is not "
 "installed on this server. Please contact your hosting provider."
-msgstr ""
+msgstr "このサーバーに Imagick PHP 拡張機能がインストールされていないため、HEIC 画像をアップロードできません。ホスティングプロバイダーにお問い合わせください。"
 
 #: includes/gallery.php:123
 msgid ""
 "HEIC images are not supported by the server’s ImageMagick configuration. "
 "Please contact your hosting provider."
-msgstr ""
+msgstr "サーバーの ImageMagick 設定で HEIC 画像がサポートされていません。ホスティングプロバイダーにお問い合わせください。"
 
 #: includes/gallery.php:187
 msgid "Action URL"
-msgstr ""
+msgstr "アクションURL"
 
 #: includes/gallery.php:200
 msgid "Metadata (EXIF)"
-msgstr ""
+msgstr "メタデータ (EXIF)"
 
 #: includes/gallery.php:203
 msgid ""
 "Auto-generated from image metadata on upload. You can edit this text if "
 "needed."
-msgstr ""
+msgstr "アップロード時に画像のメタデータから自動生成されます。必要に応じてこのテキストを編集できます。"
 
 #: includes/gallery.php:235
 msgid "About Us"
-msgstr ""
+msgstr "私たちについて"
 
 #: includes/gallery.php:338
 msgid "Thumbnail"
-msgstr ""
+msgstr "サムネイル"
 
 #: includes/gallery.php:339
 msgid "Shortcode"
-msgstr ""
+msgstr "ショートコード"
 
 #: includes/gallery.php:339
 msgid "Images count"
-msgstr ""
+msgstr "画像数"
 
 #: includes/gallery.php:419
 msgid "No image"
-msgstr ""
+msgstr "画像なし"
 
 #: includes/gallery.php:459
 #, php-format
 msgid "Duplicate “%s”"
-msgstr ""
+msgstr "「%s」を複製"
 
 #: includes/gallery.php:461
 msgid "Duplicate"
-msgstr ""
+msgstr "複製"
 
 #: includes/gallery.php:486
 msgid "(Copy)"
-msgstr ""
+msgstr "(コピー)"
 
 #: includes/gallery.php:1090 includes/gallery.php:1091
 msgid "Add New Gallery"
-msgstr ""
+msgstr "新しいギャラリーを追加"
 
 #: includes/gallery.php:1092
 msgid "Edit Gallery"
-msgstr ""
+msgstr "ギャラリーを編集"
 
 #: includes/gallery.php:1093
 msgid "New Gallery"
-msgstr ""
+msgstr "新規ギャラリー"
 
 #: includes/gallery.php:1094
 msgid "View Gallery"
-msgstr ""
+msgstr "ギャラリーを表示"
 
 #: includes/gallery.php:1095
 msgid "View Galleries"
-msgstr ""
+msgstr "ギャラリー一覧を表示"
 
 #: includes/gallery.php:1096
 msgid "Search Galleries"
-msgstr ""
+msgstr "ギャラリーを検索"
 
 #: includes/gallery.php:1097
 msgid "No galleries found"
-msgstr ""
+msgstr "ギャラリーが見つかりませんでした"
 
 #: includes/gallery.php:1098
 msgid "No galleries found in Trash"
-msgstr ""
+msgstr "ゴミ箱内にギャラリーが見つかりませんでした"
 
 #: includes/gallery.php:1099
 msgid "All Galleries"
-msgstr ""
+msgstr "すべてのギャラリー"
 
 #: includes/gallery.php:1100
 msgid "Filter galleries list"
-msgstr ""
+msgstr "ギャラリーリストを絞り込む"
 
 #: includes/gallery.php:1101
 msgid "Galleries list navigation"
-msgstr ""
+msgstr "ギャラリーリストナビゲーション"
 
 #: includes/gallery.php:1102
 msgid "Galleries list"
-msgstr ""
+msgstr "ギャラリーリスト"
 
 #: includes/gallery.php:1103
 msgid "Gallery Archives"
-msgstr ""
+msgstr "ギャラリーアーカイブ"
 
 #: includes/gallery.php:1104
 msgid "Gallery Attributes"
-msgstr ""
+msgstr "ギャラリー属性"
 
 #: includes/gallery.php:1105
 msgid "Insert into gallery"
-msgstr ""
+msgstr "ギャラリーに挿入"
 
 #: includes/gallery.php:1106
 msgid "Uploaded to this gallery"
-msgstr ""
+msgstr "このギャラリーにアップロード済み"
 
 #: includes/gallery.php:1107
 msgid "Gallery published."
-msgstr ""
+msgstr "ギャラリーを公開しました。"
 
 #: includes/gallery.php:1108
 msgid "Gallery published privately."
-msgstr ""
+msgstr "ギャラリーを非公開で公開しました。"
 
 #: includes/gallery.php:1109
 msgid "Gallery reverted to draft."
-msgstr ""
+msgstr "ギャラリーを下書きに戻しました。"
 
 #: includes/gallery.php:1110
 msgid "Gallery trashed."
-msgstr ""
+msgstr "ギャラリーをゴミ箱に移動しました。"
 
 #: includes/gallery.php:1111
 msgid "Gallery scheduled."
-msgstr ""
+msgstr "ギャラリーを予約公開しました。"
 
 #: includes/gallery.php:1112
 msgid "Gallery updated."
-msgstr ""
+msgstr "ギャラリーを更新しました。"
 
 #: includes/gallery.php:1113
 msgid "Gallery Link"
-msgstr ""
+msgstr "ギャラリーリンク"
 
 #: includes/gallery.php:1114
 msgid "A link to a gallery"
-msgstr ""
+msgstr "ギャラリーへのリンク"
 
 #: includes/gallery.php:1152
 msgid "Images"
-msgstr ""
+msgstr "画像"
 
 #: includes/gallery.php:1153
 msgid "Settings"
-msgstr ""
+msgstr "設定"
 
 #: includes/gallery.php:1154
 msgid "Preview"
-msgstr ""
+msgstr "プレビュー"
 
 #: includes/gallery.php:1158
 msgid "License"
-msgstr ""
+msgstr "ライセンス"
 
 #: includes/gallery.php:1167
 msgid "Custom CSS"
-msgstr ""
+msgstr "カスタムCSS"
 
 #: includes/gallery.php:1185
 msgid "Gutenberg Block"
-msgstr ""
+msgstr "Gutenberg ブロック"
 
 #: includes/gallery.php:1191
 msgid "Elementor Widget"
-msgstr ""
+msgstr "Elementor ウィジェット"
 
 #: includes/gallery.php:1197
 msgid "Divi Builder Module"
-msgstr ""
+msgstr "Divi Builder モジュール"
 
 #: includes/gallery.php:1203
 msgid "WPBakery Builder Element"
-msgstr ""
+msgstr "WPBakery Builder 要素"
 
 #: includes/gallery.php:1209
 msgid "Beaver Builder Module"
-msgstr ""
+msgstr "Beaver Builder モジュール"
 
 #: includes/gallery.php:1215
 msgid "Bricks Builder Element"
-msgstr ""
+msgstr "Bricks Builder 要素"
 
 #: includes/gallery.php:1222
 msgid "You can insert the gallery into a post or page using:"
-msgstr ""
+msgstr "次の方法で投稿や固定ページにギャラリーを挿入できます："
 
 #: includes/gallery.php:1232
 msgid "How to"
-msgstr ""
+msgstr "使い方"
 
 #: includes/gallery.php:1249
 msgid "Or just paste the shortcode into any builder:"
-msgstr ""
+msgstr "または、任意のビルダーにショートコードを貼り付けるだけです："
 
 #: includes/gallery.php:1253
 msgid "Paste the shortcode into a post or page to show the gallery:"
-msgstr ""
+msgstr "投稿または固定ページにショートコードを貼り付けてギャラリーを表示します："
 
 #: includes/gallery.php:1278
 #, php-format
 msgid "You're using the free version of %s - no license needed. Enjoy!"
-msgstr ""
+msgstr "%s の無料版をご利用中です。ライセンスは不要ですのでお楽しみください！"
 
 #: includes/gallery.php:1285
 #, php-format
 msgid "To unlock more features consider %s."
-msgstr ""
+msgstr "さらに多くの機能を利用するには、%sをご検討ください。"
 
 #: includes/gallery.php:1285
 msgid "upgrading to PRO"
-msgstr ""
+msgstr "PRO版へのアップグレード"
 
 #: includes/gallery.php:1292
 #, php-format
 msgid ""
 "Already purchased? Simply enter your license key below to activate %s PRO!"
-msgstr ""
+msgstr "すでにご購入済みですか？以下にライセンスキーを入力するだけで %s PRO を有効化できます！"
 
 #: includes/gallery.php:1296
 msgid "Paste license key here"
-msgstr ""
+msgstr "ここにライセンスキーを貼り付け"
 
 #: includes/gallery.php:1301
 msgid "Activate Pro version"
-msgstr ""
+msgstr "Pro版を有効化"
 
 #: includes/gallery.php:1309
 #, php-format
 msgid "%s PRO version is active!"
-msgstr ""
+msgstr "%s PRO版が有効です！"
 
 #: includes/gallery.php:1315
 msgid "Deactivate Pro version"
-msgstr ""
+msgstr "Pro版を無効化"
 
 #: includes/gallery.php:1613
 msgid "Remove"
-msgstr ""
+msgstr "削除"
 
 #: includes/gallery.php:1680
 msgid "All Images Template"
-msgstr ""
+msgstr "すべての画像テンプレート"
 
 #: includes/gallery.php:1687
 msgid "There is no such a template."
-msgstr ""
+msgstr "そのようなテンプレートはありません。"
 
 #: includes/gallery.php:1718
 msgid "Important updates & improvements"
-msgstr ""
+msgstr "重要なお知らせと機能改善"
 
 #: includes/gallery.php:1721
 msgid ""
 "Opt in to receive email notifications about security and feature updates, "
 "helpful tips, and occasional offers. Sharing basic WordPress environment "
 "info helps us improve compatibility and deliver a better gallery experience."
-msgstr ""
+msgstr "セキュリティや機能のアップデート、役立つヒント、特別なお知らせをメールで受け取るよう登録します。基本的な WordPress 環境情報の共有にご協力いただくことで、互換性の向上とより良いギャラリー体験の提供に役立ちます。"
 
 #: includes/gallery.php:1730
 msgid "Allow & Continue"
-msgstr ""
+msgstr "許可して続行"
 
 #: includes/gallery.php:1734
 msgid "Skip"
-msgstr ""
+msgstr "スキップ"
 
 #: includes/options.php:660
 msgid "Nothing to save."
-msgstr ""
+msgstr "保存する内容がありません。"
 
 #: includes/options.php:689
 msgid "Nothing saved."
-msgstr ""
+msgstr "何も保存されませんでした。"
 
 #: includes/options.php:1040
 msgid "Settings successfully reset."
-msgstr ""
+msgstr "設定をリセットしました。"
 
 #: includes/options.php:1044
 msgid "Settings already reset."
-msgstr ""
+msgstr "設定はすでにリセットされています。"
 
 #: includes/posts.php:85
 msgid "Manual selection"
-msgstr ""
+msgstr "手動選択"
 
 #: includes/posts.php:93
 msgid "Dynamic gallery already added"
-msgstr ""
+msgstr "動的ギャラリーはすでに追加されています"
 
 #: includes/posts.php:100
 msgid "Dynamic"
-msgstr ""
+msgstr "動的"
 
 #: includes/posts.php:109
 msgid "OR"
-msgstr ""
+msgstr "OR"
 
 #: includes/posts.php:109
 msgid "AND"
-msgstr ""
+msgstr "AND"
 
 #: includes/posts.php:131
 msgid "Taxonomies"
-msgstr ""
+msgstr "タクソノミー"
 
 #: includes/posts.php:154
 msgid "Relation"
-msgstr ""
+msgstr "関係"
 
 #: includes/posts.php:170
 #, php-format
 msgid "Exclude %s"
-msgstr ""
+msgstr "%s を除外"
 
 #: includes/posts.php:197
 #, php-format
 msgid "Exclude %s without images"
-msgstr ""
+msgstr "画像のない %s を除外"
 
 #: includes/posts.php:205
 #, php-format
 msgid "%s count"
-msgstr ""
+msgstr "%s 件数"
 
 #: includes/posts.php:208
 msgid "All"
-msgstr ""
+msgstr "すべて"
 
 #: includes/posts.php:215
 msgid "Custom"
-msgstr ""
+msgstr "カスタム"
 
 #: includes/posts.php:239
 msgid "Date"
-msgstr ""
+msgstr "日付"
 
 #: includes/posts.php:240
 msgid "Title"
-msgstr ""
+msgstr "タイトル"
 
 #: includes/posts.php:241
 msgid "Comment count"
-msgstr ""
+msgstr "コメント数"
 
 #: includes/posts.php:242
 msgid "Menu order"
-msgstr ""
+msgstr "メニュー順"
 
 #: includes/posts.php:253
 msgid "Ascending"
-msgstr ""
+msgstr "昇順"
 
 #: includes/posts.php:254
 msgid "Descending"
-msgstr ""
+msgstr "降順"
 
 #: includes/posts.php:279
 msgid "Order"
-msgstr ""
+msgstr "順序"
 
 #: includes/posts.php:280
 msgid "Order by"
-msgstr ""
+msgstr "並び替え基準"
 
 #: includes/posts.php:333
 msgid "Deselect"
-msgstr ""
+msgstr "選択解除"
 
 #: includes/posts.php:346
 msgid "No items found."
-msgstr ""
+msgstr "項目が見つかりませんでした。"
+
+#: assets/js/wp-gallery.js
+msgid "&rdquo; with images will replace the current media items in this gallery. Your existing files will remain in the Media Library."
+msgstr "&rdquo;（画像付き）をインポートすると、このギャラリー内の現在のメディア項目が置き換わります。既存のファイルはメディアライブラリに残ります。"
+
+#: assets/js/wp-gallery.js
+msgid "Activate a search field that allows users to find gallery items by matching keywords in the title, description, alt text, or caption."
+msgstr "タイトル、説明、代替テキスト、キャプションのキーワードに一致するギャラリー項目をユーザーが検索できる検索フィールドを有効にします。"
+
+#: assets/js/wp-gallery.js
+msgid "Active background color"
+msgstr "アクティブ時の背景色"
+
+#: assets/js/wp-gallery.js
+msgid "Active button color"
+msgstr "アクティブ時のボタン色"
+
+#: assets/js/wp-gallery.js
+msgid "Active dot color"
+msgstr "アクティブ時のドット色"
+
+#: assets/js/wp-gallery.js
+msgid "Active text color"
+msgstr "アクティブ時の文字色"
+
+#: assets/js/wp-gallery.js
+msgid "Alignement"
+msgstr "配置"
+
+#: assets/js/wp-gallery.js
+msgid "Alignment"
+msgstr "配置"
+
+#: assets/js/wp-gallery.js
+msgid "All button text"
+msgstr "「すべて」ボタンのテキスト"
+
+#: assets/js/wp-gallery.js
+msgid "Animation"
+msgstr "アニメーション"
+
+#: assets/js/wp-gallery.js
+msgid "Animation speed"
+msgstr "アニメーション速度"
+
+#: assets/js/wp-gallery.js
+msgid "Appearance"
+msgstr "外観"
+
+#: assets/js/wp-gallery.js
+msgid "Applies a non-destructive watermark overlay. The original image remains unchanged."
+msgstr "非破壊的な透かしオーバーレイを適用します。元の画像は変更されません。"
+
+#: assets/js/wp-gallery.js
+msgid "Arrows color"
+msgstr "矢印の色"
+
+#: assets/js/wp-gallery.js
+msgid "Arrows size (px)"
+msgstr "矢印のサイズ (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Aspect ratio"
+msgstr "アスペクト比"
+
+#: assets/js/wp-gallery.js
+msgid "Auto"
+msgstr "自動"
+
+#: assets/js/wp-gallery.js
+msgid "Auto height"
+msgstr "自動高さ"
+
+#: assets/js/wp-gallery.js
+msgid "Auto: Buttons on desktop and dropdown on mobile."
+msgstr "自動：デスクトップではボタン、モバイルではドロップダウンで表示します。"
+
+#: assets/js/wp-gallery.js
+msgid "Autoplay"
+msgstr "自動再生"
+
+#: assets/js/wp-gallery.js
+msgid "Autoplay speed"
+msgstr "自動再生の速度"
+
+#: assets/js/wp-gallery.js
+msgid "Available images are automatically divided between rows, and adjacent rows scroll in opposite directions."
+msgstr "利用可能な画像は自動的に複数の行に分割され、隣接する行は逆方向にスクロールします。"
+
+#: assets/js/wp-gallery.js
+msgid "Background color"
+msgstr "背景色"
+
+#: assets/js/wp-gallery.js
+msgid "Border"
+msgstr "枠線"
+
+#: assets/js/wp-gallery.js
+msgid "Border (px)"
+msgstr "枠線 (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Border color"
+msgstr "枠線の色"
+
+#: assets/js/wp-gallery.js
+msgid "Border radius"
+msgstr "角丸"
+
+#: assets/js/wp-gallery.js
+msgid "Border radius (%)"
+msgstr "角丸 (%)"
+
+#: assets/js/wp-gallery.js
+msgid "Border radius (px)"
+msgstr "角丸 (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Bottom"
+msgstr "下"
+
+#: assets/js/wp-gallery.js
+msgid "Browse Templates"
+msgstr "テンプレートを閲覧"
+
+#: assets/js/wp-gallery.js
+msgid "Button CSS class"
+msgstr "ボタンのCSSクラス"
+
+#: assets/js/wp-gallery.js
+msgid "Button border color"
+msgstr "ボタンの枠線色"
+
+#: assets/js/wp-gallery.js
+msgid "Button border radius"
+msgstr "ボタンの角丸"
+
+#: assets/js/wp-gallery.js
+msgid "Button border size"
+msgstr "ボタンの枠線サイズ"
+
+#: assets/js/wp-gallery.js
+msgid "Button color"
+msgstr "ボタンの色"
+
+#: assets/js/wp-gallery.js
+msgid "Button text"
+msgstr "ボタンのテキスト"
+
+#: assets/js/wp-gallery.js
+msgid "Button text color"
+msgstr "ボタンの文字色"
+
+#: assets/js/wp-gallery.js
+msgid "Button text size"
+msgstr "ボタンの文字サイズ"
+
+#: assets/js/wp-gallery.js
+msgid "Buttons"
+msgstr "ボタン"
+
+#: assets/js/wp-gallery.js
+msgid "Buttons: Pill buttons always visible."
+msgstr "ボタン：ピル型ボタンを常に表示します。"
+
+#: assets/js/wp-gallery.js
+msgid "Center"
+msgstr "中央"
+
+#: assets/js/wp-gallery.js
+msgid "Choose from 70+ ready-made gallery designs."
+msgstr "70種類以上の既製ギャラリーデザインから選択できます。"
+
+#: assets/js/wp-gallery.js
+msgid "Choose how images fit their thumbnail box: Cover crops to fill the box (crop position can be changed for each image separately or in bulk during image edit), Auto height keeps original proportions by adjusting height, and Contain fits the entire image inside the box without cropping."
+msgstr "画像をサムネイル枠に合わせる方法を選択します：「カバー」は枠を満たすようにトリミングします（トリミング位置は画像編集時に個別または一括で変更可能）、「自動高さ」は高さを調整して元の比率を維持し、「コンテイン」はトリミングせずに画像全体を枠内に収めます。"
+
+#: assets/js/wp-gallery.js
+msgid "Choose how the slider height is determined: Fixed (exact height in px), Auto height (adapts to active image proportions), Aspect ratio (keeps a consistent ratio), or Full screen (fills the browser window height)."
+msgstr "スライダーの高さの決定方法を選択します：「固定」（px単位の正確な高さ）、「自動高さ」（現在の画像の比率に適応）、「アスペクト比」（一定の比率を維持）、または「フルスクリーン」（ブラウザウィンドウの高さいっぱいに表示）。"
+
+#: assets/js/wp-gallery.js
+msgid "Choose how thumbnails are sized. Enable “Fill Container” to let thumbnails scale automatically to fill the available space using Image aspect ratio and Columns. Disable to set fixed Image width and height manually (container may not always be filled)."
+msgstr "サムネイルのサイズ指定方法を選択します。「コンテナを埋める」を有効にすると、画像のアスペクト比と列数を使って利用可能なスペースを埋めるようにサムネイルが自動拡大縮小されます。無効にすると画像の幅と高さを手動で固定設定できます（コンテナが常に埋まるとは限りません）。"
+
+#: assets/js/wp-gallery.js
+msgid "Choose where the watermark will be placed."
+msgstr "透かしを配置する位置を選択します。"
+
+#: assets/js/wp-gallery.js
+msgid "Click action"
+msgstr "クリック時の動作"
+
+#: assets/js/wp-gallery.js
+msgid "Color"
+msgstr "色"
+
+#: assets/js/wp-gallery.js
+msgid "Columns"
+msgstr "列数"
+
+#: assets/js/wp-gallery.js
+msgid "Contain"
+msgstr "コンテイン"
+
+#: assets/js/wp-gallery.js
+msgid "Container padding (px)"
+msgstr "コンテナの余白 (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Content"
+msgstr "コンテンツ"
+
+#: assets/js/wp-gallery.js
+msgid "Content full width"
+msgstr "コンテンツ全幅"
+
+#: assets/js/wp-gallery.js
+msgid "Corner radius (px)"
+msgstr "角丸の半径 (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Counter"
+msgstr "カウンター"
+
+#: assets/js/wp-gallery.js
+msgid "Cover"
+msgstr "カバー"
+
+#: assets/js/wp-gallery.js
+msgid "Coverflow supports only 3 or 4 visible images."
+msgstr "カバーフローは3枚または4枚の同時表示のみに対応しています。"
+
+#: assets/js/wp-gallery.js
+msgid "Disable right-click context menu on the gallery to prevent users from downloading or copying images."
+msgstr "ギャラリー上で右クリックのコンテキストメニューを無効にし、画像のダウンロードやコピーを防止します。"
+
+#: assets/js/wp-gallery.js
+msgid "Display a sorting dropdown control with the gallery so visitors can dynamically sort images."
+msgstr "ギャラリーに並び替え用ドロップダウンを表示し、訪問者が画像を動的に並び替えられるようにします。"
+
+#: assets/js/wp-gallery.js
+msgid "Display category filter buttons or a dropdown with the gallery so visitors can filter images by category."
+msgstr "ギャラリーにカテゴリー絞り込みボタンまたはドロップダウンを表示し、訪問者がカテゴリー別に画像を絞り込めるようにします。"
+
+#: assets/js/wp-gallery.js
+msgid "Distance (px)"
+msgstr "距離 (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Dots gap (px)"
+msgstr "ドットの間隔 (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Dots position"
+msgstr "ドットの位置"
+
+#: assets/js/wp-gallery.js
+msgid "Dots size (px)"
+msgstr "ドットのサイズ (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Download button"
+msgstr "ダウンロードボタン"
+
+#: assets/js/wp-gallery.js
+msgid "Dropdown"
+msgstr "ドロップダウン"
+
+#: assets/js/wp-gallery.js
+msgid "Dropdown: Dropdown menu list."
+msgstr "ドロップダウン：ドロップダウンメニューリストで表示します。"
+
+#: assets/js/wp-gallery.js
+msgid "Empty gallery text"
+msgstr "空のギャラリー時のテキスト"
+
+#: assets/js/wp-gallery.js
+msgid "Enable"
+msgstr "有効にする"
+
+#: assets/js/wp-gallery.js
+msgid "Enable category"
+msgstr "カテゴリーを有効にする"
+
+#: assets/js/wp-gallery.js
+msgid "Enable search"
+msgstr "検索を有効にする"
+
+#: assets/js/wp-gallery.js
+msgid "Enable sorting"
+msgstr "並び替えを有効にする"
+
+#: assets/js/wp-gallery.js
+msgid "Enable this to display the cover image for video items, otherwise the video will be shown."
+msgstr "有効にすると動画アイテムのカバー画像を表示します。無効の場合は動画自体が表示されます。"
+
+#: assets/js/wp-gallery.js
+msgid "Enable this to invert the text color dynamically, ensuring it stays visible against any background."
+msgstr "有効にするとテキストの色を動的に反転し、どんな背景色でも見やすい状態を保ちます。"
+
+#: assets/js/wp-gallery.js
+msgid "Equal height"
+msgstr "高さを揃える"
+
+#: assets/js/wp-gallery.js
+msgid "Equal width"
+msgstr "幅を揃える"
+
+#: assets/js/wp-gallery.js
+msgid "Fill container"
+msgstr "コンテナを埋める"
+
+#: assets/js/wp-gallery.js
+msgid "Filter type"
+msgstr "フィルタータイプ"
+
+#: assets/js/wp-gallery.js
+msgid "Font family"
+msgstr "フォントファミリー"
+
+#: assets/js/wp-gallery.js
+msgid "Font size"
+msgstr "フォントサイズ"
+
+#: assets/js/wp-gallery.js
+msgid "Font size (px)"
+msgstr "フォントサイズ (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Full cover image"
+msgstr "フルカバー画像"
+
+#: assets/js/wp-gallery.js
+msgid "Full screen mode stretches across the full browser window width (100vw) on published pages. In this edit screen, it is scaled to fit the preview container."
+msgstr "フルスクリーンモードは公開ページ上でブラウザウィンドウの全幅（100vw）に広がります。この編集画面ではプレビューコンテナに収まるよう縮小表示されます。"
+
+#: assets/js/wp-gallery.js
+msgid "Full width"
+msgstr "全幅"
+
+#: assets/js/wp-gallery.js
+msgid "Fullscreen button"
+msgstr "全画面表示ボタン"
+
+#: assets/js/wp-gallery.js
+msgid "Gallery"
+msgstr "ギャラリー"
+
+#: assets/js/wp-gallery.js
+msgid "Gallery Layout Settings"
+msgstr "ギャラリーレイアウト設定"
+
+#: assets/js/wp-gallery.js
+msgid "Gap (px)"
+msgstr "間隔 (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Height"
+msgstr "高さ"
+
+#: assets/js/wp-gallery.js
+msgid "Height (px)"
+msgstr "高さ (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Height mode"
+msgstr "高さモード"
+
+#: assets/js/wp-gallery.js
+msgid "Horizontal spacing"
+msgstr "水平方向の間隔"
+
+#: assets/js/wp-gallery.js
+msgid "Hover effect"
+msgstr "ホバーエフェクト"
+
+#: assets/js/wp-gallery.js
+msgid "Image URL"
+msgstr "画像URL"
+
+#: assets/js/wp-gallery.js
+msgid "Image aspect ratio"
+msgstr "画像のアスペクト比"
+
+#: assets/js/wp-gallery.js
+msgid "Image fit"
+msgstr "画像のフィット方法"
+
+#: assets/js/wp-gallery.js
+msgid "Image height"
+msgstr "画像の高さ"
+
+#: assets/js/wp-gallery.js
+msgid "Image position"
+msgstr "画像の位置"
+
+#: assets/js/wp-gallery.js
+msgid "Image width"
+msgstr "画像の幅"
+
+#: assets/js/wp-gallery.js
+msgid "Import this template along with its demo images into your gallery."
+msgstr "このテンプレートをデモ画像と一緒にギャラリーへインポートします。"
+
+#: assets/js/wp-gallery.js
+msgid "Importing &ldquo;"
+msgstr "&ldquo;"
+
+#: assets/js/wp-gallery.js
+msgid "Importing this template adds the layout only. Demo images won’t be imported. Add your own images to see the gallery."
+msgstr "このテンプレートをインポートするとレイアウトのみが追加されます。デモ画像はインポートされません。ギャラリーを表示するには独自の画像を追加してください。"
+
+#: assets/js/wp-gallery.js
+msgid "Inactive background color"
+msgstr "非アクティブ時の背景色"
+
+#: assets/js/wp-gallery.js
+msgid "Inactive button color"
+msgstr "非アクティブ時のボタン色"
+
+#: assets/js/wp-gallery.js
+msgid "Inactive dots color"
+msgstr "非アクティブ時のドット色"
+
+#: assets/js/wp-gallery.js
+msgid "Inactive text color"
+msgstr "非アクティブ時の文字色"
+
+#: assets/js/wp-gallery.js
+msgid "Invert color"
+msgstr "色を反転"
+
+#: assets/js/wp-gallery.js
+msgid "Items per page"
+msgstr "1ページあたりの表示数"
+
+#: assets/js/wp-gallery.js
+msgid "Layout mode"
+msgstr "レイアウトモード"
+
+#: assets/js/wp-gallery.js
+msgid "Left"
+msgstr "左"
+
+#: assets/js/wp-gallery.js
+msgid "Lightbox"
+msgstr "ライトボックス"
+
+#: assets/js/wp-gallery.js
+msgid "Loaded effect"
+msgstr "読み込み完了時のエフェクト"
+
+#: assets/js/wp-gallery.js
+msgid "Loop"
+msgstr "ループ"
+
+#: assets/js/wp-gallery.js
+msgid "Max rows count"
+msgstr "最大行数"
+
+#: assets/js/wp-gallery.js
+msgid "More"
+msgstr "詳細"
+
+#: assets/js/wp-gallery.js
+msgid "Multiple CSS class names should be separated with spaces."
+msgstr "複数のCSSクラス名はスペースで区切って入力してください。"
+
+#: assets/js/wp-gallery.js
+msgid "Navigation"
+msgstr "ナビゲーション"
+
+#: assets/js/wp-gallery.js
+msgid "Navigation type"
+msgstr "ナビゲーションタイプ"
+
+#: assets/js/wp-gallery.js
+msgid "No templates"
+msgstr "テンプレートがありません"
+
+#: assets/js/wp-gallery.js
+msgid "Open in new tab"
+msgstr "新しいタブで開く"
+
+#: assets/js/wp-gallery.js
+msgid "Opening animation"
+msgstr "開始アニメーション"
+
+#: assets/js/wp-gallery.js
+msgid "Order direction"
+msgstr "並び替え順"
+
+#: assets/js/wp-gallery.js
+msgid "Overlay text background"
+msgstr "オーバーレイテキストの背景"
+
+#: assets/js/wp-gallery.js
+msgid "Padding"
+msgstr "余白"
+
+#: assets/js/wp-gallery.js
+msgid "Padding (px)"
+msgstr "余白 (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Pause on hover"
+msgstr "ホバー時に一時停止"
+
+#: assets/js/wp-gallery.js
+msgid "Per slide offset %"
+msgstr "スライドごとのオフセット %"
+
+#: assets/js/wp-gallery.js
+msgid "Placeholder text"
+msgstr "プレースホルダーテキスト"
+
+#: assets/js/wp-gallery.js
+msgid "Play / Pause button"
+msgstr "再生 / 一時停止ボタン"
+
+#: assets/js/wp-gallery.js
+msgid "Position"
+msgstr "位置"
+
+#: assets/js/wp-gallery.js
+msgid "Protection"
+msgstr "保護"
+
+#: assets/js/wp-gallery.js
+msgid "Provide the absolute URL of the image you would like to use as watermark."
+msgstr "透かしとして使用する画像の絶対URLを入力してください。"
+
+#: assets/js/wp-gallery.js
+msgid "Radius (%)"
+msgstr "角丸 (%)"
+
+#: assets/js/wp-gallery.js
+msgid "Replace existing media?"
+msgstr "既存のメディアを置き換えますか？"
+
+#: assets/js/wp-gallery.js
+msgid "Reset"
+msgstr "リセット"
+
+#: assets/js/wp-gallery.js
+msgid "Reset options"
+msgstr "オプションをリセット"
+
+#: assets/js/wp-gallery.js
+msgid "Right"
+msgstr "右"
+
+#: assets/js/wp-gallery.js
+msgid "Right-Click Protection"
+msgstr "右クリック保護"
+
+#: assets/js/wp-gallery.js
+msgid "Rotate"
+msgstr "回転"
+
+#: assets/js/wp-gallery.js
+msgid "Row height"
+msgstr "行の高さ"
+
+#: assets/js/wp-gallery.js
+msgid "Rows"
+msgstr "行数"
+
+#: assets/js/wp-gallery.js
+msgid "Save options"
+msgstr "オプションを保存"
+
+#: assets/js/wp-gallery.js
+msgid "Scroll by images count"
+msgstr "表示画像数でスクロール"
+
+#: assets/js/wp-gallery.js
+msgid "Scroll direction"
+msgstr "スクロール方向"
+
+#: assets/js/wp-gallery.js
+msgid "Scroll speed"
+msgstr "スクロール速度"
+
+#: assets/js/wp-gallery.js
+msgid "Scrolls by visible images when enabled, otherwise by one."
+msgstr "有効にすると表示されている画像数分スクロールします。無効の場合は1枚ずつスクロールします。"
+
+#: assets/js/wp-gallery.js
+msgid "Search by title"
+msgstr "タイトルで検索"
+
+#: assets/js/wp-gallery.js
+msgid "Set a background color for text displayed on the image."
+msgstr "画像上に表示されるテキストの背景色を設定します。"
+
+#: assets/js/wp-gallery.js
+msgid "Set the proportional aspect ratio (e.g. 16:9 widescreen, 4:3 landscape, or 1:1 square) for the slider container."
+msgstr "スライダーコンテナのアスペクト比（例：16:9 ワイドスクリーン、4:3 横長、1:1 正方形）を設定します。"
+
+#: assets/js/wp-gallery.js
+msgid "Set the scrolling direction of the first row. Each additional row automatically moves in the opposite direction of the previous row."
+msgstr "最初の行のスクロール方向を設定します。以降の行は直前の行と逆方向に自動的に移動します。"
+
+#: assets/js/wp-gallery.js
+msgid "Sets the maximum media width used by the scroller layout."
+msgstr "スクローラーレイアウトで使用されるメディアの最大幅を設定します。"
+
+#: assets/js/wp-gallery.js
+msgid "Sets the maximum row height for scroller items."
+msgstr "スクローラーアイテムの最大行高を設定します。"
+
+#: assets/js/wp-gallery.js
+msgid "Shadow"
+msgstr "影"
+
+#: assets/js/wp-gallery.js
+msgid "Share button"
+msgstr "共有ボタン"
+
+#: assets/js/wp-gallery.js
+msgid "Show \"All\" button"
+msgstr "「すべて」ボタンを表示"
+
+#: assets/js/wp-gallery.js
+msgid "Show Play / Pause button"
+msgstr "再生 / 一時停止ボタンを表示"
+
+#: assets/js/wp-gallery.js
+msgid "Show all items"
+msgstr "すべての項目を表示"
+
+#: assets/js/wp-gallery.js
+msgid "Show button"
+msgstr "ボタンを表示"
+
+#: assets/js/wp-gallery.js
+msgid "Show caption"
+msgstr "キャプションを表示"
+
+#: assets/js/wp-gallery.js
+msgid "Show control buttons"
+msgstr "操作ボタンを表示"
+
+#: assets/js/wp-gallery.js
+msgid "Show description"
+msgstr "説明を表示"
+
+#: assets/js/wp-gallery.js
+msgid "Show item count"
+msgstr "項目数を表示"
+
+#: assets/js/wp-gallery.js
+msgid "Show title"
+msgstr "タイトルを表示"
+
+#: assets/js/wp-gallery.js
+msgid "Show video controls"
+msgstr "動画コントロールを表示"
+
+#: assets/js/wp-gallery.js
+msgid "Show video cover"
+msgstr "動画カバーを表示"
+
+#: assets/js/wp-gallery.js
+msgid "Shows poster image with play icon for videos."
+msgstr "動画に再生アイコン付きのポスター画像を表示します。"
+
+#: assets/js/wp-gallery.js
+msgid "Size (%)"
+msgstr "サイズ (%)"
+
+#: assets/js/wp-gallery.js
+msgid "Slides scale %"
+msgstr "スライドの拡大縮小率 %"
+
+#: assets/js/wp-gallery.js
+msgid "Source"
+msgstr "ソース"
+
+#: assets/js/wp-gallery.js
+msgid "Space between"
+msgstr "アイテム間の余白"
+
+#: assets/js/wp-gallery.js
+msgid "Spacing (px)"
+msgstr "間隔 (px)"
+
+#: assets/js/wp-gallery.js
+msgid "Stretch captions across the full width or match the width of the active image."
+msgstr "キャプションを全幅に広げるか、アクティブな画像の幅に合わせます。"
+
+#: assets/js/wp-gallery.js
+msgid "Stretch the text container across the full lightbox width or match the current image width."
+msgstr "テキストコンテナをライトボックスの全幅に広げるか、現在の画像の幅に合わせます。"
+
+#: assets/js/wp-gallery.js
+msgid "Template Library"
+msgstr "テンプレートライブラリ"
+
+#: assets/js/wp-gallery.js
+msgid "Text background"
+msgstr "テキストの背景"
+
+#: assets/js/wp-gallery.js
+msgid "Text color"
+msgstr "文字色"
+
+#: assets/js/wp-gallery.js
+msgid "The Caption must be set by editing each image from \"Media\" section."
+msgstr "キャプションは「メディア」セクションで各画像を編集して設定する必要があります。"
+
+#: assets/js/wp-gallery.js
+msgid "The Description must be set by editing each image from \"Media\" section."
+msgstr "説明は「メディア」セクションで各画像を編集して設定する必要があります。"
+
+#: assets/js/wp-gallery.js
+msgid "The Title must be set by editing each image from \"Media\" section."
+msgstr "タイトルは「メディア」セクションで各画像を編集して設定する必要があります。"
+
+#: assets/js/wp-gallery.js
+msgid "The animation effect used to display the media, once it has loaded."
+msgstr "メディアの読み込み完了時に表示に使用されるアニメーション効果です。"
+
+#: assets/js/wp-gallery.js
+msgid "To enable Lightbox, change the"
+msgstr "ライトボックスを有効にするには、次を変更："
+
+#: assets/js/wp-gallery.js
+msgid "Top"
+msgstr "上"
+
+#: assets/js/wp-gallery.js
+msgid "Transparency (%)"
+msgstr "透明度 (%)"
+
+#: assets/js/wp-gallery.js
+msgid "Type"
+msgstr "タイプ"
+
+#: assets/js/wp-gallery.js
+msgid "URL source"
+msgstr "URLソース"
+
+#: assets/js/wp-gallery.js
+msgid "Vertical alignment"
+msgstr "垂直方向の配置"
+
+#: assets/js/wp-gallery.js
+msgid "Vertical spacing"
+msgstr "垂直方向の間隔"
+
+#: assets/js/wp-gallery.js
+msgid "View Demo"
+msgstr "デモを見る"
+
+#: assets/js/wp-gallery.js
+msgid "View Video"
+msgstr "動画を見る"
+
+#: assets/js/wp-gallery.js
+msgid "Visibility"
+msgstr "表示設定"
+
+#: assets/js/wp-gallery.js
+msgid "When enabled, all items will be displayed at once. Disable this option to specify how many items should be shown."
+msgstr "有効にすると、すべての項目が一度に表示されます。表示する項目数を指定するには、このオプションを無効にしてください。"
+
+#: assets/js/wp-gallery.js
+msgid "Width"
+msgstr "幅"
+
+#: assets/js/wp-gallery.js
+msgid "Width (%)"
+msgstr "幅 (%)"
+
+#: assets/js/wp-gallery.js
+msgid "Width (px)"
+msgstr "幅 (px)"
+
+#: assets/js/wp-gallery.js
+msgid "YouTube video player"
+msgstr "YouTube 動画プレーヤー"
+
+#: assets/js/wp-gallery.js
+msgid "Zoom button"
+msgstr "ズームボタン"
+
+#: assets/js/wp-gallery.js
+msgid "from"
+msgstr "（設定箇所："
+
+#: assets/js/wp-gallery.js
+msgid "Gap"
+msgstr "間隔"
+
+#: assets/js/wp-gallery.js
+msgid "Caption"
+msgstr "キャプション"
+
+#: assets/js/wp-gallery.js
+msgid "Description"
+msgstr "説明"
+
+#: assets/js/wp-gallery.js
+msgid "Embed Video"
+msgstr "動画を埋め込む"
+
+#: assets/js/wp-gallery.js
+msgid "YouTube or Vimeo URL"
+msgstr "YouTube または Vimeo のURL"
+
+#: assets/js/wp-gallery.js
+msgid "Fetch Video"
+msgstr "動画を取得"
+
+#: assets/js/wp-gallery.js
+msgid "Paste a YouTube or Vimeo video URL to preview and add it to your gallery."
+msgstr "YouTube または Vimeo の動画URLを貼り付けて、プレビューしギャラリーに追加します。"
+
+#: assets/js/wp-gallery.js
+msgid "Please enter a valid YouTube or Vimeo URL."
+msgstr "有効な YouTube または Vimeo のURLを入力してください。"
+
+#: assets/js/wp-gallery.js
+msgid "Unable to fetch video details. Please check the URL and try again."
+msgstr "動画の詳細を取得できませんでした。URLを確認してもう一度お試しください。"
+
+#: assets/js/wp-gallery.js
+msgid "Above"
+msgstr "上"
+
+#: assets/js/wp-gallery.js
+msgid "Access Control"
+msgstr "アクセス制御"
+
+#: assets/js/wp-gallery.js
+msgid "Add to Cart"
+msgstr "カートに追加"
+
+#: assets/js/wp-gallery.js
+msgid "Always Show"
+msgstr "常に表示"
+
+#: assets/js/wp-gallery.js
+msgid "Arrows"
+msgstr "矢印"
+
+#: assets/js/wp-gallery.js
+msgid "Arrows and Dots"
+msgstr "矢印とドット"
+
+#: assets/js/wp-gallery.js
+msgid "Author"
+msgstr "作成者"
+
+#: assets/js/wp-gallery.js
+msgid "Below"
+msgstr "下"
+
+#: assets/js/wp-gallery.js
+msgid "Blur"
+msgstr "ぼかし"
+
+#: assets/js/wp-gallery.js
+msgid "Bottom Center"
+msgstr "下中央"
+
+#: assets/js/wp-gallery.js
+msgid "Bottom Left"
+msgstr "左下"
+
+#: assets/js/wp-gallery.js
+msgid "Bottom Right"
+msgstr "右下"
+
+#: assets/js/wp-gallery.js
+msgid "Boxed"
+msgstr "ボックス"
+
+#: assets/js/wp-gallery.js
+msgid "Button"
+msgstr "ボタン"
+
+#: assets/js/wp-gallery.js
+msgid "Category"
+msgstr "カテゴリー"
+
+#: assets/js/wp-gallery.js
+msgid "Circle"
+msgstr "円形"
+
+#: assets/js/wp-gallery.js
+msgid "Classic (3:2)"
+msgstr "クラシック (3:2)"
+
+#: assets/js/wp-gallery.js
+msgid "Classic Portrait (2:3)"
+msgstr "クラシック縦長 (2:3)"
+
+#: assets/js/wp-gallery.js
+msgid "Container"
+msgstr "コンテナ"
+
+#: assets/js/wp-gallery.js
+msgid "Controls"
+msgstr "コントロール"
+
+#: assets/js/wp-gallery.js
+msgid "Date Created"
+msgstr "作成日"
+
+#: assets/js/wp-gallery.js
+msgid "Default"
+msgstr "デフォルト"
+
+#: assets/js/wp-gallery.js
+msgid "Dots"
+msgstr "ドット"
+
+#: assets/js/wp-gallery.js
+msgid "Drop"
+msgstr "ドロップ"
+
+#: assets/js/wp-gallery.js
+msgid "End"
+msgstr "末尾"
+
+#: assets/js/wp-gallery.js
+msgid "Fade"
+msgstr "フェード"
+
+#: assets/js/wp-gallery.js
+msgid "Fade In"
+msgstr "フェードイン"
+
+#: assets/js/wp-gallery.js
+msgid "Fixed"
+msgstr "固定"
+
+#: assets/js/wp-gallery.js
+msgid "Flash"
+msgstr "フラッシュ"
+
+#: assets/js/wp-gallery.js
+msgid "Flip"
+msgstr "フリップ"
+
+#: assets/js/wp-gallery.js
+msgid "Fly"
+msgstr "フライ"
+
+#: assets/js/wp-gallery.js
+msgid "Full screen"
+msgstr "フルスクリーン"
+
+#: assets/js/wp-gallery.js
+msgid "Gray Scale"
+msgstr "グレースケール"
+
+#: assets/js/wp-gallery.js
+msgid "Image Alt"
+msgstr "画像 Alt"
+
+#: assets/js/wp-gallery.js
+msgid "Image Caption"
+msgstr "画像キャプション"
+
+#: assets/js/wp-gallery.js
+msgid "Image Description"
+msgstr "画像説明"
+
+#: assets/js/wp-gallery.js
+msgid "Image EXIF"
+msgstr "画像 EXIF"
+
+#: assets/js/wp-gallery.js
+msgid "Image Fade"
+msgstr "画像フェード"
+
+#: assets/js/wp-gallery.js
+msgid "Image Flip"
+msgstr "画像フリップ"
+
+#: assets/js/wp-gallery.js
+msgid "Image Overlap"
+msgstr "画像オーバーラップ"
+
+#: assets/js/wp-gallery.js
+msgid "Image Slide"
+msgstr "画像スライド"
+
+#: assets/js/wp-gallery.js
+msgid "Image Title"
+msgstr "画像タイトル"
+
+#: assets/js/wp-gallery.js
+msgid "Inside"
+msgstr "内側"
+
+#: assets/js/wp-gallery.js
+msgid "Item Alt"
+msgstr "アイテム Alt"
+
+#: assets/js/wp-gallery.js
+msgid "Item Caption"
+msgstr "アイテムキャプション"
+
+#: assets/js/wp-gallery.js
+msgid "Item Description"
+msgstr "アイテム説明"
+
+#: assets/js/wp-gallery.js
+msgid "Item Title"
+msgstr "アイテムタイトル"
+
+#: assets/js/wp-gallery.js
+msgid "Item URL"
+msgstr "アイテム URL"
+
+#: assets/js/wp-gallery.js
+msgid "Items"
+msgstr "アイテム"
+
+#: assets/js/wp-gallery.js
+msgid "Landscape (4:3)"
+msgstr "横長 (4:3)"
+
+#: assets/js/wp-gallery.js
+msgid "Landscape Portrait (3:4)"
+msgstr "縦長 (3:4)"
+
+#: assets/js/wp-gallery.js
+msgid "Layout Settings"
+msgstr "レイアウト設定"
+
+#: assets/js/wp-gallery.js
+msgid "Link source"
+msgstr "リンク元"
+
+#: assets/js/wp-gallery.js
+msgid "Listed"
+msgstr "リスト形式"
+
+#: assets/js/wp-gallery.js
+msgid "Load More"
+msgstr "もっと読み込む"
+
+#: assets/js/wp-gallery.js
+msgid "Middle Center"
+msgstr "中央"
+
+#: assets/js/wp-gallery.js
+msgid "Middle Left"
+msgstr "左中央"
+
+#: assets/js/wp-gallery.js
+msgid "Middle Right"
+msgstr "右中央"
+
+#: assets/js/wp-gallery.js
+msgid "None"
+msgstr "なし"
+
+#: assets/js/wp-gallery.js
+msgid "Open Lightbox"
+msgstr "ライトボックスを開く"
+
+#: assets/js/wp-gallery.js
+msgid "Open Link"
+msgstr "リンクを開く"
+
+#: assets/js/wp-gallery.js
+msgid "Open link in new tab"
+msgstr "新しいタブでリンクを開く"
+
+#: assets/js/wp-gallery.js
+msgid "Outside"
+msgstr "外側"
+
+#: assets/js/wp-gallery.js
+msgid "Overlay"
+msgstr "オーバーレイ"
+
+#: assets/js/wp-gallery.js
+msgid "Overlay Cart Icon"
+msgstr "オーバーレイ カートアイコン"
+
+#: assets/js/wp-gallery.js
+msgid "Overlay Fullscreen Icon"
+msgstr "オーバーレイ 全画面アイコン"
+
+#: assets/js/wp-gallery.js
+msgid "Overlay Plus Icon"
+msgstr "オーバーレイ プラスアイコン"
+
+#: assets/js/wp-gallery.js
+msgid "Overlay Zoom Icon"
+msgstr "オーバーレイ ズームアイコン"
+
+#: assets/js/wp-gallery.js
+msgid "Paged"
+msgstr "ページ送り"
+
+#: assets/js/wp-gallery.js
+msgid "Pagination"
+msgstr "ページネーション"
+
+#: assets/js/wp-gallery.js
+msgid "Product Price"
+msgstr "商品価格"
+
+#: assets/js/wp-gallery.js
+msgid "Push"
+msgstr "プッシュ"
+
+#: assets/js/wp-gallery.js
+msgid "Scale Up"
+msgstr "拡大"
+
+#: assets/js/wp-gallery.js
+msgid "Scroll Load"
+msgstr "スクロール読み込み"
+
+#: assets/js/wp-gallery.js
+msgid "Sepia"
+msgstr "セピア"
+
+#: assets/js/wp-gallery.js
+msgid "Shine"
+msgstr "シャイン"
+
+#: assets/js/wp-gallery.js
+msgid "Show on Hover"
+msgstr "ホバー時に表示"
+
+#: assets/js/wp-gallery.js
+msgid "Slide"
+msgstr "スライド"
+
+#: assets/js/wp-gallery.js
+msgid "Slide Down"
+msgstr "下にスライド"
+
+#: assets/js/wp-gallery.js
+msgid "Slide Horizontal"
+msgstr "水平スライド"
+
+#: assets/js/wp-gallery.js
+msgid "Slide Left"
+msgstr "左にスライド"
+
+#: assets/js/wp-gallery.js
+msgid "Slide Right"
+msgstr "右にスライド"
+
+#: assets/js/wp-gallery.js
+msgid "Slide Up"
+msgstr "上にスライド"
+
+#: assets/js/wp-gallery.js
+msgid "Slide Vertical"
+msgstr "垂直スライド"
+
+#: assets/js/wp-gallery.js
+msgid "Soft Light"
+msgstr "ソフトライト"
+
+#: assets/js/wp-gallery.js
+msgid "Sorting and filtering"
+msgstr "並び替えと絞り込み"
+
+#: assets/js/wp-gallery.js
+msgid "Square (1:1)"
+msgstr "正方形 (1:1)"
+
+#: assets/js/wp-gallery.js
+msgid "Staggered"
+msgstr "スタッガード"
+
+#: assets/js/wp-gallery.js
+msgid "Start"
+msgstr "先頭"
+
+#: assets/js/wp-gallery.js
+msgid "Swing Down"
+msgstr "スイングダウン"
+
+#: assets/js/wp-gallery.js
+msgid "Thumbnails"
+msgstr "サムネイル"
+
+#: assets/js/wp-gallery.js
+msgid "Top Center"
+msgstr "上中央"
+
+#: assets/js/wp-gallery.js
+msgid "Top Left"
+msgstr "左上"
+
+#: assets/js/wp-gallery.js
+msgid "Top Right"
+msgstr "右上"
+
+#: assets/js/wp-gallery.js
+msgid "Typography"
+msgstr "タイポグラフィ"
+
+#: assets/js/wp-gallery.js
+msgid "Watermark"
+msgstr "透かし"
+
+#: assets/js/wp-gallery.js
+msgid "Widescreen (16:9)"
+msgstr "ワイドスクリーン (16:9)"
+
+#: assets/js/wp-gallery.js
+msgid "Widescreen Portrait (9:16)"
+msgstr "縦長ワイド (9:16)"
+
+#: assets/js/wp-gallery.js
+msgid "Zoom"
+msgstr "ズーム"
+
+#: assets/js/wp-gallery.js
+msgid "Zoom In"
+msgstr "ズームイン"
+
+#: assets/js/wp-gallery.js
+msgid "Zoom Out"
+msgstr "ズームアウト"
+
+#: assets/js/wp-gallery.js
+msgid "Open Lightbox:"
+msgstr "ライトボックスを開く："
+
+#: assets/js/wp-gallery.js
+msgid "Clicking an image opens a lightbox. You can adjust settings in the \"Lightbox\" tab."
+msgstr "画像をクリックするとライトボックスが開きます。「ライトボックス」タブで設定を調整できます。"
+
+#: assets/js/wp-gallery.js
+msgid "Open Link:"
+msgstr "リンクを開く："
+
+#: assets/js/wp-gallery.js
+msgid "Clicking an image redirects to a specified URL. The URL must be set by editing each image from \"Media\" section."
+msgstr "画像をクリックすると指定されたURLにリダイレクトします。URLは「メディア」セクションで各画像を編集して設定する必要があります。"
+
+#: assets/js/wp-gallery.js
+msgid "My templates"
+msgstr "マイテンプレート"
+
+#: assets/js/wp-gallery.js
+msgid "My Templates"
+msgstr "マイテンプレート"
+
+#: assets/js/wp-gallery.js
+msgid "Free"
+msgstr "無料"
+
+#: assets/js/wp-gallery.js
+msgid "Portfolio"
+msgstr "ポートフォリオ"
+
+#: assets/js/wp-gallery.js
+msgid "Business"
+msgstr "ビジネス"
+
+#: assets/js/wp-gallery.js
+msgid "Shop"
+msgstr "ショップ"
+
+#: assets/js/wp-gallery.js
+msgid "Social"
+msgstr "ソーシャル"
+
+#: assets/js/wp-gallery.js
+msgid "Filter by layouts"
+msgstr "レイアウトで絞り込む"
+
+#: assets/js/wp-gallery.js
+msgid "Pre-Designed Templates"
+msgstr "既製テンプレート"
+
+#: assets/js/wp-gallery.js
+msgid "Look for a quick way to transform your gallery in seconds with our Pre-Designed Templates!"
+msgstr "既製テンプレートを使って、数秒でギャラリーを素早く変身させましょう！"
+
+#: assets/js/wp-gallery.js
+msgid "Transparent"
+msgstr "透明"
+
+#: assets/js/wp-gallery.js
+msgid "Oops! Something went wrong. Just ping us, our support team is available 24/7 and happy to help."
+msgstr "問題が発生しました。24時間365日対応のサポートチームがお手伝いいたしますので、お気軽にお問い合わせください。"
+
+#: assets/js/wp-gallery.js
+msgid "Contact Us"
+msgstr "お問い合わせ"
+
+#: assets/js/wp-gallery.js
+msgid "Success!"
+msgstr "成功！"
+
+#: assets/js/wp-gallery.js
+msgid "SUBMITTING..."
+msgstr "送信中..."
+
+#: assets/js/wp-gallery.js
+msgid "UPGRADE"
+msgstr "アップグレード"
+
+#: assets/js/wp-gallery.js
+msgid "Upgrade Now"
+msgstr "今すぐアップグレード"
+
+#: assets/js/wp-gallery.js
+msgid "Unlock PRO features"
+msgstr "PRO機能をアンロック"
+
+#: assets/js/wp-gallery.js
+msgid "Get all PRO features for"
+msgstr "すべてのPRO機能を次の価格で入手："
+
+#: assets/js/wp-gallery.js
+msgid "less than $2.50/month"
+msgstr "月額 $2.50 未満"
+
+#: assets/js/wp-gallery.js
+msgid "Pre-Built Templates &amp; Template Library"
+msgstr "事前構築済みテンプレート &amp; テンプレートライブラリ"
+
+#: assets/js/wp-gallery.js
+msgid "AI Automation for Text &amp; Metadata"
+msgstr "AIによるテキスト &amp; メタデータ自動生成"
+
+#: assets/js/wp-gallery.js
+msgid "Advanced Lightbox Options"
+msgstr "高度なライトボックスオプション"
+
+#: assets/js/wp-gallery.js
+msgid "eCommerce &amp; Mixed Galleries"
+msgstr "eCommerce &amp; ミックスギャラリー"
+
+#: assets/js/wp-gallery.js
+msgid "Branding, Watermarks &amp; White Labeling"
+msgstr "ブランディング、透かし &amp; ホワイトラベル"
+
+#: assets/js/wp-gallery.js
+msgid "Advanced Customization &amp; Premium Support"
+msgstr "高度なカスタマイズ &amp; プレミアムサポート"
+
+#: assets/js/wp-gallery.js
+msgid "View a Demo"
+msgstr "デモを見る"
+
+#: assets/js/wp-gallery.js
+msgid "Compare PRO Features"
+msgstr "PRO機能を比較"
+
+#: assets/js/wp-gallery.js
+msgid "Upgrade"
+msgstr "アップグレード"
+
+#: assets/js/wp-gallery.js
+msgid "Need Help?"
+msgstr "お困りですか？"
+
+#: assets/js/wp-gallery.js
+msgid "We’re here 24/7. Reach out to us and we’ll get back to you promptly."
+msgstr "24時間365日対応しています。お問い合わせいただければ迅速にご返信いたします。"
+
+#: assets/js/wp-gallery.js
+msgid "See all Features"
+msgstr "すべての機能を見る"
+
+#: assets/js/wp-gallery.js
+msgid "CONTACT US"
+msgstr "お問い合わせ"
+
+#: assets/js/wp-gallery.js
+msgid "Need a little help?"
+msgstr "サポートが必要ですか？"
+
+#: assets/js/wp-gallery.js
+msgid "If things feel unclear, no worries, our team is here to guide you step by step."
+msgstr "分かりにくい点があってもご安心ください。サポートチームが順を追って丁寧にご案内します。"
+
+#: assets/js/wp-gallery.js
+msgid "Use code"
+msgstr "コード"
+
+#: assets/js/wp-gallery.js
+msgid "to"
+msgstr "を使って"
+
+#: assets/js/wp-gallery.js
+msgid "get 60% off"
+msgstr "60% オフ"
+
+#: assets/js/wp-gallery.js
+msgid "Re Gallery Pro - for a limited time only!"
+msgstr "Re Gallery Pro - 期間限定！"
+
+#: assets/js/wp-gallery.js
+msgid "Unlock this PRO layout"
+msgstr "このPROレイアウトをアンロック"
+
+#: assets/js/wp-gallery.js
+msgid "Get this layout and all PRO features for"
+msgstr "このレイアウトとすべてのPRO機能を次の価格で入手："
+
+#: assets/js/wp-gallery.js
+msgid "No credit card required"
+msgstr "クレジットカード不要"
+
+#: assets/js/wp-gallery.js
+msgid "Try all PRO features risk-free for"
+msgstr "すべてのPRO機能をリスクなしでお試し："
+
+#: assets/js/wp-gallery.js
+msgid "Enter your email to get started"
+msgstr "開始するにはメールアドレスを入力してください"
+
+#: assets/js/wp-gallery.js
+msgid "youremail@domain.com"
+msgstr "youremail@domain.com"
+
+#: assets/js/wp-gallery.js
+msgid "Start Free Trial"
+msgstr "無料トライアルを開始"
+
+#: assets/js/wp-gallery.js
+msgid "with a"
+msgstr "今なら"
+
+#: assets/js/wp-gallery.js
+msgid "free trial"
+msgstr "無料トライアル"
+
+#: assets/js/wp-gallery.js
+msgid "Get full access to all PRO features."
+msgstr "すべてのPRO機能にフルアクセスできます。"
+
+#: assets/js/wp-gallery.js
+msgid "START FREE TRIAL"
+msgstr "無料トライアルを開始"
+
+#: assets/js/wp-gallery.js
+msgid "Get this layout and all PRO features."
+msgstr "このレイアウトとすべてのPRO機能を入手できます。"
+
+#: regallery
+msgid "Gallery Settings"
+msgstr "ギャラリー設定"
+
+#: regallery
+msgid "Gallery ID"
+msgstr "ギャラリーID"
+
+#: regallery
+msgid "Display responsive photo galleries."
+msgstr "レスポンシブなフォトギャラリーを表示します。"
+
+#: regallery
+msgid "Gallery settings and media are configured in the floating options panel.<br><br>Click on the gallery or placeholder in the canvas to edit.<br><br>Manage all galleries in %1$sDashboard%2$s."
+msgstr "ギャラリーの設定とメディアはフローティングオプションパネルで設定します。<br><br>編集するにはキャンバス上のギャラリーまたはプレースホルダーをクリックしてください。<br><br>すべてのギャラリーは%1$sダッシュボード%2$sで管理できます。"
+
+#: regallery
+msgid "No gallery selected yet. Select an existing gallery or create a new one."
+msgstr "まだギャラリーが選択されていません。既存のギャラリーを選択するか、新しく作成してください。"
+
+#: regallery
+msgid "Select or Create Gallery"
+msgstr "ギャラリーを選択または作成"
+
+#: regallery
+msgid "+ New"
+msgstr "+ 新規"
+
+#: regallery
+msgid "Create New Gallery"
+msgstr "新しいギャラリーを作成"
+
+#: regallery
+msgid "Enter gallery title..."
+msgstr "ギャラリーのタイトルを入力..."
+
+#: regallery
+msgid "Create"
+msgstr "作成"
+
+#: regallery
+msgid "Close"
+msgstr "閉じる"
+
+#: regallery
+msgid "Drag to move panel"
+msgstr "ドラッグしてパネルを移動"
+
+#: regallery
+msgid "Unable to create gallery."
+msgstr "ギャラリーを作成できませんでした。"
+
+#: regallery
+msgid "No gallery selected. Choose an existing gallery above or click %1$s+ New%2$s to create one."
+msgstr "ギャラリーが選択されていません。上から既存のギャラリーを選ぶか、%1$s+ 新規%2$sをクリックして作成してください。"
+
+#: regallery
+msgid "Saving..."
+msgstr "保存中..."
+
+#: regallery
+msgid "Saved"
+msgstr "保存しました"
+
+#: regallery
+msgid "Selected gallery:"
+msgstr "選択中のギャラリー："
+
+#: regallery
+msgid "No gallery selected"
+msgstr "ギャラリーが選択されていません"
+
+#: regallery
+msgid "Loading gallery preview..."
+msgstr "ギャラリープレビューを読み込み中..."
+
+#: regallery
+msgid "Unable to load gallery preview. Please try again."
+msgstr "ギャラリープレビューを読み込めませんでした。もう一度お試しください。"
+
+#: regallery
+msgid "You do not have permission to preview this gallery."
+msgstr "このギャラリーをプレビューする権限がありません。"
+
+#: regallery
+msgid "Enter gallery title"
+msgstr "ギャラリータイトルを入力"
+
+#: regallery
+msgid "Edit Gallery in Modal"
+msgstr "モーダルでギャラリーを編集"
+
+#: regallery
+msgid "Left top"
+msgstr "左上"
+
+#: regallery
+msgid "Center top"
+msgstr "上中央"
+
+#: regallery
+msgid "Right top"
+msgstr "右上"
+
+#: regallery
+msgid "Left center"
+msgstr "左中央"
+
+#: regallery
+msgid "Center center"
+msgstr "中央"
+
+#: regallery
+msgid "Right center"
+msgstr "右中央"
+
+#: regallery
+msgid "Left bottom"
+msgstr "左下"
+
+#: regallery
+msgid "Center bottom"
+msgstr "下中央"
+
+#: regallery
+msgid "Right bottom"
+msgstr "右下"
+
+#: regallery
+msgid "Invalid media item."
+msgstr "無効なメディア項目です。"
+
+#: regallery
+msgid "Invalid media URL."
+msgstr "無効なメディアURLです。"
+
+#: regallery
+msgid "Downloaded file is empty."
+msgstr "ダウンロードされたファイルが空です。"
+
+#: regallery
+msgid "Invalid file name."
+msgstr "無効なファイル名です。"
+
+#: regallery
+msgid "Unsupported media file type."
+msgstr "サポートされていないメディアファイル形式です。"
+
+#: regallery
+msgid "WebP conversion is disabled because neither the PHP Imagick nor GD extension is installed on your server."
+msgstr "サーバーに PHP の Imagick 拡張機能も GD 拡張機能もインストールされていないため、WebP 変換は無効です。"
+
+#: regallery
+msgid "Enable the \"imagick\" or \"gd\" PHP extension (with WebP support) in your php.ini file or hosting control panel."
+msgstr "php.ini ファイルまたはホスティングコントロールパネルで、PHP 拡張機能 \"imagick\" または \"gd\"（WebP 対応）を有効にしてください。"
+
+#: regallery
+msgid "WebP conversion is disabled because your server’s ImageMagick and GD libraries were compiled without WebP support."
+msgstr "サーバーの ImageMagick および GD ライブラリが WebP サポートなしでコンパイルされているため、WebP 変換は無効です。"
+
+#: regallery
+msgid "Ask your hosting provider or server administrator to enable libwebp support in ImageMagick or PHP GD."
+msgstr "ImageMagick または PHP GD で libwebp サポートを有効にするよう、ホスティングプロバイダーまたはサーバー管理者にお問い合わせください。"
+
+#: regallery
+msgid "WebP conversion is disabled because your PHP GD extension was compiled without WebP support and the Imagick extension is not enabled."
+msgstr "PHP GD 拡張機能が WebP サポートなしでコンパイルされており、Imagick 拡張機能も有効になっていないため、WebP 変換は無効です。"
+
+#: regallery
+msgid "Enable the PHP \"imagick\" extension, or enable WebP support (--with-webp) for the \"gd\" extension in your php.ini / hosting control panel."
+msgstr "php.ini またはホスティングコントロールパネルで、PHP の \"imagick\" 拡張機能を有効にするか、\"gd\" 拡張機能の WebP サポート（--with-webp）を有効にしてください。"
+
+#: regallery
+msgid "AVIF conversion is disabled because neither the PHP Imagick nor GD extension is installed on your server."
+msgstr "サーバーに PHP の Imagick 拡張機能も GD 拡張機能もインストールされていないため、AVIF 変換は無効です。"
+
+#: regallery
+msgid "Enable the \"imagick\" or \"gd\" PHP extension (with AVIF support) in your php.ini file or hosting control panel."
+msgstr "php.ini ファイルまたはホスティングコントロールパネルで、PHP 拡張機能 \"imagick\" または \"gd\"（AVIF 対応）を有効にしてください。"
+
+#: regallery
+msgid "AVIF conversion is disabled because PHP GD requires PHP 8.1+ for AVIF support and the Imagick extension is not enabled."
+msgstr "PHP GD で AVIF をサポートするには PHP 8.1 以上が必要であり、Imagick 拡張機能も有効になっていないため、AVIF 変換は無効です。"
+
+#: regallery
+msgid "Upgrade to PHP 8.1+ with GD AVIF support, or enable the PHP \"imagick\" extension compiled with libavif/libheif."
+msgstr "GD AVIF 対応の PHP 8.1 以上にアップグレードするか、libavif/libheif 対応でコンパイルされた PHP \"imagick\" 拡張機能を有効にしてください。"
+
+#: regallery
+msgid "AVIF conversion is disabled because your server’s ImageMagick and GD libraries were compiled without AVIF support."
+msgstr "サーバーの ImageMagick および GD ライブラリが AVIF サポートなしでコンパイルされているため、AVIF 変換は無効です。"
+
+#: regallery
+msgid "Ask your hosting provider or server administrator to enable libavif/libheif in ImageMagick or AVIF support (--with-avif) in PHP GD."
+msgstr "ImageMagick で libavif/libheif を有効にするか、PHP GD で AVIF サポート（--with-avif）を有効にするよう、ホスティングプロバイダーまたはサーバー管理者にお問い合わせください。"
+
+#: regallery
+msgid "AVIF conversion is disabled because your PHP GD extension was compiled without AVIF support and the Imagick extension is not enabled."
+msgstr "PHP GD 拡張機能が AVIF サポートなしでコンパイルされており、Imagick 拡張機能も有効になっていないため、AVIF 変換は無効です。"
+
+#: regallery
+msgid "Enable the PHP \"imagick\" extension (with libavif), or enable AVIF support (--with-avif) for PHP \"gd\" in your php.ini / hosting control panel."
+msgstr "php.ini またはホスティングコントロールパネルで、PHP の \"imagick\" 拡張機能（libavif 対応）を有効にするか、PHP \"gd\" の AVIF サポート（--with-avif）を有効にしてください。"
+
+#: regallery
+msgid "Unable to load the Divi preview handler."
+msgstr "Divi プレビューハンドラーを読み込めませんでした。"
+
+#: regallery
+msgid "View more"
+msgstr "もっと見る"
+
+#: regallery
+msgid "Filename"
+msgstr "ファイル名"
+
+#: regallery
+msgid "Dimensions"
+msgstr "サイズ"
+
+#: regallery
+msgid "File size"
+msgstr "ファイルサイズ"
+
+#: regallery
+msgid "Alt text"
+msgstr "代替テキスト"
+
+#: regallery
+msgid "Categories"
+msgstr "カテゴリー"
+
+#: regallery
+msgid "Search or add categories..."
+msgstr "カテゴリーを検索または追加..."
+
+#: regallery
+msgid "Crop position"
+msgstr "トリミング位置"
+
+#: regallery
+msgid "Choose which part of the image or video cover remains visible when it is cropped to fit a gallery item."
+msgstr "ギャラリー項目に合わせてトリミングする際に、画像または動画カバーのどの部分を表示したままにするか選択します。"
+
+#: regallery
+msgid "Bulk Edit"
+msgstr "一括編集"
+
+#: regallery
+msgid "Selected (%s)"
+msgstr "選択済み (%s)"
+
+#: regallery
+msgid "Update Image"
+msgstr "画像を更新"
+
+#: regallery
+msgid "Update Item"
+msgstr "項目を更新"
+
+#: regallery
+msgid "Image updated successfully."
+msgstr "画像を更新しました。"
+
+#: regallery
+msgid "Select all"
+msgstr "すべて選択"
+
+#: regallery
+msgid "Deselect all"
+msgstr "すべて選択解除"
+
+#: regallery
+msgid "%s items selected"
+msgstr "%s 件の項目を選択中"
+
+#: regallery
+msgid "Items updated successfully."
+msgstr "項目を更新しました。"
+
+#: regallery
+msgid "No changes to apply."
+msgstr "適用する変更がありません。"
+
+#: regallery
+msgid "— Multiple Values —"
+msgstr "— 複数の値 —"
+
+#: regallery
+msgid "— Empty —"
+msgstr "— 空 —"
+
+#: regallery
+msgid "— Will be cleared —"
+msgstr "— クリアされます —"
+
+#: regallery
+msgid "Clear"
+msgstr "クリア"
+
+#: regallery
+msgid "Undo"
+msgstr "元に戻す"
+
+#: regallery
+msgid "Add"
+msgstr "追加"
+
+#: regallery
+msgid "Replace"
+msgstr "置換"
+
+#: regallery
+msgid "Select categories to remove..."
+msgstr "削除するカテゴリーを選択..."
+
+#: regallery
+msgid "Generate with AI"
+msgstr "AIで生成"
+
+#: regallery
+msgid "Generating content..."
+msgstr "コンテンツを生成中..."
+
+#: regallery
+msgid "Updating items..."
+msgstr "項目を更新中..."
+
+#: regallery
+msgid "Only empty fields"
+msgstr "空のフィールドのみ"
+
+#: regallery
+msgid "Replace existing content"
+msgstr "既存のコンテンツを置換"
+
+#: regallery
+msgid "Overwrite existing content?"
+msgstr "既存のコンテンツを上書きしますか？"
+
+#: regallery
+msgid "Choose what to generate for the gallery items"
+msgstr "ギャラリー項目に対して生成する内容を選択してください"
+
+#: regallery
+msgid "AI Generate Content"
+msgstr "AI コンテンツ生成"
+
+#: regallery
+msgid "Processing"
+msgstr "処理中"
+
+#: regallery
+msgid "Content generated successfully."
+msgstr "コンテンツを生成しました。"
+
+#: regallery
+msgid "Nothing to generate for the items. All selected fields already contain content."
+msgstr "生成する内容がありません。選択したすべてのフィールドにはすでにコンテンツが入力されています。"
+
+#: regallery
+msgid "The content will be generated based on the image and will be automatically saved."
+msgstr "コンテンツは画像に基づいて生成され、自動的に保存されます。"
+
+#: regallery
+msgid "Unable to save image data."
+msgstr "画像データを保存できませんでした。"
+
+#: regallery
+msgid "Convert format"
+msgstr "形式を変換"
+
+#: regallery
+msgid "Convert image, video cover and their generated sizes to a modern, lighter format."
+msgstr "画像、動画カバー、および生成されたサイズを、より軽量でモダンな形式に変換します。"
+
+#: regallery
+msgid "Convert"
+msgstr "変換"
+
+#: regallery
+msgid "Converting..."
+msgstr "変換中..."
+
+#: regallery
+msgid "Delete old format files"
+msgstr "古い形式のファイルを削除"
+
+#: regallery
+msgid "Converted to %s."
+msgstr "%s に変換しました。"
+
+#: regallery
+msgid "Already in %s format."
+msgstr "すでに %s 形式です。"
+
+#: regallery
+msgid "Video cover converted to %s."
+msgstr "動画カバーを %s に変換しました。"
+
+#: regallery
+msgid "Video cover is already in %s format."
+msgstr "動画カバーはすでに %s 形式です。"
+
+#: regallery
+msgid "Converted %1$s of %2$s images to %3$s."
+msgstr "%2$s 枚中 %1$s 枚の画像を %3$s に変換しました。"
+
+#: regallery
+msgid "All selected images are already in %s format."
+msgstr "選択したすべての画像はすでに %s 形式です。"
+
+#: regallery
+msgid "Failed to convert image."
+msgstr "画像の変換に失敗しました。"
+
+#: regallery
+msgid "Not supported by server"
+msgstr "サーバーでサポートされていません"
+
+#: regallery
+msgid "How to enable:"
+msgstr "有効にする方法："
+
+#: regallery
+msgid "current"
+msgstr "現在"
+
+#: regallery
+msgid "The description will be generated based on the image."
+msgstr "説明は画像に基づいて生成されます。"
+
+#: regallery
+msgid "Generative AI Alt text"
+msgstr "生成AI 代替テキスト"
+
+#: regallery
+msgid "Generated Alt text"
+msgstr "生成された代替テキスト"
+
+#: regallery
+msgid "The alt text will be generated based on the image."
+msgstr "代替テキストは画像に基づいて生成されます。"
+
+#: regallery
+msgid "Provider"
+msgstr "プロバイダー"
+
+#: regallery
+msgid "Paste a YouTube or Vimeo video URL to preview and add it to the gallery."
+msgstr "YouTube または Vimeo の動画URLを貼り付けて、プレビューしギャラリーに追加します。"
+
+#: regallery
+msgid "That’s awesome! %s"
+msgstr "素晴らしいですね！ %s"
+
+#: regallery
+msgid "I'd like someone from the Re Gallery team to contact me"
+msgstr "Re Gallery チームの担当者から連絡してほしい"
+
+#: regallery
+msgid "Would you like to tell us more?"
+msgstr "もう少し詳しく教えていただけますか？"
+
+#: regallery
+msgid "What were you trying to accomplish? Was there a feature you expected, something that was confusing, or anything we could do better?"
+msgstr "何を達成しようとしていましたか？期待していた機能、分かりにくかった点、改善できる点などがあればお聞かせください。"
+
+#: regallery
+msgid "View created gallery"
+msgstr "作成したギャラリーを見る"
+
+#: regallery
+msgid "View created galleries"
+msgstr "作成したギャラリー一覧を見る"
+
+#: regallery
+msgid "Embedded Videos"
+msgstr "埋め込み動画"
+
+#: regallery
+msgid "Please enter a valid HTTP or HTTPS URL."
+msgstr "有効な HTTP または HTTPS のURLを入力してください。"
+
+#: regallery
+msgid "Could not extract a YouTube video ID from this URL."
+msgstr "このURLから YouTube 動画IDを抽出できませんでした。"
+
+#: regallery
+msgid "Could not extract a Vimeo video ID from this URL."
+msgstr "このURLから Vimeo 動画IDを抽出できませんでした。"
+
+#: regallery
+msgid "Only YouTube and Vimeo URLs are supported."
+msgstr "YouTube および Vimeo のURLのみサポートされています。"
+
+#: regallery
+msgid "Invalid security token."
+msgstr "セキュリティトークンが無効です。"
+
+#: regallery
+msgid "You do not have permission to add embedded videos."
+msgstr "埋め込み動画を追加する権限がありません。"
+
+#: regallery
+msgid "Failed to save embedded video."
+msgstr "埋め込み動画の保存に失敗しました。"
+
+#: regallery
+msgid "Embedded video not found."
+msgstr "埋め込み動画が見つかりませんでした。"
+
+#: regallery
+msgid "Support"
+msgstr "サポート"
+
+#: regallery
+msgid "Have a question or issue?"
+msgstr "ご質問やお困りの点はありますか？"
+
+#: regallery
+msgid "Please post it on our support forum so we can help you faster."
+msgstr "より迅速にサポートできるよう、サポートフォーラムにご投稿ください。"
+
+#: regallery
+msgid "We actively monitor and prioritize new questions to ensure quick responses."
+msgstr "迅速にご返信できるよう、新しいご質問を積極的に確認・優先対応しています。"
+
+#: regallery
+msgid "Support Forum"
+msgstr "サポートフォーラム"
+
+#: regallery
+msgid "Gallery Categories"
+msgstr "ギャラリーカテゴリー"
+
+#: regallery
+msgid "Comma-separated category names for gallery filtering."
+msgstr "ギャラリーの絞り込み用にカンマ区切りでカテゴリー名を入力します。"
+
+#: regallery
+msgid "Controls which part of the image is retained when it is cropped to fit a gallery item."
+msgstr "ギャラリー項目に合わせて画像をトリミングする際、どの部分を残すかを制御します。"
+
+#: regallery
+msgid "Hover image ID"
+msgstr "ホバー画像ID"
+
+#: regallery
+msgid "Attachment ID of the second image shown on hover."
+msgstr "ホバー時に表示される2枚目の画像の添付ファイルIDです。"
+
+#: regallery
+msgid "Invalid gallery."
+msgstr "無効なギャラリーです。"
+
+#: regallery
+msgid "Invalid template ID."
+msgstr "無効なテンプレートIDです。"
+
+#: regallery
+msgid "Failed to import template images."
+msgstr "テンプレート画像のインポートに失敗しました。"
+
+#: regallery
+msgid "You have no permission to use this template."
+msgstr "このテンプレートを使用する権限がありません。"
+
+#: regallery
+msgid "Failed to fetch template images."
+msgstr "テンプレート画像の取得に失敗しました。"
+
+#: regallery
+msgid "Nonce verification failed!"
+msgstr "Nonce の検証に失敗しました！"
+
+#: regallery
+msgid "No gallery to duplicate has been provided!"
+msgstr "複製するギャラリーが指定されていません！"
+
+#: regallery
+msgid "You are not allowed to duplicate this gallery."
+msgstr "このギャラリーを複製する権限がありません。"
+
+#: regallery
+msgid "Invalid video attachment."
+msgstr "無効な動画添付ファイルです。"
+
+#: regallery
+msgid "You are not allowed to upload video covers."
+msgstr "動画カバーをアップロードする権限がありません。"
+
+#: regallery
+msgid "No cover image was uploaded."
+msgstr "カバー画像がアップロードされませんでした。"
+
+#: regallery
+msgid "Image file does not exist on the server."
+msgstr "画像ファイルがサーバーに存在しません。"
+
+#: regallery
+msgid "Invalid nonce."
+msgstr "無効な nonce です。"
+
+#: regallery
+msgid "Invalid attachment."
+msgstr "無効な添付ファイルです。"
+
+#: regallery
+msgid "Video does not have a valid cover image to convert."
+msgstr "動画に変換可能な有効なカバー画像がありません。"
+
+#: regallery
+msgid "Invalid image attachment."
+msgstr "無効な画像添付ファイルです。"
+
+#: regallery
+msgid "You are not allowed to edit this image."
+msgstr "この画像を編集する権限がありません。"
+
+#: regallery
+msgid "Invalid target image format."
+msgstr "無効な変換先画像形式です。"
+
+#: regallery
+msgid "The selected image format is not supported by your server."
+msgstr "選択した画像形式はお使いのサーバーでサポートされていません。"
+
+#: regallery
+msgid "Hover image converted to %s."
+msgstr "ホバー画像を %s に変換しました。"
+
+#: regallery
+msgid "Search Categories"
+msgstr "カテゴリーを検索"
+
+#: regallery
+msgid "All Categories"
+msgstr "すべてのカテゴリー"
+
+#: regallery
+msgid "Parent Category"
+msgstr "親カテゴリー"
+
+#: regallery
+msgid "Parent Category:"
+msgstr "親カテゴリー："
+
+#: regallery
+msgid "Edit Category"
+msgstr "カテゴリーを編集"
+
+#: regallery
+msgid "Update Category"
+msgstr "カテゴリーを更新"
+
+#: regallery
+msgid "Add New Category"
+msgstr "新規カテゴリーを追加"
+
+#: regallery
+msgid "New Category Name"
+msgstr "新規カテゴリー名"
+
+#: regallery
+msgid "No categories found."
+msgstr "カテゴリーが見つかりませんでした。"
+
+#: regallery
+msgid "← Back to Categories"
+msgstr "← カテゴリー一覧へ戻る"
+
+#: regallery
+msgid "Invalid nonce"
+msgstr "無効な nonce"
+
+#: regallery
+msgid "Permission denied"
+msgstr "権限がありません"
+
+#: regallery
+msgid "Category name cannot be empty"
+msgstr "カテゴリー名を空にすることはできません"
+
+#: regallery
+msgid "Main features"
+msgstr "主な機能"
+
+#: regallery
+msgid "Why upgrade"
+msgstr "アップグレードの理由"
+
+#: regallery
+msgid "Gallery layouts"
+msgstr "ギャラリーレイアウト"
+
+#: regallery
+msgid "Re Gallery is a fast, responsive, and SEO-friendly photo gallery plugin with built-in AI tools."
+msgstr "Re Gallery は、内蔵AIツールを備えた高速・レスポンシブかつSEOに優れたフォトギャラリープラグインです。"
+
+#: regallery
+msgid "From this screen, you can manage gallery media, configure layout and design settings, and generate image SEO metadata in minutes."
+msgstr "この画面では、ギャラリーメディアの管理、レイアウトとデザインの設定、画像のSEOメタデータの生成を数分で行えます。"
+
+#: regallery
+msgid "Media:"
+msgstr "メディア："
+
+#: regallery
+msgid "Upload images, upload video, or add products, pages, posts. Drag and drop items to reorder them, edit titles, captions, and alt texts, or use the built-in AI generator."
+msgstr "画像のアップロード、動画のアップロード、または商品・固定ページ・投稿の追加ができます。ドラッグ＆ドロップで並び替えたり、タイトル・キャプション・代替テキストを編集したり、内蔵のAIジェネレーターを使用できます。"
+
+#: regallery
+msgid "Settings & Templates:"
+msgstr "設定とテンプレート："
+
+#: regallery
+msgid "Choose from 11 gallery layouts (Mosaic, Masonry, Grid, Carousel, Slider, and more) or pick a pre-made design from the Template Library. The live preview updates as you adjust settings."
+msgstr "11種類のギャラリーレイアウト（モザイク、メイソンリー、グリッド、カルーセル、スライダーなど）から選ぶか、テンプレートライブラリから既製デザインを選択できます。設定を変更するとライブプレビューがリアルタイムで更新されます。"
+
+#: regallery
+msgid "Publishing:"
+msgstr "公開："
+
+#: regallery
+msgid "Once saved, easily embed your gallery into any page or post using your preferred page builder or the gallery shortcode."
+msgstr "保存したら、お好みのページビルダーやギャラリーショートコードを使って、任意の固定ページや投稿にギャラリーを簡単に埋め込めます。"
+
+#: regallery
+msgid "Overview"
+msgstr "概要"
+
+#: regallery
+msgid "You can display your gallery on any page or post using one of the following methods:"
+msgstr "次のいずれかの方法で、任意の固定ページや投稿にギャラリーを表示できます："
+
+#: regallery
+msgid "Page Builders & Block Editor"
+msgstr "ページビルダー & ブロックエディター"
+
+#: regallery
+msgid "Watch video tutorial"
+msgstr "動画チュートリアルを見る"
+
+#: regallery
+msgid "Or just paste the shortcode into any builder widget:"
+msgstr "または、任意のビルダーウィジェットにショートコードを貼り付けるだけです："
+
+#: regallery
+msgid "For theme template files, use the PHP code:"
+msgstr "テーマのテンプレートファイルには次のPHPコードを使用します："
+
+#: regallery
+msgid "Publishing"
+msgstr "公開方法"
+
+#: regallery
+msgid "For more information:"
+msgstr "詳細情報："
+
+#: regallery
+msgid "Documentation"
+msgstr "ドキュメント"
+
+#: regallery
+msgid "Video Tutorials"
+msgstr "動画チュートリアル"
+
+#: regallery
+msgid "WordPress Support Forum"
+msgstr "WordPress サポートフォーラム"
+
+#: regallery
+msgid "Leave a Review"
+msgstr "レビューを書く"
+
+#: regallery
+msgid "Responsive & Mobile-Optimized Galleries"
+msgstr "レスポンシブ＆モバイル最適化ギャラリー"
+
+#: regallery
+msgid "Multiple Gallery Layouts"
+msgstr "多彩なギャラリーレイアウト"
+
+#: regallery
+msgid "Live Preview Builder"
+msgstr "ライブプレビュービルダー"
+
+#: regallery
+msgid "Lightbox Viewing Experience"
+msgstr "ライトボックス閲覧体験"
+
+#: regallery
+msgid "SEO-Friendly & Performance-Focused"
+msgstr "SEO対応＆パフォーマンス重視"
+
+#: regallery
+msgid "Drag-and-Drop Simplicity"
+msgstr "ドラッグ＆ドロップの簡単操作"
+
+#: regallery
+msgid "Main Features & Solutions"
+msgstr "主な機能とソリューション"
+
+#: regallery
+msgid "Create demo gallery"
+msgstr "デモギャラリーを作成"
+
+#: regallery
+msgid "Pre-Built Templates & Template Library"
+msgstr "事前構築済みテンプレート & テンプレートライブラリ"
+
+#: regallery
+msgid "AI Automation for Text & Metadata"
+msgstr "AIによるテキスト & メタデータ自動生成"
+
+#: regallery
+msgid "eCommerce & Mixed Galleries"
+msgstr "eCommerce & ミックスギャラリー"
+
+#: regallery
+msgid "Branding, Watermarks & White Labeling"
+msgstr "ブランディング、透かし & ホワイトラベル"
+
+#: regallery
+msgid "Advanced Customization & Premium Support"
+msgstr "高度なカスタマイズ & プレミアムサポート"
+
+#: regallery
+msgid "Why upgrade to %s Pro?"
+msgstr "なぜ %s Pro にアップグレードするのか？"
+
+#: regallery
+msgid "Selected source is not available on this site."
+msgstr "選択したソースはこのサイトで利用できません。"
+
+#: regallery
+msgid "Imported Gallery"
+msgstr "インポート済みギャラリー"
+
+#: regallery
+msgid "Gallery updated successfully."
+msgstr "ギャラリーを更新しました。"
+
+#: regallery
+msgid "Gallery imported successfully."
+msgstr "ギャラリーをインポートしました。"
+
+#: regallery
+msgid "Imported image"
+msgstr "インポート済み画像"
+
+#: regallery
+msgid "Failed to create Re Gallery post."
+msgstr "Re Gallery 投稿の作成に失敗しました。"
+
+#: regallery
+msgid "Failed to update Re Gallery post."
+msgstr "Re Gallery 投稿の更新に失敗しました。"
+
+#: regallery
+msgid "Migration source is not supported."
+msgstr "この移行元ソースはサポートされていません。"
+
+#: regallery
+msgid "10Web Photo Gallery"
+msgstr "10Web Photo Gallery"
+
+#: regallery
+msgid "10Web Photo Gallery tables were not found."
+msgstr "10Web Photo Gallery のテーブルが見つかりませんでした。"
+
+#: regallery
+msgid "Invalid 10Web gallery."
+msgstr "無効な 10Web ギャラリーです。"
+
+#: regallery
+msgid "10Web gallery not found."
+msgstr "10Web ギャラリーが見つかりませんでした。"
+
+#: regallery
+msgid "Imported 10Web Gallery"
+msgstr "インポート済み 10Web ギャラリー"
+
+#: regallery
+msgid "Invalid 10Web gallery identifier."
+msgstr "無効な 10Web ギャラリー識別子です。"
+
+#: regallery
+msgid "(Shortcode #%d)"
+msgstr "(ショートコード #%d)"
+
+#: regallery
+msgid "Imported 10Web image"
+msgstr "インポート済み 10Web 画像"
+
+#: regallery
+msgid "Invalid Envira gallery."
+msgstr "無効な Envira ギャラリーです。"
+
+#: regallery
+msgid "Imported Envira Gallery"
+msgstr "インポート済み Envira ギャラリー"
+
+#: regallery
+msgid "Invalid FooGallery gallery."
+msgstr "無効な FooGallery ギャラリーです。"
+
+#: regallery
+msgid "Imported FooGallery"
+msgstr "インポート済み FooGallery"
+
+#: regallery
+msgid "Gutenberg Gallery"
+msgstr "Gutenberg ギャラリー"
+
+#: regallery
+msgid "Invalid Gutenberg gallery identifier."
+msgstr "無効な Gutenberg ギャラリー識別子です。"
+
+#: regallery
+msgid "Gutenberg source post not found."
+msgstr "Gutenberg 移行元投稿が見つかりませんでした。"
+
+#: regallery
+msgid "Gutenberg gallery shortcode not found."
+msgstr "Gutenberg ギャラリーショートコードが見つかりませんでした。"
+
+#: regallery
+msgid "Imported Gutenberg Gallery"
+msgstr "インポート済み Gutenberg ギャラリー"
+
+#: regallery
+msgid "Gutenberg gallery block not found."
+msgstr "Gutenberg ギャラリーブロックが見つかりませんでした。"
+
+#: regallery
+msgid "Source post not found for Gutenberg gallery."
+msgstr "Gutenberg ギャラリーの移行元投稿が見つかりませんでした。"
+
+#: regallery
+msgid "Migrate Galleries"
+msgstr "ギャラリーを移行"
+
+#: regallery
+msgid "Loading..."
+msgstr "読み込み中..."
+
+#: regallery
+msgid "Loading sources..."
+msgstr "ソースを読み込み中..."
+
+#: regallery
+msgid "Loading galleries..."
+msgstr "ギャラリーを読み込み中..."
+
+#: regallery
+msgid "Importing galleries..."
+msgstr "ギャラリーをインポート中..."
+
+#: regallery
+msgid "Load galleries"
+msgstr "ギャラリーを読み込む"
+
+#: regallery
+msgid "Import selected"
+msgstr "選択項目をインポート"
+
+#: regallery
+msgid "No galleries found."
+msgstr "ギャラリーが見つかりませんでした。"
+
+#: regallery
+msgid "Select source"
+msgstr "ソースを選択"
+
+#: regallery
+msgid "Select galleries to import."
+msgstr "インポートするギャラリーを選択してください。"
+
+#: regallery
+msgid "Only not migrated galleries were selected. Select at least one gallery that has not been migrated yet, or confirm importing migrated galleries too."
+msgstr "未移行のギャラリーのみが選択されました。まだ移行されていないギャラリーを少なくとも1つ選択するか、移行済みのギャラリーもインポートすることを確認してください。"
+
+#: regallery
+msgid "Migration finished."
+msgstr "移行が完了しました。"
+
+#: regallery
+msgid "One or more selected galleries have already been migrated. Confirm to migrate them again, or cancel to migrate only galleries that have not been migrated yet."
+msgstr "選択された1つ以上のギャラリーはすでに移行されています。再度移行するには確認を、まだ移行されていないギャラリーのみを移行するにはキャンセルをクリックしてください。"
+
+#: regallery
+msgid "Migration notice"
+msgstr "移行に関するお知らせ"
+
+#: regallery
+msgid "Migrate all selected"
+msgstr "選択したすべてを移行"
+
+#: regallery
+msgid "Only not migrated"
+msgstr "未移行のみ"
+
+#: regallery
+msgid "Close dialog"
+msgstr "ダイアログを閉じる"
+
+#: regallery
+msgid "Not installed"
+msgstr "未インストール"
+
+#: regallery
+msgid "All sources"
+msgstr "すべてのソース"
+
+#: regallery
+msgid "Gallery title"
+msgstr "ギャラリータイトル"
+
+#: regallery
+msgid "Status"
+msgstr "ステータス"
+
+#: regallery
+msgid "Replace shortcode"
+msgstr "ショートコードを置換"
+
+#: regallery
+msgid "Migrated"
+msgstr "移行済み"
+
+#: regallery
+msgid "Not migrated"
+msgstr "未移行"
+
+#: regallery
+msgid "Replaced"
+msgstr "置換済み"
+
+#: regallery
+msgid "Not supported"
+msgstr "非対応"
+
+#: regallery
+msgid "Replacing shortcodes..."
+msgstr "ショートコードを置換中..."
+
+#: regallery
+msgid "Galleries replaced successfully."
+msgstr "ギャラリーを置換しました。"
+
+#: regallery
+msgid "No matching galleries were found."
+msgstr "一致するギャラリーが見つかりませんでした。"
+
+#: regallery
+msgid "Confirm replacement"
+msgstr "置換の確認"
+
+#: regallery
+msgid "Replace all matching galleries with the migrated gallery?"
+msgstr "一致するすべてのギャラリーを移行済みギャラリーに置き換えますか？"
+
+#: regallery
+msgid "Replace now"
+msgstr "今すぐ置換"
+
+#: regallery
+msgid "items"
+msgstr "件"
+
+#: regallery
+msgid "First page"
+msgstr "最初のページ"
+
+#: regallery
+msgid "Previous page"
+msgstr "前のページ"
+
+#: regallery
+msgid "Next page"
+msgstr "次のページ"
+
+#: regallery
+msgid "Last page"
+msgstr "最後のページ"
+
+#: regallery
+msgid "Current page"
+msgstr "現在のページ"
+
+#: regallery
+msgid "of"
+msgstr "/"
+
+#: regallery
+msgid "Something went wrong."
+msgstr "エラーが発生しました。"
+
+#: regallery
+msgid "You do not have sufficient permissions to access this page."
+msgstr "このページにアクセスするための十分な権限がありません。"
+
+#: regallery
+msgid "Universal Gallery Migration"
+msgstr "ユニバーサルギャラリー移行"
+
+#: regallery
+msgid "Filter by source"
+msgstr "ソースで絞り込む"
+
+#: regallery
+msgid "Filter"
+msgstr "絞り込み"
+
+#: regallery
+msgid "Replace gallery"
+msgstr "ギャラリーを置換"
+
+#: regallery
+msgid "Migrate"
+msgstr "移行"
+
+#: regallery
+msgid "Only migrate not migrated"
+msgstr "未移行のみ移行"
+
+#: regallery
+msgid "Please provide gallery IDs to import."
+msgstr "インポートするギャラリーIDを指定してください。"
+
+#: regallery
+msgid "Missing source or gallery IDs."
+msgstr "ソースまたはギャラリーIDがありません。"
+
+#: regallery
+msgid "No migrated gallery was found for this source gallery."
+msgstr "このソースギャラリーに対応する移行済みギャラリーが見つかりませんでした。"
+
+#: regallery
+msgid "Shortcode/block replacement is not supported for this source."
+msgstr "このソースではショートコード／ブロックの置換はサポートされていません。"
+
+#: regallery
+msgid "Permission denied."
+msgstr "権限がありません。"
+
+#: regallery
+msgid "Missing nonce."
+msgstr "Nonce がありません。"
+
+#: gallery.php
+msgid "URL"
+msgstr "URL"
+
+#: gallery.php
+msgid "Hover Image"
+msgstr "ホバー画像"
+
+#: gallery.php
+msgid "Optional second image shown on hover when a Second Image hover effect is selected."
+msgstr "「2枚目の画像」ホバーエフェクトが選択されている場合に、ホバー時に表示される任意の2枚目の画像です。"
+
+#: gallery.php
+msgid "Change"
+msgstr "変更"
+
+#: gallery.php
+msgid "Select Image"
+msgstr "画像を選択"
+
+#: gallery.php
+msgid "Select Hover Image"
+msgstr "ホバー画像を選択"
+
+#: gallery.php
+msgid "Use as Hover Image"
+msgstr "ホバー画像として使用"
+
+#: assets/js/wp-gallery.js
+msgid "Try all PRO features risk-free for %d days."
+msgstr "すべてのPRO機能を%d日間リスクなしでお試しください。"
+
+#: assets/js/wp-gallery.js
+msgid "with a %d-day free trial"
+msgstr "%d日間の無料トライアル付き"

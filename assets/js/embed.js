@@ -245,7 +245,9 @@ function reacg_open_embed_edit_modal(editButton, item) {
           '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>' +
           "</div>" +
           '<div class="reacg-attachment-modal__details">' +
-          "<p><strong>Provider:</strong> " +
+          "<p><strong>" +
+          reacg_escape_html(reacg.embed_provider || "Provider") +
+          ":</strong> " +
           reacg_escape_html(providerLabel) +
           "</p>" +
           (dimensions

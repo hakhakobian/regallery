@@ -189,7 +189,62 @@ final class REACG {
    * Load translated strings.
    */
   public function load_string() {
+    add_filter('load_textdomain_mofile', [ $this, 'prefer_bundled_mofile' ], 10, 2);
+    add_filter('load_script_translation_file', [ $this, 'prefer_bundled_script_translation' ], 10, 3);
     load_plugin_textdomain( 'regallery', false, plugin_basename(dirname(__FILE__)) . '/languages' );
+  }
+
+  /**
+   * Prefer bundled .mo translations over partial global WordPress.org packs when present.
+   *
+   * @param string $mofile Path to the MO file.
+   * @param string $domain Text domain.
+   *
+   * @return string
+   */
+  public function prefer_bundled_mofile($mofile, $domain) {
+    if ( $domain !== 'regallery' || !is_string($mofile) || !defined('WP_LANG_DIR') ) {
+      return $mofile;
+    }
+
+    $global_plugins_dir = wp_normalize_path(WP_LANG_DIR . '/plugins/');
+    if ( strpos(wp_normalize_path($mofile), $global_plugins_dir) !== 0 ) {
+      return $mofile;
+    }
+
+    $bundled = $this->plugin_dir . '/languages/' . basename($mofile);
+    if ( file_exists($bundled) ) {
+      return $bundled;
+    }
+
+    return $mofile;
+  }
+
+  /**
+   * Prefer bundled script .json translations over partial global WordPress.org packs when present.
+   *
+   * @param string|false $file   Path to the translation file.
+   * @param string       $handle Script handle.
+   * @param string       $domain Text domain.
+   *
+   * @return string|false
+   */
+  public function prefer_bundled_script_translation($file, $handle, $domain) {
+    if ( $domain !== 'regallery' || !is_string($file) || !defined('WP_LANG_DIR') ) {
+      return $file;
+    }
+
+    $global_plugins_dir = wp_normalize_path(WP_LANG_DIR . '/plugins/');
+    if ( strpos(wp_normalize_path($file), $global_plugins_dir) !== 0 ) {
+      return $file;
+    }
+
+    $bundled = $this->plugin_dir . '/languages/' . basename($file);
+    if ( file_exists($bundled) ) {
+      return $bundled;
+    }
+
+    return $file;
   }
 
 
@@ -325,7 +380,10 @@ final class REACG {
     }
 
     wp_register_style($this->prefix . '_general', $this->plugin_url . '/assets/css/general.css', $required_styles, $this->version);
-    wp_register_script($this->prefix . '_thumbnails', $this->plugin_url . '/assets/js/wp-gallery.js', $required_scripts, $this->version, TRUE);
+    wp_register_script($this->prefix . '_thumbnails', $this->plugin_url . '/assets/js/wp-gallery.js', array_merge($required_scripts, ['wp-i18n']), $this->version, TRUE);
+    if ( function_exists('wp_set_script_translations') ) {
+      wp_set_script_translations($this->prefix . '_thumbnails', 'regallery', $this->plugin_dir . '/languages');
+    }
     wp_localize_script( $this->prefix . '_thumbnails', 'reacg_global', array(
       'rest_root' => esc_url_raw( $this->rest_root ),
       'rest_nonce' => $this->rest_nonce,
@@ -512,6 +570,14 @@ final class REACG {
       'attachment_categories' => __('Categories', 'regallery'),
       'attachment_categories_placeholder' => __('Search or add categories...', 'regallery'),
       'attachment_action_url' => __('Action URL', 'regallery'),
+      'attachment_url' => __('URL', 'regallery'),
+      'hover_image_label' => __('Hover Image', 'regallery'),
+      'hover_image_help' => __('Optional second image shown on hover when a Second Image hover effect is selected.', 'regallery'),
+      'hover_image_change' => __('Change', 'regallery'),
+      'hover_image_select' => __('Select Image', 'regallery'),
+      'hover_image_remove' => __('Remove', 'regallery'),
+      'hover_image_select_title' => __('Select Hover Image', 'regallery'),
+      'hover_image_use_button' => __('Use as Hover Image', 'regallery'),
       'attachment_metadata_exif' => __('Metadata (EXIF)', 'regallery'),
       'attachment_crop_position' => __('Crop position', 'regallery'),
       'attachment_crop_position_description' => __('Choose which part of the image or video cover remains visible when it is cropped to fit a gallery item.', 'regallery'),
@@ -594,6 +660,7 @@ final class REACG {
       'ai_highlight' => __('Use our built-in AI tools to instantly generate a Title, Caption, Description, and Alt text. Ideal for better SEO and accessibility.', 'regallery'),
       'enter_license_key' => __('Please enter license key.', 'regallery'),
       'embed_tab_title' => __('Embed Video', 'regallery'),
+      'embed_provider' => __('Provider', 'regallery'),
       'embed_url_label' => __('YouTube or Vimeo URL', 'regallery'),
       'embed_fetch_btn' => __('Fetch Video', 'regallery'),
       'embed_url_placeholder' => __('Paste a YouTube or Vimeo video URL to preview and add it to the gallery.', 'regallery'),
