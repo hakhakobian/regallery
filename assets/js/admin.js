@@ -2681,7 +2681,57 @@ function reacg_bind_bulk_image_converter(modal, attachments, selectedItems) {
   });
 }
 
-function reacg_hover_image_picker(attachment) {
+function reacg_get_bulk_hover_image_state(attachments) {
+  if (!Array.isArray(attachments) || !attachments.length) {
+    return {
+      anyHasHoverImage: false,
+      sharedHoverImage: null,
+    };
+  }
+  let anyHasHoverImage = false;
+  let allSame = true;
+  let firstId = 0;
+  let firstUrl = "";
+  let firstFormat = "";
+
+  attachments.forEach(function (att, idx) {
+    const id =
+      parseInt(reacg_get_attachment_field_value(att, "hover_image_id"), 10) ||
+      0;
+    const url = reacg_get_attachment_field_value(att, "hover_image_url") || "";
+    const format =
+      reacg_get_attachment_field_value(att, "hover_image_format") || "";
+    if (id > 0) {
+      anyHasHoverImage = true;
+    }
+    if (idx === 0) {
+      firstId = id;
+      firstUrl = url;
+      firstFormat = format;
+    } else if (id !== firstId) {
+      allSame = false;
+    }
+  });
+
+  const sharedHoverImage =
+    allSame && firstId > 0 && firstUrl
+      ? {
+          get: function (key) {
+            if (key === "hover_image_id") return firstId;
+            if (key === "hover_image_url") return firstUrl;
+            if (key === "hover_image_format") return firstFormat;
+            return "";
+          },
+        }
+      : null;
+
+  return {
+    anyHasHoverImage: anyHasHoverImage,
+    sharedHoverImage: sharedHoverImage,
+  };
+}
+
+function reacg_hover_image_picker(attachment, options) {
   const hoverImageId = attachment
     ? parseInt(reacg_get_attachment_field_value(attachment, "hover_image_id"), 10) || 0
     : 0;
@@ -2689,6 +2739,7 @@ function reacg_hover_image_picker(attachment) {
     ? reacg_get_attachment_field_value(attachment, "hover_image_url") || ""
     : "";
   const hasHoverImage = hoverImageId > 0 && !!hoverImageUrl;
+  const canRemove = Boolean(hasHoverImage || (options && options.canRemove));
   const label = reacg.hover_image_label || "Hover Image";
   const helpText =
     reacg.hover_image_help ||
@@ -2728,7 +2779,7 @@ function reacg_hover_image_picker(attachment) {
     reacg_escape_html(selectText) +
     "</button>" +
     '<button type="button" class="button-link button-link-delete reacg-hover-image-remove' +
-    (hasHoverImage ? "" : " reacg-hidden") +
+    (canRemove ? "" : " reacg-hidden") +
     '">' +
     reacg_escape_html(removeText) +
     "</button>" +
@@ -2738,7 +2789,7 @@ function reacg_hover_image_picker(attachment) {
   );
 }
 
-function reacg_sync_hover_image_picker(modal, attachment) {
+function reacg_sync_hover_image_picker(modal, attachment, options) {
   const input = modal.find("#reacg-attachment-hover-image-id");
   const previewWrap = modal.find(".reacg-hover-image-picker__preview");
   const previewImg = previewWrap.find("img");
@@ -2752,11 +2803,12 @@ function reacg_sync_hover_image_picker(modal, attachment) {
     ? reacg_get_attachment_field_value(attachment, "hover_image_url") || ""
     : "";
   const hasHoverImage = hoverImageId > 0 && !!hoverImageUrl;
+  const canRemove = Boolean(hasHoverImage || (options && options.canRemove));
 
   input.val(String(hoverImageId));
   previewImg.attr("src", hasHoverImage ? hoverImageUrl : "");
   previewWrap.toggleClass("reacg-hidden", !hasHoverImage);
-  removeBtn.toggleClass("reacg-hidden", !hasHoverImage);
+  removeBtn.toggleClass("reacg-hidden", !canRemove);
   selectBtn.text(
     hasHoverImage
       ? reacg.hover_image_change || "Change"
@@ -3802,6 +3854,7 @@ function reacg_bulk_attachment_edit_modal(attachments, selectedItems) {
   const hasConvertibleImages = attachments.some(
     reacg_is_convertible_attachment,
   );
+  const bulkHoverState = reacg_get_bulk_hover_image_state(attachments);
   let thumbnailsHtml = "";
   attachments.forEach(function (att) {
     const sizes = att.get("sizes");
@@ -3871,7 +3924,9 @@ function reacg_bulk_attachment_edit_modal(attachments, selectedItems) {
       '<div class="reacg-bulk-single-details"></div>' +
       "</div>" +
       reacg_crop_position_picker() +
-      reacg_hover_image_picker(null) +
+      reacg_hover_image_picker(bulkHoverState.sharedHoverImage, {
+        canRemove: bulkHoverState.anyHasHoverImage,
+      }) +
       reacg_image_converter_picker() +
       "</div>" +
       // RIGHT COLUMN
@@ -4961,7 +5016,10 @@ function reacg_open_bulk_attachment_edit_modal(
         reacg_sync_hover_image_picker(modal, fakeAtt);
       } else {
         hoverImageChanged = false;
-        reacg_sync_hover_image_picker(modal, null);
+        const bulkHoverState = reacg_get_bulk_hover_image_state(attachments);
+        reacg_sync_hover_image_picker(modal, bulkHoverState.sharedHoverImage, {
+          canRemove: bulkHoverState.anyHasHoverImage,
+        });
       }
 
       modal.find(".reacg-bulk-field-header__right").removeClass("hidden");
