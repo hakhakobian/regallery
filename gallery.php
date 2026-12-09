@@ -259,6 +259,8 @@ final class REACG {
     new REACG_Gallery( $this );
     require_once($this->plugin_dir . '/includes/posts.php');
     new REACG_Posts( $this );
+    require_once($this->plugin_dir . '/includes/embed.php');
+    new REACG_Embed( $this );
   }
 
   /**
@@ -482,6 +484,8 @@ final class REACG {
     wp_register_style($this->prefix . '_select2', $this->plugin_url . '/assets/css/select2.min.css', [], '4.0.3');
     wp_register_style($this->prefix . '_posts', $this->plugin_url . '/assets/css/posts.css', [$this->prefix . '_select2'], $this->version);
     $required_styles[] = $this->prefix . '_posts';
+    wp_register_style($this->prefix . '_embed', $this->plugin_url . '/assets/css/embed.css', [], $this->version);
+    $required_styles[] = $this->prefix . '_embed';
     wp_register_style($this->prefix . '_admin', $this->plugin_url . '/assets/css/admin.css', $required_styles, $this->version);
     wp_register_style($this->prefix . '_widget_box', $this->plugin_url . '/assets/css/widget_box.css', [], $this->version);
     wp_register_script($this->prefix . '_widget_box', $this->plugin_url . '/assets/js/widget_box.js', ['jquery'], $this->version, true);
@@ -489,6 +493,8 @@ final class REACG {
     wp_register_script($this->prefix . '_select2', $this->plugin_url . '/assets/js/select2.min.js', ['jquery'], '4.0.3', TRUE);
     wp_register_script($this->prefix . '_posts', $this->plugin_url . '/assets/js/posts.js', [$this->prefix . '_select2'], $this->version, TRUE);
     $required_scripts[] = $this->prefix . '_posts';
+    wp_register_script($this->prefix . '_embed', $this->plugin_url . '/assets/js/embed.js', ['jquery'], $this->version, TRUE);
+    $required_scripts[] = $this->prefix . '_embed';
     wp_register_script($this->prefix . '_admin', $this->plugin_url . '/assets/js/admin.js', $required_scripts, $this->version, TRUE);
     wp_localize_script($this->prefix . '_admin', 'reacg', array(
       'insert' => __('Insert', 'regallery'),
@@ -587,6 +593,12 @@ final class REACG {
       'ai_popup_alt_notice' => __('The alt text will be generated based on the image.', 'regallery'),
       'ai_highlight' => __('Use our built-in AI tools to instantly generate a Title, Caption, Description, and Alt text. Ideal for better SEO and accessibility.', 'regallery'),
       'enter_license_key' => __('Please enter license key.', 'regallery'),
+      'embed_tab_title' => __('Embed Video', 'regallery'),
+      'embed_url_label' => __('YouTube or Vimeo URL', 'regallery'),
+      'embed_fetch_btn' => __('Fetch Video', 'regallery'),
+      'embed_url_placeholder' => __('Paste a YouTube or Vimeo video URL to preview and add it to the gallery.', 'regallery'),
+      'embed_invalid_url' => __('Please enter a valid YouTube or Vimeo URL.', 'regallery'),
+      'embed_fetch_error' => __('Unable to fetch video details. Please check the URL and try again.', 'regallery'),
       'no_image' => $this->plugin_url . $this->no_image,
       'website_language' => get_locale(),
       'user_language' => get_user_locale(),

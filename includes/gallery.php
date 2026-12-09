@@ -1007,6 +1007,12 @@ class REACG_Gallery {
             $item += $this->get_item_extra_data($matches[1], $post);
             $item['type'] = 'image'; // Overwrite type to show post as image in the gallery.
           }
+          elseif ( preg_match('/^embed(\d+)$/', (string) $images_id, $matches) ) {
+            $images_id = (int) $matches[1];
+            $post = get_post($images_id);
+            $description = $post ? $post->post_content : '';
+            $item += $this->get_item_extra_data('embed', $post);
+          }
           else {
             $post = get_post($images_id);
             $description = $post->post_content;
@@ -1235,6 +1241,16 @@ class REACG_Gallery {
         $data['item_url'] = esc_url_raw(get_attachment_link($post->ID));
         break;
       }
+      case "embed": {
+        $data['title'] = html_entity_decode(get_the_title($post->ID));
+        $data['caption'] = html_entity_decode($post->post_excerpt);
+        $embed_author = get_post_meta($post->ID, '_reacg_embed_author', TRUE);
+        $data['author'] = !empty($embed_author) ? html_entity_decode($embed_author) : html_entity_decode(get_the_author_meta('display_name', get_post_field('post_author', $post->ID)));
+        $data['date_created'] = html_entity_decode(get_the_date( '', $post->ID ));
+        $data['action_url'] = esc_url_raw((string) get_post_meta($post->ID, 'action_url', TRUE));
+        $data['item_url'] = esc_url_raw((string) get_post_meta($post->ID, '_reacg_source_url', TRUE));
+        break;
+      }
       case "post":
       case "page":
       case "product": {
@@ -1378,9 +1394,18 @@ class REACG_Gallery {
     }
 
     if ( isset($_POST['id']) && isset($_POST['thumbnail_id']) ) {
-      $id = (int) $_POST['id'];
+      $raw_id = sanitize_text_field(wp_unslash($_POST['id']));
       $thumbnail_id = (int) $_POST['thumbnail_id'];
 
+      if ( preg_match('/^embed(\d+)$/', $raw_id, $matches) ) {
+        $embed_post_id = (int) $matches[1];
+        if ( $embed_post_id > 0 && get_post_type($embed_post_id) === REACG_Embed::POST_TYPE && current_user_can('edit_post', $embed_post_id) ) {
+          set_post_thumbnail($embed_post_id, $thumbnail_id);
+        }
+        wp_die();
+      }
+
+      $id = (int) $raw_id;
       $metadata = wp_get_attachment_metadata($id);
       $metadata['thumbnail_id'] = $thumbnail_id;
       wp_update_attachment_metadata( $id, $metadata );
@@ -1400,8 +1425,17 @@ class REACG_Gallery {
     }
 
     if ( isset($_POST['id']) ) {
-      $id = (int) $_POST['id'];
+      $raw_id = sanitize_text_field(wp_unslash($_POST['id']));
 
+      if ( preg_match('/^embed(\d+)$/', $raw_id, $matches) ) {
+        $embed_post_id = (int) $matches[1];
+        if ( $embed_post_id > 0 && get_post_type($embed_post_id) === REACG_Embed::POST_TYPE && current_user_can('edit_post', $embed_post_id) ) {
+          delete_post_thumbnail($embed_post_id);
+        }
+        wp_die();
+      }
+
+      $id = (int) $raw_id;
       $metadata = wp_get_attachment_metadata($id);
       unset($metadata['thumbnail_id']);
       wp_update_attachment_metadata( $id, $metadata );
@@ -1675,15 +1709,33 @@ class REACG_Gallery {
       wp_send_json_error([ 'message' => __('Invalid nonce.', 'regallery') ], 403);
     }
 
-    $attachment_id = isset($_POST['attachment_id']) ? (int) $_POST['attachment_id'] : 0;
-    if ( $attachment_id <= 0 || get_post_type($attachment_id) !== 'attachment' ) {
-      wp_send_json_error([ 'message' => __('Invalid attachment.', 'regallery') ], 400);
+    $raw_attachment_id = isset($_POST['attachment_id']) ? sanitize_text_field(wp_unslash($_POST['attachment_id'])) : '';
+    $is_embed = FALSE;
+    $embed_post_id = 0;
+    if ( preg_match('/^embed(\d+)$/', $raw_attachment_id, $matches) ) {
+      $embed_post_id = (int) $matches[1];
+      if ( $embed_post_id <= 0 || get_post_type($embed_post_id) !== REACG_Embed::POST_TYPE ) {
+        wp_send_json_error([ 'message' => __('Invalid attachment.', 'regallery') ], 400);
+      }
+      $is_embed = TRUE;
+      $attachment_id = $embed_post_id;
+    } else {
+      $attachment_id = (int) $raw_attachment_id;
+      if ( $attachment_id <= 0 || get_post_type($attachment_id) !== 'attachment' ) {
+        wp_send_json_error([ 'message' => __('Invalid attachment.', 'regallery') ], 400);
+      }
     }
 
-    $is_video = wp_attachment_is('video', $attachment_id);
+    $is_video = $is_embed || wp_attachment_is('video', $attachment_id);
     $target_image_id = $attachment_id;
 
-    if ( $is_video ) {
+    if ( $is_embed ) {
+      $cover_id = (int) get_post_thumbnail_id($embed_post_id);
+      if ( empty($cover_id) || !wp_attachment_is_image($cover_id) ) {
+        wp_send_json_error([ 'message' => __('Video does not have a valid cover image to convert.', 'regallery') ], 400);
+      }
+      $target_image_id = $cover_id;
+    } elseif ( $is_video ) {
       $metadata = wp_get_attachment_metadata($attachment_id);
       $cover_id = !empty($metadata['thumbnail_id']) ? (int) $metadata['thumbnail_id'] : 0;
       if ( empty($cover_id) ) {
@@ -1725,7 +1777,7 @@ class REACG_Gallery {
       wp_send_json_error([ 'message' => $result->get_error_message() ], $status);
     }
 
-    if ( $is_video && empty($result['skipped']) ) {
+    if ( $is_video && !$is_embed && empty($result['skipped']) ) {
       clean_post_cache($attachment_id);
       $video_meta = wp_get_attachment_metadata($attachment_id);
       if ( !is_array($video_meta) ) {
@@ -1994,7 +2046,7 @@ class REACG_Gallery {
       return $categories;
     }
 
-    if ( $type === 'image' || $type === 'video' ) {
+    if ( $type === 'image' || $type === 'video' || $type === 'embed' ) {
       $terms = wp_get_object_terms($id, REACG_CATEGORY_TAXONOMY, ['fields' => 'all']);
     } elseif ( $type === 'product' && taxonomy_exists('product_cat') ) {
       $terms = wp_get_object_terms($id, 'product_cat', ['fields' => 'all']);
@@ -2630,6 +2682,39 @@ class REACG_Gallery {
       return $data;
     }
 
+    if ( preg_match('/^embed(\d+)$/', (string) $id, $matches) ) {
+      $embed_id = (int) $matches[1];
+      if ( get_post_type($embed_id) !== REACG_Embed::POST_TYPE || 'publish' !== get_post_status($embed_id) ) {
+        return FALSE;
+      }
+
+      $thumbnail_id = get_post_thumbnail_id($embed_id);
+      $data = $this->get_image_urls($thumbnail_id);
+      if ( !$data ) {
+        $data = $this->get_image_urls(0);
+      }
+
+      $embed_url = esc_url_raw((string) get_post_meta($embed_id, '_reacg_embed_url', TRUE));
+      $width     = (int) get_post_meta($embed_id, '_reacg_embed_width', TRUE);
+      $height    = (int) get_post_meta($embed_id, '_reacg_embed_height', TRUE);
+
+      $data['original']['url']    = $embed_url;
+      $data['original']['width']  = $width > 0 ? $width : 1280;
+      $data['original']['height'] = $height > 0 ? $height : 720;
+      $data['type']               = 'embed';
+      $data['title']              = html_entity_decode(get_the_title($embed_id));
+      $embed_alt = (string) get_post_meta($embed_id, '_wp_attachment_image_alt', TRUE);
+      $data['alt']                = $embed_alt !== '' ? html_entity_decode($embed_alt) : ($thumbnail_id ? html_entity_decode($this->get_the_alt($thumbnail_id)) : '');
+      $embed_crop = (string) get_post_meta($embed_id, 'crop_position', TRUE);
+      $data['crop_position']      = $embed_crop !== '' ? $embed_crop : ($thumbnail_id ? $this->get_crop_position($thumbnail_id) : 'center center');
+      $embed_hover_id = (int) get_post_meta($embed_id, 'hover_image_id', TRUE);
+      $data['hover_image']        = $embed_hover_id > 0 ? $this->get_hover_image_data($embed_id) : ($thumbnail_id ? $this->get_hover_image_data($thumbnail_id) : NULL);
+      $data['categories']         = $this->get_item_categories($embed_id, 'embed');
+      $data['category']           = !empty($data['categories']) ? implode(', ', array_column($data['categories'], 'name')) : '';
+
+      return $data;
+    }
+
     if ( preg_match('/^(' . implode('|', array_keys(REACG_ALLOWED_POST_TYPES)) . ')(\d+)$/', $id, $matches) ) {
       $id = $matches[2];
       if ( 'publish' !== get_post_status( $id ) ) {
@@ -2898,9 +2983,11 @@ class REACG_Gallery {
             continue;
           }
 
+          $embed_url = !empty($item['original']['url']) ? $item['original']['url'] : '';
           $data = [
             "id" => $image_id,
             "type" => $item['type'],
+            "provider" => $item['type'] === 'embed' ? (strpos($embed_url, 'vimeo.com') !== FALSE ? 'vimeo' : 'youtube') : '',
             "title" => $item['title'],
             "url" => $this->get_smallest_image_url($item),
           ];
@@ -2938,6 +3025,11 @@ class REACG_Gallery {
     if ( $data['type'] === "video" ) {
       $thumbnail_edit_btn = "";
       $cover_icon = "dashicons dashicons-controls-play";
+    }
+    elseif ( $data['type'] === "embed" ) {
+      $thumbnail_edit_btn = "";
+      $provider = !empty($data['provider']) ? sanitize_html_class($data['provider']) : 'youtube';
+      $cover_icon = "reacg-cover--embed reacg-cover--" . $provider;
     }
     elseif ( array_key_exists($data['type'], REACG_ALLOWED_POST_TYPES) ) {
       $cover_icon = "dashicons " . REACG_ALLOWED_POST_TYPES[$data['type']]['class'];

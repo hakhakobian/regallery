@@ -187,28 +187,33 @@ jQuery(document).ready(function () {
     if (!selectedItems.length) return;
 
     btn.attr("disabled", true);
-    const imageIds = [];
-    selectedItems.each(function () {
-      const id = jQuery(this).data("id");
-      if (id) {
-        imageIds.push(id);
-      }
-    });
-
-    if (!imageIds.length) {
-      btn.removeAttr("disabled");
-      return;
-    }
-
     const attachments = [];
     const fetchPromises = [];
-    imageIds.forEach(function (id) {
+    selectedItems.each(function () {
+      const $el = jQuery(this);
+      const id = $el.data("id");
+      if (!id) return;
+      if (
+        String(id).indexOf("embed") === 0 &&
+        typeof reacg_create_embed_attachment_adapter === "function"
+      ) {
+        const domThumb = $el.find(".reacg_item_image img").attr("src") || "";
+        const att = reacg_create_embed_attachment_adapter(id, domThumb);
+        attachments.push(att);
+        fetchPromises.push(att.fetch());
+        return;
+      }
       const att = wp.media.attachment(id);
       attachments.push(att);
       if (typeof att.fetch === "function") {
         fetchPromises.push(att.fetch());
       }
     });
+
+    if (!attachments.length) {
+      btn.removeAttr("disabled");
+      return;
+    }
 
     jQuery.when.apply(jQuery, fetchPromises).always(function () {
       btn.removeAttr("disabled");
@@ -265,6 +270,15 @@ jQuery(document).ready(function () {
         media_uploader.remove();
       });
       media_uploader.open();
+    } else if (type === "embed") {
+      if (jQuery(this).attr("disabled")) {
+        e.preventDefault();
+        e.stopPropagation();
+        return false;
+      }
+      jQuery(this).attr("disabled", true);
+      reacg_open_embed_edit_modal(jQuery(this), item);
+      return false;
     } else {
       if (jQuery(this).attr("disabled")) {
         /* To prevent multiple clicks.*/
@@ -866,6 +880,10 @@ function reacg_media_uploader(e, that) {
       galleryItemsContainer.data("post-id"),
     );
 
+    if (typeof reacg_add_embed_tab === "function") {
+      reacg_add_embed_tab(media_uploader, images_ids);
+    }
+
     /* On clicking Media library tab inside the uploader.*/
     jQuery(document).on("click", ".media-menu-item", function () {
       /* When images are already loaded (e.g. opening after closing the uploader).*/
@@ -931,6 +949,13 @@ function reacg_media_uploader(e, that) {
             .find(".reacg-cover")
             .removeClass("reacg-hidden")
             .addClass("dashicons dashicons-controls-play");
+        } else if (type === "embed") {
+          const embedProvider = selected_images[key].provider || "youtube";
+          clone.find(".reacg-edit-thumbnail").removeClass("reacg-hidden");
+          clone
+            .find(".reacg-cover")
+            .removeClass("reacg-hidden")
+            .addClass("reacg-cover--embed reacg-cover--" + embedProvider);
         } else if (reacg.allowed_post_types.hasOwnProperty(type)) {
           /* Any of the allowed post types.*/
           clone.find(".reacg-item-select").addClass("reacg-hidden");
@@ -1661,7 +1686,11 @@ function reacg_is_image_attachment(attachment) {
   const mimeType = String(
     reacg_get_attachment_field_value(attachment, "mime") || "",
   ).toLowerCase();
-  if (attachmentType === "video" || mimeType.indexOf("video/") === 0) {
+  if (
+    attachmentType === "video" ||
+    attachmentType === "embed" ||
+    mimeType.indexOf("video/") === 0
+  ) {
     return false;
   }
   return attachmentType === "image" || mimeType.indexOf("image/") === 0;
@@ -1677,7 +1706,11 @@ function reacg_is_video_attachment(attachment) {
   const mimeType = String(
     reacg_get_attachment_field_value(attachment, "mime") || "",
   ).toLowerCase();
-  if (attachmentType === "video" || mimeType.indexOf("video/") === 0) {
+  if (
+    attachmentType === "video" ||
+    attachmentType === "embed" ||
+    mimeType.indexOf("video/") === 0
+  ) {
     return true;
   }
   const url = String(reacg_get_attachment_field_value(attachment, "url") || "");

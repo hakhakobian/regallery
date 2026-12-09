@@ -179,6 +179,9 @@ function reacg_add_posts(media_uploader, images_ids, gallery_id) {
   reacg_add_posts_tab(media_uploader, "", gallery_id);
 
   jQuery(document).off("click", ".media-menu-item").on("click", ".media-menu-item", function () {
+    if ( jQuery(this).data("type") === "reacg-embed" ) {
+      return;
+    }
     if ( reacg.allowed_post_types.hasOwnProperty(jQuery(this).data("type")) ) {
       /* Reset images selection on tab change.*/
       media_uploader.state().get('selection').reset();
