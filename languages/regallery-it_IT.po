@@ -799,8 +799,8 @@ msgid "No items found."
 msgstr "Nessun elemento trovato."
 
 #: assets/js/wp-gallery.js
-msgid "&rdquo; with images will replace the current media items in this gallery. Your existing files will remain in the Media Library."
-msgstr "&rdquo; con le immagini sostituirà gli elementi multimediali attuali in questa galleria. I file esistenti rimarranno nella Libreria media."
+msgid "” with images will replace the current media items in this gallery. Your existing files will remain in the Media Library."
+msgstr "” con le immagini sostituirà gli elementi multimediali attuali in questa galleria. I file esistenti rimarranno nella Libreria media."
 
 #: assets/js/wp-gallery.js
 msgid "Activate a search field that allows users to find gallery items by matching keywords in the title, description, alt text, or caption."
@@ -1203,8 +1203,8 @@ msgid "Import this template along with its demo images into your gallery."
 msgstr "Importa questo modello insieme alle sue immagini demo nella tua galleria."
 
 #: assets/js/wp-gallery.js
-msgid "Importing &ldquo;"
-msgstr "L'importazione di &ldquo;"
+msgid "Importing “"
+msgstr "L'importazione di “"
 
 #: assets/js/wp-gallery.js
 msgid "Importing this template adds the layout only. Demo images won’t be imported. Add your own images to see the gallery."
@@ -2127,28 +2127,28 @@ msgid "less than $2.50/month"
 msgstr "meno di $2,50/mese"
 
 #: assets/js/wp-gallery.js
-msgid "Pre-Built Templates &amp; Template Library"
-msgstr "Modelli pronti all'uso &amp; Libreria modelli"
+msgid "Pre-Built Templates & Template Library"
+msgstr "Modelli pronti all'uso & Libreria modelli"
 
 #: assets/js/wp-gallery.js
-msgid "AI Automation for Text &amp; Metadata"
-msgstr "Automazione AI per testo &amp; metadati"
+msgid "AI Automation for Text & Metadata"
+msgstr "Automazione AI per testo & metadati"
 
 #: assets/js/wp-gallery.js
 msgid "Advanced Lightbox Options"
 msgstr "Opzioni avanzate di Lightbox"
 
 #: assets/js/wp-gallery.js
-msgid "eCommerce &amp; Mixed Galleries"
-msgstr "eCommerce &amp; Gallerie miste"
+msgid "eCommerce & Mixed Galleries"
+msgstr "eCommerce & Gallerie miste"
 
 #: assets/js/wp-gallery.js
-msgid "Branding, Watermarks &amp; White Labeling"
-msgstr "Branding, filigrane &amp; White Labeling"
+msgid "Branding, Watermarks & White Labeling"
+msgstr "Branding, filigrane & White Labeling"
 
 #: assets/js/wp-gallery.js
-msgid "Advanced Customization &amp; Premium Support"
-msgstr "Personalizzazione avanzata &amp; Supporto Premium"
+msgid "Advanced Customization & Premium Support"
+msgstr "Personalizzazione avanzata & Supporto Premium"
 
 #: assets/js/wp-gallery.js
 msgid "View a Demo"
@@ -3057,26 +3057,6 @@ msgstr "Funzionalità principali e soluzioni"
 #: regallery
 msgid "Create demo gallery"
 msgstr "Crea galleria demo"
-
-#: regallery
-msgid "Pre-Built Templates & Template Library"
-msgstr "Modelli pronti all'uso e Libreria modelli"
-
-#: regallery
-msgid "AI Automation for Text & Metadata"
-msgstr "Automazione AI per testo e metadati"
-
-#: regallery
-msgid "eCommerce & Mixed Galleries"
-msgstr "eCommerce e Gallerie miste"
-
-#: regallery
-msgid "Branding, Watermarks & White Labeling"
-msgstr "Branding, filigrane e White Labeling"
-
-#: regallery
-msgid "Advanced Customization & Premium Support"
-msgstr "Personalizzazione avanzata e Supporto Premium"
 
 #: regallery
 msgid "Why upgrade to %s Pro?"

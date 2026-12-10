@@ -763,7 +763,7 @@ msgid "No items found."
 msgstr ""
 
 #: assets/js/wp-gallery.js
-msgid "&rdquo; with images will replace the current media items in this gallery. Your existing files will remain in the Media Library."
+msgid "” with images will replace the current media items in this gallery. Your existing files will remain in the Media Library."
 msgstr ""
 
 #: assets/js/wp-gallery.js
@@ -1167,7 +1167,7 @@ msgid "Import this template along with its demo images into your gallery."
 msgstr ""
 
 #: assets/js/wp-gallery.js
-msgid "Importing &ldquo;"
+msgid "Importing “"
 msgstr ""
 
 #: assets/js/wp-gallery.js
@@ -2091,11 +2091,11 @@ msgid "less than $2.50/month"
 msgstr ""
 
 #: assets/js/wp-gallery.js
-msgid "Pre-Built Templates &amp; Template Library"
+msgid "Pre-Built Templates & Template Library"
 msgstr ""
 
 #: assets/js/wp-gallery.js
-msgid "AI Automation for Text &amp; Metadata"
+msgid "AI Automation for Text & Metadata"
 msgstr ""
 
 #: assets/js/wp-gallery.js
@@ -2103,15 +2103,15 @@ msgid "Advanced Lightbox Options"
 msgstr ""
 
 #: assets/js/wp-gallery.js
-msgid "eCommerce &amp; Mixed Galleries"
+msgid "eCommerce & Mixed Galleries"
 msgstr ""
 
 #: assets/js/wp-gallery.js
-msgid "Branding, Watermarks &amp; White Labeling"
+msgid "Branding, Watermarks & White Labeling"
 msgstr ""
 
 #: assets/js/wp-gallery.js
-msgid "Advanced Customization &amp; Premium Support"
+msgid "Advanced Customization & Premium Support"
 msgstr ""
 
 #: assets/js/wp-gallery.js
@@ -3020,26 +3020,6 @@ msgstr ""
 
 #: regallery
 msgid "Create demo gallery"
-msgstr ""
-
-#: regallery
-msgid "Pre-Built Templates & Template Library"
-msgstr ""
-
-#: regallery
-msgid "AI Automation for Text & Metadata"
-msgstr ""
-
-#: regallery
-msgid "eCommerce & Mixed Galleries"
-msgstr ""
-
-#: regallery
-msgid "Branding, Watermarks & White Labeling"
-msgstr ""
-
-#: regallery
-msgid "Advanced Customization & Premium Support"
 msgstr ""
 
 #: regallery

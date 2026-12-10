@@ -763,8 +763,8 @@ msgid "No items found."
 msgstr "項目が見つかりませんでした。"
 
 #: assets/js/wp-gallery.js
-msgid "&rdquo; with images will replace the current media items in this gallery. Your existing files will remain in the Media Library."
-msgstr "&rdquo;（画像付き）をインポートすると、このギャラリー内の現在のメディア項目が置き換わります。既存のファイルはメディアライブラリに残ります。"
+msgid "” with images will replace the current media items in this gallery. Your existing files will remain in the Media Library."
+msgstr "”（画像付き）をインポートすると、このギャラリー内の現在のメディア項目が置き換わります。既存のファイルはメディアライブラリに残ります。"
 
 #: assets/js/wp-gallery.js
 msgid "Activate a search field that allows users to find gallery items by matching keywords in the title, description, alt text, or caption."
@@ -1167,8 +1167,8 @@ msgid "Import this template along with its demo images into your gallery."
 msgstr "このテンプレートをデモ画像と一緒にギャラリーへインポートします。"
 
 #: assets/js/wp-gallery.js
-msgid "Importing &ldquo;"
-msgstr "&ldquo;"
+msgid "Importing “"
+msgstr "“"
 
 #: assets/js/wp-gallery.js
 msgid "Importing this template adds the layout only. Demo images won’t be imported. Add your own images to see the gallery."
@@ -2091,28 +2091,28 @@ msgid "less than $2.50/month"
 msgstr "月額 $2.50 未満"
 
 #: assets/js/wp-gallery.js
-msgid "Pre-Built Templates &amp; Template Library"
-msgstr "事前構築済みテンプレート &amp; テンプレートライブラリ"
+msgid "Pre-Built Templates & Template Library"
+msgstr "事前構築済みテンプレート & テンプレートライブラリ"
 
 #: assets/js/wp-gallery.js
-msgid "AI Automation for Text &amp; Metadata"
-msgstr "AIによるテキスト &amp; メタデータ自動生成"
+msgid "AI Automation for Text & Metadata"
+msgstr "AIによるテキスト & メタデータ自動生成"
 
 #: assets/js/wp-gallery.js
 msgid "Advanced Lightbox Options"
 msgstr "高度なライトボックスオプション"
 
 #: assets/js/wp-gallery.js
-msgid "eCommerce &amp; Mixed Galleries"
-msgstr "eCommerce &amp; ミックスギャラリー"
+msgid "eCommerce & Mixed Galleries"
+msgstr "eCommerce & ミックスギャラリー"
 
 #: assets/js/wp-gallery.js
-msgid "Branding, Watermarks &amp; White Labeling"
-msgstr "ブランディング、透かし &amp; ホワイトラベル"
+msgid "Branding, Watermarks & White Labeling"
+msgstr "ブランディング、透かし & ホワイトラベル"
 
 #: assets/js/wp-gallery.js
-msgid "Advanced Customization &amp; Premium Support"
-msgstr "高度なカスタマイズ &amp; プレミアムサポート"
+msgid "Advanced Customization & Premium Support"
+msgstr "高度なカスタマイズ & プレミアムサポート"
 
 #: assets/js/wp-gallery.js
 msgid "View a Demo"
@@ -3021,26 +3021,6 @@ msgstr "主な機能とソリューション"
 #: regallery
 msgid "Create demo gallery"
 msgstr "デモギャラリーを作成"
-
-#: regallery
-msgid "Pre-Built Templates & Template Library"
-msgstr "事前構築済みテンプレート & テンプレートライブラリ"
-
-#: regallery
-msgid "AI Automation for Text & Metadata"
-msgstr "AIによるテキスト & メタデータ自動生成"
-
-#: regallery
-msgid "eCommerce & Mixed Galleries"
-msgstr "eCommerce & ミックスギャラリー"
-
-#: regallery
-msgid "Branding, Watermarks & White Labeling"
-msgstr "ブランディング、透かし & ホワイトラベル"
-
-#: regallery
-msgid "Advanced Customization & Premium Support"
-msgstr "高度なカスタマイズ & プレミアムサポート"
 
 #: regallery
 msgid "Why upgrade to %s Pro?"
