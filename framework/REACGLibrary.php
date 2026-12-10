@@ -416,6 +416,45 @@ class REACGLibrary {
       return new WP_Error( 'invalid_media_url', __( 'Invalid media URL.', 'regallery' ) );
     }
 
+    $is_embed_type = isset( $item['type'] ) && $item['type'] === 'embed';
+    if ( class_exists( 'REACG_Embed' ) ) {
+      $embed_candidates = [];
+      if ( !empty( $item['source_url'] ) ) {
+        $embed_candidates[] = (string) $item['source_url'];
+      }
+      if ( !empty( $item['embed_url'] ) ) {
+        $embed_candidates[] = (string) $item['embed_url'];
+      }
+      if ( !empty( $item['original'] ) && is_array( $item['original'] ) && !empty( $item['original']['url'] ) ) {
+        $embed_candidates[] = (string) $item['original']['url'];
+      }
+      $embed_candidates[] = $url;
+
+      $matched_embed_url = '';
+      foreach ( $embed_candidates as $candidate ) {
+        if ( !empty( $candidate ) && !is_wp_error( REACG_Embed::parse_video_url( $candidate ) ) ) {
+          $matched_embed_url = $candidate;
+          break;
+        }
+      }
+
+      if ( $is_embed_type || $matched_embed_url !== '' ) {
+        $embed_item = $item;
+        if ( $matched_embed_url !== '' ) {
+          $embed_item['url'] = $matched_embed_url;
+        }
+        if ( empty( $embed_item['thumbnail']['url'] ) && $url !== '' && $url !== $embed_item['url'] && is_wp_error( REACG_Embed::parse_video_url( $url ) ) ) {
+          $embed_item['thumbnail'] = [ 'url' => $url ];
+        }
+        $embed_post_id = REACG_Embed::import_embed_item( $embed_item );
+        if ( is_wp_error( $embed_post_id ) ) {
+          return $embed_post_id;
+        }
+
+        return 'embed' . (int) $embed_post_id;
+      }
+    }
+
     $is_video = isset( $item['type'] ) && $item['type'] === 'video';
     $existing_id = self::find_existing_media_attachment( $url );
     if ( $existing_id > 0 ) {
@@ -430,6 +469,15 @@ class REACGLibrary {
             }
             $existing_meta['thumbnail_id'] = (int) $thumb_id;
             wp_update_attachment_metadata( $existing_id, $existing_meta );
+          }
+        }
+      }
+      if ( !empty( $item['hover_image'] ) && is_array( $item['hover_image'] ) && !empty( $item['hover_image']['url'] ) ) {
+        $existing_hover_id = (int) get_post_meta( $existing_id, 'hover_image_id', true );
+        if ( $existing_hover_id <= 0 || !get_post( $existing_hover_id ) ) {
+          $hover_id = self::import_media_item( array_merge( $item['hover_image'], [ 'type' => 'image' ] ) );
+          if ( !is_wp_error( $hover_id ) && intval( $hover_id ) > 0 ) {
+            update_post_meta( $existing_id, 'hover_image_id', (int) $hover_id );
           }
         }
       }
@@ -514,6 +562,13 @@ class REACGLibrary {
       $thumb_id = self::import_media_item( array_merge( $item['thumbnail'], [ 'type' => 'image' ] ) );
       if ( !is_wp_error( $thumb_id ) && intval( $thumb_id ) > 0 ) {
         $attachment_meta['thumbnail_id'] = (int) $thumb_id;
+      }
+    }
+
+    if ( !empty( $item['hover_image'] ) && is_array( $item['hover_image'] ) && !empty( $item['hover_image']['url'] ) ) {
+      $hover_id = self::import_media_item( array_merge( $item['hover_image'], [ 'type' => 'image' ] ) );
+      if ( !is_wp_error( $hover_id ) && intval( $hover_id ) > 0 ) {
+        update_post_meta( $attachment_id, 'hover_image_id', (int) $hover_id );
       }
     }
 

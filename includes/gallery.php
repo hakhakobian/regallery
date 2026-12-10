@@ -609,13 +609,28 @@ class REACG_Gallery {
 
     $imported_ids = [];
     foreach ( $images as $item ) {
-      if ( !is_array( $item ) || empty( $item['url'] ) ) {
+      if ( !is_array( $item ) ) {
         continue;
+      }
+      if ( empty( $item['url'] ) ) {
+        if ( !empty( $item['source_url'] ) ) {
+          $item['url'] = $item['source_url'];
+        } elseif ( !empty( $item['embed_url'] ) ) {
+          $item['url'] = $item['embed_url'];
+        } elseif ( !empty( $item['original'] ) && is_array( $item['original'] ) && !empty( $item['original']['url'] ) ) {
+          $item['url'] = $item['original']['url'];
+        } else {
+          continue;
+        }
       }
 
       $attachment_id = REACGLibrary::import_media_item( $item );
-      if ( !is_wp_error( $attachment_id ) && intval( $attachment_id ) > 0 ) {
-        $imported_ids[] = (int) $attachment_id;
+      if ( !is_wp_error( $attachment_id ) && !empty( $attachment_id ) ) {
+        if ( is_string( $attachment_id ) && preg_match( '/^embed\d+$/', $attachment_id ) ) {
+          $imported_ids[] = $attachment_id;
+        } elseif ( intval( $attachment_id ) > 0 ) {
+          $imported_ids[] = (int) $attachment_id;
+        }
       }
     }
 

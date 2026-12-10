@@ -115,7 +115,7 @@ class REACG_Embed {
    *
    * @return array
    */
-  private function fetch_oembed_metadata($parsed) {
+  private static function fetch_oembed_metadata($parsed) {
     $meta = [
       'title'         => '',
       'description'   => '',
@@ -178,7 +178,7 @@ class REACG_Embed {
    *
    * @return int Attachment ID or 0 on failure.
    */
-  private function import_thumbnail($thumbnail_url, $title, $fallback_name) {
+  private static function import_thumbnail($thumbnail_url, $title, $fallback_name) {
     if ( empty($thumbnail_url) ) {
       return 0;
     }
@@ -249,7 +249,7 @@ class REACG_Embed {
    *
    * @return int Post ID or 0.
    */
-  private function find_existing_embed($provider, $video_id) {
+  private static function find_existing_embed($provider, $video_id) {
     $existing = get_posts([
       'post_type'      => self::POST_TYPE,
       'post_status'    => 'publish',
@@ -373,6 +373,165 @@ class REACG_Embed {
    *
    * @return void
    */
+  /**
+   * Import or reuse an embed item from a URL or template payload.
+   *
+   * @param array $item Item payload containing 'url' and optional metadata.
+   *
+   * @return int|WP_Error Embed post ID on success, WP_Error on failure.
+   */
+  public static function import_embed_item($item) {
+    if ( !is_array($item) || empty($item['url']) ) {
+      return new WP_Error('invalid_embed_item', __('Invalid embedded video URL.', 'regallery'));
+    }
+
+    $parsed = self::parse_video_url((string) $item['url']);
+    if ( is_wp_error($parsed) ) {
+      return $parsed;
+    }
+
+    $post_id = self::find_existing_embed($parsed['provider'], $parsed['video_id']);
+    if ( $post_id <= 0 ) {
+      $meta = self::fetch_oembed_metadata($parsed);
+      $post_title = isset($item['title']) && $item['title'] !== ''
+        ? sanitize_text_field((string) $item['title'])
+        : $meta['title'];
+      $post_content = isset($item['description']) && $item['description'] !== ''
+        ? sanitize_textarea_field((string) $item['description'])
+        : $meta['description'];
+      $post_excerpt = isset($item['caption'])
+        ? sanitize_textarea_field((string) $item['caption'])
+        : '';
+
+      $post_id = wp_insert_post([
+        'post_type'    => self::POST_TYPE,
+        'post_status'  => 'publish',
+        'post_title'   => $post_title,
+        'post_content' => $post_content,
+        'post_excerpt' => $post_excerpt,
+      ], true);
+
+      if ( is_wp_error($post_id) || !$post_id ) {
+        return is_wp_error($post_id)
+          ? $post_id
+          : new WP_Error('embed_save_failed', __('Failed to save embedded video.', 'regallery'));
+      }
+
+      $width = !empty($item['width']) ? intval($item['width']) : $meta['width'];
+      $height = !empty($item['height']) ? intval($item['height']) : $meta['height'];
+      $action_url = !empty($item['action_url'])
+        ? esc_url_raw((string) $item['action_url'])
+        : $parsed['source_url'];
+      $alt_text = isset($item['alt']) && $item['alt'] !== ''
+        ? sanitize_text_field((string) $item['alt'])
+        : $post_title;
+      $author = isset($item['author']) && $item['author'] !== ''
+        ? sanitize_text_field((string) $item['author'])
+        : $meta['author'];
+
+      update_post_meta($post_id, '_reacg_embed_provider', $parsed['provider']);
+      update_post_meta($post_id, '_reacg_embed_video_id', $parsed['video_id']);
+      update_post_meta($post_id, '_reacg_source_url', $parsed['source_url']);
+      update_post_meta($post_id, '_reacg_embed_url', $parsed['embed_url']);
+      update_post_meta($post_id, '_reacg_embed_width', $width > 0 ? $width : 1280);
+      update_post_meta($post_id, '_reacg_embed_height', $height > 0 ? $height : 720);
+      update_post_meta($post_id, 'action_url', $action_url);
+      update_post_meta($post_id, '_wp_attachment_image_alt', $alt_text);
+      if ( !empty($author) ) {
+        update_post_meta($post_id, '_reacg_embed_author', $author);
+      }
+      if ( !empty($item['exif']) ) {
+        update_post_meta($post_id, 'exif', sanitize_textarea_field((string) $item['exif']));
+      }
+      if ( !empty($item['crop_position']) ) {
+        update_post_meta($post_id, 'crop_position', REACGLibrary::sanitize_crop_position($item['crop_position']));
+      }
+
+      $thumb_id = 0;
+      if ( !empty($item['thumbnail']) && is_array($item['thumbnail']) && !empty($item['thumbnail']['url']) ) {
+        $imported_thumb = REACGLibrary::import_media_item(array_merge($item['thumbnail'], [ 'type' => 'image' ]));
+        if ( !is_wp_error($imported_thumb) && intval($imported_thumb) > 0 ) {
+          $thumb_id = (int) $imported_thumb;
+        }
+      }
+      if ( $thumb_id <= 0 ) {
+        $thumb_id = self::import_thumbnail(
+          $meta['thumbnail_url'],
+          $post_title,
+          $parsed['provider'] . '-' . $parsed['video_id']
+        );
+      }
+      if ( $thumb_id > 0 ) {
+        set_post_thumbnail($post_id, $thumb_id);
+        update_post_meta($thumb_id, '_wp_attachment_image_alt', $alt_text);
+      }
+
+      if ( !empty($item['hover_image']) && is_array($item['hover_image']) && !empty($item['hover_image']['url']) ) {
+        $hover_id = REACGLibrary::import_media_item(array_merge($item['hover_image'], [ 'type' => 'image' ]));
+        if ( !is_wp_error($hover_id) && intval($hover_id) > 0 ) {
+          update_post_meta($post_id, 'hover_image_id', (int) $hover_id);
+        }
+      }
+    } else {
+      $existing_action = (string) get_post_meta($post_id, 'action_url', true);
+      if ( $existing_action === '' ) {
+        update_post_meta(
+          $post_id,
+          'action_url',
+          !empty($item['action_url']) ? esc_url_raw((string) $item['action_url']) : $parsed['source_url']
+        );
+      }
+      $existing_author = (string) get_post_meta($post_id, '_reacg_embed_author', true);
+      if ( $existing_author === '' ) {
+        $meta = self::fetch_oembed_metadata($parsed);
+        $author = isset($item['author']) && $item['author'] !== ''
+          ? sanitize_text_field((string) $item['author'])
+          : $meta['author'];
+        if ( !empty($author) ) {
+          update_post_meta($post_id, '_reacg_embed_author', $author);
+        }
+        $existing_post = get_post($post_id);
+        if ( $existing_post && $existing_post->post_content === '' && !empty($meta['description']) ) {
+          wp_update_post([
+            'ID'           => $post_id,
+            'post_content' => $meta['description'],
+          ]);
+        }
+      }
+      if ( !has_post_thumbnail($post_id) ) {
+        $thumb_id = 0;
+        if ( !empty($item['thumbnail']) && is_array($item['thumbnail']) && !empty($item['thumbnail']['url']) ) {
+          $imported_thumb = REACGLibrary::import_media_item(array_merge($item['thumbnail'], [ 'type' => 'image' ]));
+          if ( !is_wp_error($imported_thumb) && intval($imported_thumb) > 0 ) {
+            $thumb_id = (int) $imported_thumb;
+          }
+        }
+        if ( $thumb_id <= 0 ) {
+          $meta = isset($meta) ? $meta : self::fetch_oembed_metadata($parsed);
+          $thumb_id = self::import_thumbnail(
+            $meta['thumbnail_url'],
+            get_the_title($post_id),
+            $parsed['provider'] . '-' . $parsed['video_id']
+          );
+        }
+        if ( $thumb_id > 0 ) {
+          set_post_thumbnail($post_id, $thumb_id);
+        }
+      }
+      if ( !empty($item['hover_image']) && is_array($item['hover_image']) && !empty($item['hover_image']['url']) ) {
+        $existing_hover_id = (int) get_post_meta($post_id, 'hover_image_id', true);
+        if ( $existing_hover_id <= 0 || !get_post($existing_hover_id) ) {
+          $hover_id = REACGLibrary::import_media_item(array_merge($item['hover_image'], [ 'type' => 'image' ]));
+          if ( !is_wp_error($hover_id) && intval($hover_id) > 0 ) {
+            update_post_meta($post_id, 'hover_image_id', (int) $hover_id);
+          }
+        }
+      }
+    }
+
+    return (int) $post_id;
+  }
+
   public function ajax_fetch_embed() {
     if ( !REACGLibrary::verify_nonce() ) {
       wp_send_json_error([ 'message' => __('Invalid security token.', 'regallery') ], 403);
@@ -383,66 +542,10 @@ class REACG_Embed {
     }
 
     $raw_url = isset($_POST['url']) ? wp_unslash($_POST['url']) : '';
-    $parsed = self::parse_video_url($raw_url);
-    if ( is_wp_error($parsed) ) {
-      wp_send_json_error([ 'message' => $parsed->get_error_message() ], 400);
-    }
-
-    $post_id = $this->find_existing_embed($parsed['provider'], $parsed['video_id']);
-    if ( $post_id <= 0 ) {
-      $meta = $this->fetch_oembed_metadata($parsed);
-      $post_id = wp_insert_post([
-        'post_type'    => self::POST_TYPE,
-        'post_status'  => 'publish',
-        'post_title'   => $meta['title'],
-        'post_content' => $meta['description'],
-        'post_excerpt' => '',
-      ], true);
-
-      if ( is_wp_error($post_id) || !$post_id ) {
-        wp_send_json_error([ 'message' => __('Failed to save embedded video.', 'regallery') ], 500);
-      }
-
-      update_post_meta($post_id, '_reacg_embed_provider', $parsed['provider']);
-      update_post_meta($post_id, '_reacg_embed_video_id', $parsed['video_id']);
-      update_post_meta($post_id, '_reacg_source_url', $parsed['source_url']);
-      update_post_meta($post_id, '_reacg_embed_url', $parsed['embed_url']);
-      update_post_meta($post_id, '_reacg_embed_width', $meta['width']);
-      update_post_meta($post_id, '_reacg_embed_height', $meta['height']);
-      update_post_meta($post_id, 'action_url', $parsed['source_url']);
-      update_post_meta($post_id, '_wp_attachment_image_alt', $meta['title']);
-      if ( !empty($meta['author']) ) {
-        update_post_meta($post_id, '_reacg_embed_author', $meta['author']);
-      }
-
-      $thumb_id = $this->import_thumbnail(
-        $meta['thumbnail_url'],
-        $meta['title'],
-        $parsed['provider'] . '-' . $parsed['video_id']
-      );
-      if ( $thumb_id > 0 ) {
-        set_post_thumbnail($post_id, $thumb_id);
-        update_post_meta($thumb_id, '_wp_attachment_image_alt', $meta['title']);
-      }
-    } else {
-      $existing_action = (string) get_post_meta($post_id, 'action_url', true);
-      if ( $existing_action === '' ) {
-        update_post_meta($post_id, 'action_url', $parsed['source_url']);
-      }
-      $existing_author = (string) get_post_meta($post_id, '_reacg_embed_author', true);
-      if ( $existing_author === '' ) {
-        $meta = $this->fetch_oembed_metadata($parsed);
-        if ( !empty($meta['author']) ) {
-          update_post_meta($post_id, '_reacg_embed_author', $meta['author']);
-        }
-        $existing_post = get_post($post_id);
-        if ( $existing_post && $existing_post->post_content === '' && !empty($meta['description']) ) {
-          wp_update_post([
-            'ID'           => $post_id,
-            'post_content' => $meta['description'],
-          ]);
-        }
-      }
+    $post_id = self::import_embed_item([ 'url' => $raw_url ]);
+    if ( is_wp_error($post_id) ) {
+      $status = $post_id->get_error_code() === 'embed_save_failed' ? 500 : 400;
+      wp_send_json_error([ 'message' => $post_id->get_error_message() ], $status);
     }
 
     wp_send_json_success($this->format_embed_response($post_id));
