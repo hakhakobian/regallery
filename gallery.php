@@ -7,7 +7,7 @@
  * Requires PHP: 7.0
  * Author: Re Gallery Team
  * Plugin URI:  https://regallery.team/?utm_source=wordpress_plugin&utm_medium=plugin_uri
- * Author URI:  https://regallery.team/?utm_source=wordpress_plugin&utm_medium=auhor_uri
+ * Author URI:  https://regallery.team/?utm_source=wordpress_plugin&utm_medium=author_uri
  * Text Domain: regallery
  * License: GPLv2 or later
  * License URI: http://www.gnu.org/licenses/gpl-2.0.html

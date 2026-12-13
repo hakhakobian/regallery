@@ -3381,3 +3381,70 @@ msgstr "Experimente todos os recursos PRO sem risco por %d dias."
 #: assets/js/wp-gallery.js
 msgid "with a %d-day free trial"
 msgstr "com um teste gratuito de %d dias"
+
+msgid "Invalid embedded video URL."
+msgstr "URL de vídeo incorporado inválida."
+
+msgid "Photo Gallery by Re Gallery: Responsive Image Gallery with AI SEO"
+msgstr "Photo Gallery by Re Gallery: Galeria de imagens responsiva com SEO por IA"
+
+msgid "Photo gallery plugin that writes your image SEO with a built-in AI. Create responsive image galleries in minutes."
+msgstr "Plugin de galeria de fotos que cria o SEO das suas imagens com IA integrada. Crie galerias de imagens responsivas em minutos."
+
+msgid "Blog"
+msgstr "Blog"
+
+msgid "%d sample image imported!"
+msgid_plural "%d sample images imported!"
+msgstr[0] "%d imagem de exemplo importada!"
+msgstr[1] "%d imagens de exemplo importadas!"
+
+msgid "%d demo gallery created!"
+msgid_plural "%d demo galleries created!"
+msgstr[0] "%d galeria de demonstração criada!"
+msgstr[1] "%d galerias de demonstração criadas!"
+
+msgctxt "taxonomy singular name"
+msgid "Category"
+msgstr "Categoria"
+
+msgctxt "taxonomy general name"
+msgid "Categories"
+msgstr "Categorias"
+
+msgctxt "block keyword"
+msgid "media"
+msgstr "mídia"
+
+msgctxt "block keyword"
+msgid "re gallery"
+msgstr "re gallery"
+
+msgctxt "block keyword"
+msgid "image gallery"
+msgstr "galeria de imagens"
+
+msgctxt "block keyword"
+msgid "photo gallery"
+msgstr "galeria de fotos"
+
+msgctxt "block keyword"
+msgid "gallery"
+msgstr "galeria"
+
+msgctxt "block description"
+msgid "Display images with various visual effects in responsive gallery."
+msgstr "Exiba imagens com vários efeitos visuais em uma galeria responsiva."
+
+msgctxt "block title"
+msgid "Re Gallery"
+msgstr "Re Gallery"
+
+msgid "https://regallery.team/?utm_source=wordpress_plugin&utm_medium=author_uri"
+msgstr "https://regallery.team/?utm_source=wordpress_plugin&utm_medium=author_uri"
+
+msgid "https://regallery.team/?utm_source=wordpress_plugin&utm_medium=plugin_uri"
+msgstr "https://regallery.team/?utm_source=wordpress_plugin&utm_medium=plugin_uri"
+
+msgid "Re Gallery Team"
+msgstr "Re Gallery Team"

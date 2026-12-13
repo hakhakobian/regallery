@@ -3381,3 +3381,70 @@ msgstr ""
 #: assets/js/wp-gallery.js
 msgid "with a %d-day free trial"
 msgstr ""
+
+msgid "Invalid embedded video URL."
+msgstr ""
+
+msgid "Photo Gallery by Re Gallery: Responsive Image Gallery with AI SEO"
+msgstr ""
+
+msgid "Photo gallery plugin that writes your image SEO with a built-in AI. Create responsive image galleries in minutes."
+msgstr ""
+
+msgid "Blog"
+msgstr ""
+
+msgid "%d sample image imported!"
+msgid_plural "%d sample images imported!"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%d demo gallery created!"
+msgid_plural "%d demo galleries created!"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "taxonomy singular name"
+msgid "Category"
+msgstr ""
+
+msgctxt "taxonomy general name"
+msgid "Categories"
+msgstr ""
+
+msgctxt "block keyword"
+msgid "media"
+msgstr ""
+
+msgctxt "block keyword"
+msgid "re gallery"
+msgstr ""
+
+msgctxt "block keyword"
+msgid "image gallery"
+msgstr ""
+
+msgctxt "block keyword"
+msgid "photo gallery"
+msgstr ""
+
+msgctxt "block keyword"
+msgid "gallery"
+msgstr ""
+
+msgctxt "block description"
+msgid "Display images with various visual effects in responsive gallery."
+msgstr ""
+
+msgctxt "block title"
+msgid "Re Gallery"
+msgstr ""
+
+msgid "https://regallery.team/?utm_source=wordpress_plugin&utm_medium=author_uri"
+msgstr ""
+
+msgid "https://regallery.team/?utm_source=wordpress_plugin&utm_medium=plugin_uri"
+msgstr ""
+
+msgid "Re Gallery Team"
+msgstr ""
