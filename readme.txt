@@ -5,7 +5,7 @@ Tags: gallery, photo gallery, image gallery, wordpress gallery plugin, responsiv
 Requires at least: 5.0
 Tested up to: 7.2
 Requires PHP: 7.0
-Stable tag: 1.20.27
+Stable tag: 1.20.28
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -213,12 +213,21 @@ Customize your website easily! Just upload images with the standard WordPress me
 
 
 == Upgrade Notice ==
-* 1.20.27: Added Hover Image support. Enjoy free functionality and add your suggestions via WP forum.
+* 1.20.28: Added direct YouTube and Vimeo video embedding. Enjoy free functionality and add your suggestions via WP forum.
 
 
 == Changelog ==
 
 For a detailed changelog and release history, visit [Re Gallery Changelog](https://regallery.team/changelog).
+
+= 1.20.28 =
+= Updated: 14.12.2026 =
+* **Added:** Direct YouTube and Vimeo video embedding in galleries with automatic metadata.
+* **Added:** Hover Image removal in the Bulk Edit modal.
+* **Added:** Multi-language translation support for gallery options across 10 languages.
+* **Added:** Concept to Reality, Seasons in Motion, and Video Reel Showcase templates.
+* **Fixed:** Importing templates containing Image-swap hover effects (Slide, Fade, Overlap, Flip).
+* **Fixed:** Gallery item titles remaining visible with image-swap hover effects enabled.
 
 = 1.20.27 =
 = Updated: 08.12.2026 =
