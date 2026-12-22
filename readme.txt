@@ -1,7 +1,7 @@
 === Photo Gallery by Re Gallery: Responsive Image Gallery with AI SEO ===
 Contributors: hakhakob, garikharutyunyan, regalleryteam
 Donate link: https://www.buymeacoffee.com/regallery
-Tags: gallery, photo gallery, image gallery, wordpress gallery plugin, responsive gallery
+Tags: gallery, photo gallery, image gallery, masonry, responsive gallery
 Requires at least: 5.0
 Tested up to: 7.2
 Requires PHP: 7.0
@@ -15,12 +15,11 @@ Photo gallery plugin that writes your image SEO with a built-in AI. Create respo
 
 Re Gallery is a fast, SEO-friendly WordPress photo gallery plugin with a built-in AI that automatically generates image titles, descriptions, alt text, and captions — for free.
 
-Create stunning, responsive image galleries using 11 gallery layouts like Mosaic, Masonry, Grid, Slider, Carousel, and more with drag-and-drop simplicity, and no coding required.
-Unlock 70+ pre-built templates with Re Gallery PRO.
+Build stunning, responsive image galleries in minutes using **all 11 gallery layouts** (Mosaic, Masonry, Grid, Justified, Slider, Carousel, Cards, Cube, Blog, Coverflow, and Scroller) with live preview, drag-and-drop editing, a modern lightbox, and seamless support for Gutenberg, Elementor, Divi, Bricks, Beaver Builder, WPBakery, and WooCommerce — no coding required.
 
 [Gallery Live Demo](https://regallery.team/?utm_source=wordpress&utm_medium=details&utm_campaign=gallery_live_demo#gallery_layouts) | [Pre-Designed Templates Demo](https://regallery.team/core/demo/?utm_source=wordpress&utm_medium=details&utm_campaign=templates_demo)
 
-Improve SEO, increase user engagement, and bring your website to life with Re Gallery - a powerful, lightweight, and easy-to-use WordPress photo gallery plugin.
+Improve SEO, increase user engagement, and bring your website to life with Re Gallery — a powerful, lightweight, and easy-to-use WordPress photo gallery plugin.
 
 🔗 Visit the [Image Gallery](https://regallery.team/?utm_source=wordpress&utm_medium=details&utm_campaign=more_details) homepage for more details and inspiration!
 
@@ -68,17 +67,34 @@ Enjoy a smarter, more dynamic, and user-friendly photo gallery management experi
 🔗 [View Re Gallery Demo](https://regallery.team/core/demo/?utm_source=wordpress&utm_medium=details&utm_campaign=demo_page) and start designing your perfect gallery today!
 
 
-== Key Features of the Re Gallery Plugin ==
+== What's Included for Free ==
 
-*   **11 Responsive Gallery Layouts:** Build beautiful galleries with Mosaic, Masonry, Grid, Justified, Slider, Carousel, Cards, Cube, Blog, Coverflow, and Scroller layouts.
+Everything you need to create fast, responsive, SEO-ready WordPress galleries is included in the free plugin:
+
+*   **All 11 Responsive Gallery Layouts:** Mosaic, Masonry, Grid, Justified, Slider, Carousel, Cards, Cube, Blog, Coverflow, and Scroller layouts.
+*   **Built-In AI Image SEO:** Generate image titles, alt text, captions, and descriptions directly inside WordPress — no external AI account or API key needed.
 *   **Live Preview & Drag-and-Drop Editor:** Instantly preview every change before publishing and organize images with intuitive drag-and-drop controls.
-*   **Lightbox Experience:** Display images in a modern lightbox with fullscreen mode, navigation, captions, filmstrip, sharing, deep linking, and keyboard support.
-*   **Flexible Image Sources:** Create galleries from the Media Library, Uploads, Posts, Pages, Videos, and WooCommerce Products.
-*   **Mobile-First & Performance Optimized:** Responsive galleries, lazy loading, and optimized rendering ensure fast loading on every device.
-*   **Builder Integration:** Works seamlessly with Gutenberg, Elementor, Divi, Bricks, Beaver Builder, and WPBakery.
-*   **Dynamic Galleries:** Automatically generate galleries from your latest posts or WooCommerce products that update as your content grows.
-*   **Advanced Gallery Customization:** Easily adjust spacing, padding, border radius, image size, titles, pagination, hover effects, and click actions without writing CSS.
-*   **Upgrade to PRO:** Unlock 70+ professionally designed templates, AI automation, watermark protection, WooCommerce enhancements, Custom CSS, White Label, and priority support.
+*   **Modern Lightbox Experience:** Fullscreen mode, navigation, captions, filmstrip, sharing, deep linking, and keyboard support.
+*   **Flexible Media & Video Sources:** Build galleries from the WordPress Media Library, direct uploads, Posts, Pages, WooCommerce Products, and YouTube or Vimeo videos.
+*   **Dynamic Galleries:** Automatically generate galleries from your latest posts, pages, or WooCommerce products that update as your content grows.
+*   **Page Builder Compatibility:** Native support for Gutenberg, Elementor, Divi, Bricks, Beaver Builder, and WPBakery.
+*   **Gallery Customization:** Control spacing, padding, border radius, image size, titles, pagination, hover effects, and click actions without writing CSS.
+*   **1-Click Migration Tool:** Import existing galleries from FooGallery, Envira Gallery, Gutenberg Gallery, and Photo Gallery by 10Web.
+*   **Mobile-First & Performance Optimized:** Responsive layouts, lazy loading, and lightweight rendering built for Core Web Vitals.
+
+
+== What's Included in Re Gallery PRO ==
+
+Need ready-made designs, advanced branding, or bulk automation? Re Gallery PRO adds optional power features on top of the free plugin (includes a **free 7-day trial**, no credit card required):
+
+*   **70+ Pre-Designed Templates & Template Library:** Launch polished, customizable gallery designs in one click.
+*   **Extended AI Automation:** Higher-volume bulk AI metadata generation for large media libraries.
+*   **Advanced Lightbox Options:** Additional lightbox styling, controls, and display customizations.
+*   **Branding, Watermarks & White Labeling:** Protect your photos with custom watermarks and white-label the plugin for client sites.
+*   **eCommerce & Mixed Gallery Enhancements:** Extra display and conversion options for WooCommerce product galleries.
+*   **Custom CSS & Priority Support:** Per-gallery Custom CSS box and dedicated priority support from our team.
+
+👉 [Compare Free vs. PRO](https://regallery.team/pricing?utm_source=wordpress&utm_medium=details&utm_campaign=upgrade) or explore the [Templates Demo](https://regallery.team/core/demo/?utm_source=wordpress&utm_medium=details&utm_campaign=templates_demo).
 
 == Popular Re Gallery Tutorials ==
 
@@ -166,7 +182,7 @@ Writing alt text and image descriptions manually can take hours on large galleri
 Yes. Re Gallery can automatically build galleries from WooCommerce products, including product images, titles, prices, and links. This makes it easy to showcase products in responsive galleries without manually adding every image.
 
 = Which gallery layouts are available? =
-Re Gallery supports multiple gallery layouts including։
+Re Gallery supports multiple gallery layouts including:
 
 * **Grid view:** Present your photo gallery with clickable thumbnails that open larger versions of the images.
 * **Mosaic view:** Create visually appealing galleries with images arranged in a beautiful mosaic pattern.
@@ -188,7 +204,7 @@ Yes. Re Gallery's Grid, Cards, Blog, and Masonry layouts work well as photo albu
 = Can I migrate my existing galleries to Re Gallery? =
 Yes — Re Gallery includes a built-in migration tool that imports existing galleries from FooGallery, Envira Gallery, Gutenberg Gallery, and Photo Gallery by 10Web, so you don't have to rebuild your galleries manually.
 
-= Can Re Gallery  photo gallery plugin display video files as well as photos? =
+= Can Re Gallery photo gallery plugin display video files as well as photos? =
 Yes, Re Gallery allows you to display both videos and photos together in one gallery. You can easily combine images and videos to create dynamic, engaging responsive photo galleries. Plus, it integrates smoothly with WordPress posts and pages, letting you showcase mixed media galleries dynamically across your site.
 
 = Is there a free trial of Re Gallery PRO? =
