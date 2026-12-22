@@ -45,7 +45,7 @@ class REACG_Deactivate {
               ?>
               <div>
                 <label>
-                  <input $key === 4 ? checked="checked" : '' type="radio" class="reacg-reasonType" name="reacg-reasonType" value="<?php echo esc_attr($key); ?>" alt="<?php echo esc_attr($reason); ?>" />
+                  <input <?php echo $key === 4 ? ' checked="checked"' : ''; ?> type="radio" class="reacg-reasonType" name="reacg-reasonType" value="<?php echo esc_attr($key); ?>" alt="<?php echo esc_attr($reason); ?>" />
                   <?php echo esc_attr($reason); ?>
                 </label>
               </div>

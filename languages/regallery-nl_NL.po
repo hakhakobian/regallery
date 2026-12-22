@@ -116,11 +116,11 @@ msgstr "Invoegen"
 
 #: gallery.php:321
 msgid "Update"
-msgstr "Bijwerken"
+msgstr "Updaten"
 
 #: gallery.php:322
 msgid "Update video cover"
-msgstr "Video-omslag bijwerken"
+msgstr "Video-omslagafbeelding updaten"
 
 #: gallery.php:323 includes/gallery.php:1612
 msgid "Edit"
@@ -1548,7 +1548,7 @@ msgstr "Voer een geldige YouTube- of Vimeo-URL in."
 
 #: assets/js/wp-gallery.js
 msgid "Unable to fetch video details. Please check the URL and try again."
-msgstr "Kan videogegevens niet ophalen. Controleer de URL en probeer het opnieuw."
+msgstr "Kan videodetails niet ophalen. Controleer de URL en probeer het opnieuw."
 
 #: assets/js/wp-gallery.js
 msgid "Above"
@@ -2092,7 +2092,7 @@ msgstr "Hulp nodig?"
 
 #: assets/js/wp-gallery.js
 msgid "We’re here 24/7. Reach out to us and we’ll get back to you promptly."
-msgstr "We zijn er 24/7. Neem contact met ons op en we reageren snel."
+msgstr "We zijn er 24/7. Neem contact met ons op en we nemen snel contact met je op."
 
 #: assets/js/wp-gallery.js
 msgid "See all Features"
@@ -2428,11 +2428,11 @@ msgstr "Geselecteerd (%s)"
 
 #: regallery
 msgid "Update Image"
-msgstr "Afbeelding bijwerken"
+msgstr "Afbeelding updaten"
 
 #: regallery
 msgid "Update Item"
-msgstr "Item bijwerken"
+msgstr "Item updaten"
 
 #: regallery
 msgid "Image updated successfully."
@@ -2500,7 +2500,7 @@ msgstr "Inhoud genereren..."
 
 #: regallery
 msgid "Updating items..."
-msgstr "Items bijwerken..."
+msgstr "Items updaten..."
 
 #: regallery
 msgid "Only empty fields"
@@ -2572,11 +2572,11 @@ msgstr "Al in %s-formaat."
 
 #: regallery
 msgid "Video cover converted to %s."
-msgstr "Video-omslag geconverteerd naar %s."
+msgstr "Video-omslagafbeelding geconverteerd naar %s."
 
 #: regallery
 msgid "Video cover is already in %s format."
-msgstr "Video-omslag is al in %s-formaat."
+msgstr "Video-omslagafbeelding heeft al het %s-format."
 
 #: regallery
 msgid "Converted %1$s of %2$s images to %3$s."
@@ -2700,7 +2700,7 @@ msgstr "Plaats het op ons ondersteuningsforum zodat we je sneller kunnen helpen.
 
 #: regallery
 msgid "We actively monitor and prioritize new questions to ensure quick responses."
-msgstr "We volgen nieuwe vragen actief op en geven er prioriteit aan om snel te reageren."
+msgstr "We volgen nieuwe vragen actief op en geven ze prioriteit om snelle reacties te garanderen."
 
 #: regallery
 msgid "Support Forum"
@@ -2740,7 +2740,7 @@ msgstr "Kan sjabloonafbeeldingen niet importeren."
 
 #: regallery
 msgid "You have no permission to use this template."
-msgstr "Je hebt geen toestemming om dit sjabloon te gebruiken."
+msgstr "Je hebt geen toestemming om deze template te gebruiken."
 
 #: regallery
 msgid "Failed to fetch template images."
@@ -2756,7 +2756,7 @@ msgstr "Er is geen galerij opgegeven om te dupliceren!"
 
 #: regallery
 msgid "You are not allowed to duplicate this gallery."
-msgstr "Je mag deze galerij niet dupliceren."
+msgstr "Je hebt geen toestemming om deze galerij te dupliceren."
 
 #: regallery
 msgid "Invalid video attachment."
@@ -2764,7 +2764,7 @@ msgstr "Ongeldige videobijlage."
 
 #: regallery
 msgid "You are not allowed to upload video covers."
-msgstr "Je mag geen video-omslagen uploaden."
+msgstr "Je hebt geen toestemming om video-omslagafbeeldingen te uploaden."
 
 #: regallery
 msgid "No cover image was uploaded."
@@ -2792,7 +2792,7 @@ msgstr "Ongeldige afbeeldingsbijlage."
 
 #: regallery
 msgid "You are not allowed to edit this image."
-msgstr "Je mag deze afbeelding niet bewerken."
+msgstr "Je hebt geen toestemming om deze afbeelding te bewerken."
 
 #: regallery
 msgid "Invalid target image format."
@@ -2828,7 +2828,7 @@ msgstr "Categorie bewerken"
 
 #: regallery
 msgid "Update Category"
-msgstr "Categorie bijwerken"
+msgstr "Categorie updaten"
 
 #: regallery
 msgid "Add New Category"
@@ -2884,7 +2884,7 @@ msgstr "Media:"
 
 #: regallery
 msgid "Upload images, upload video, or add products, pages, posts. Drag and drop items to reorder them, edit titles, captions, and alt texts, or use the built-in AI generator."
-msgstr "Upload afbeeldingen, upload video's of voeg producten, pagina's en berichten toe. Sleep items om ze opnieuw te ordenen, bewerk titels, bijschriften en alt-teksten of gebruik de ingebouwde AI-generator."
+msgstr "Upload afbeeldingen, upload video's of voeg producten, pagina's en berichten toe. Versleep items om ze opnieuw te ordenen, bewerk titels, bijschriften en alt-teksten of gebruik de ingebouwde AI-generator."
 
 #: regallery
 msgid "Settings & Templates:"
