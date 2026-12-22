@@ -307,6 +307,7 @@ class REACG_Demo {
         update_post_meta($post_id, 'images_count', count($attachments_to_import));
         update_post_meta($post_id, 'additional_data', '');
         update_post_meta($post_id, 'gallery_timestamp', $this->date_created);
+        update_post_meta($post_id, 'is_demo', 1);
 
         if ( !empty($gallery['options']) ) {
           $gallery['options']['template_id'] = $post_id;

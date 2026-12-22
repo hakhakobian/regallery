@@ -9,7 +9,51 @@ class REACG_Admin_Notices {
 
   private $ajax_action_dissmiss = "reacg_dismiss_notice";
 
+  private $ajax_action_ai_milestone = "reacg_track_ai_milestone";
+
   private $allowed_statuses = [ '', 'skipped', 'dismissed', 'reviewed' ];
+
+  /**
+   * Check whether the user has reached a success milestone
+   * (published at least one non-demo gallery with items, or generated AI metadata).
+   *
+   * @return bool
+   */
+  private function has_reached_review_milestone() {
+    if ( get_option( 'reacg_review_milestone_reached', false ) ) {
+      return TRUE;
+    }
+
+    $galleries = get_posts( [
+      'post_type'              => REACG_CUSTOM_POST_TYPE,
+      'post_status'            => [ 'publish', 'private', 'draft', 'pending', 'future' ],
+      'posts_per_page'         => 10,
+      'fields'                 => 'ids',
+      'no_found_rows'          => TRUE,
+      'update_post_term_cache' => FALSE,
+    ] );
+
+    foreach ( $galleries as $gallery_id ) {
+      if ( get_post_meta( $gallery_id, 'is_demo', true ) ) {
+        continue;
+      }
+
+      $images_count = intval( get_post_meta( $gallery_id, 'images_count', true ) );
+      if ( $images_count > 0 ) {
+        update_option( 'reacg_review_milestone_reached', 1, false );
+        return TRUE;
+      }
+
+      $images_ids = get_post_meta( $gallery_id, 'images_ids', true );
+      $images_ids_arr = ! empty( $images_ids ) ? json_decode( $images_ids, true ) : [];
+      if ( is_array( $images_ids_arr ) && ! empty( $images_ids_arr ) ) {
+        update_option( 'reacg_review_milestone_reached', 1, false );
+        return TRUE;
+      }
+    }
+
+    return FALSE;
+  }
 
   /**
    * Notice asking for a review.
@@ -22,13 +66,14 @@ class REACG_Admin_Notices {
     $status = get_option('reacg_notice_' . esc_sql($notice_id) . '_status', '');
     $now  = time();
 
-    $first_period_not_passed = strtotime( '+7 days', $this->installed_time ) > $now;
+    $first_period_not_passed = strtotime( '+5 days', $this->installed_time ) > $now;
     $second_period_not_passed = strtotime( '+30 days', $this->installed_time ) > $now;
 
-    if (  ( $first_period_not_passed /*&& $status == ''*/ )
+    if ( ( $first_period_not_passed /*&& $status == ''*/ )
       || ( $second_period_not_passed && $status == 'skipped' )
       || $status == 'dismissed'
-      || $status == 'reviewed' ) {
+      || $status == 'reviewed'
+      || ! $this->has_reached_review_milestone() ) {
       return FALSE;
     }
 
@@ -82,7 +127,7 @@ class REACG_Admin_Notices {
       if ( !empty($options['dismiss_url']) ) {
         ?>
         <a data-action-url="<?php echo esc_url_raw( $options['dismiss_url'] ); ?>">
-          <i class="reacg-notice-dismiss dashicons dashicons-no" role="button" aria-label="<?php esc_html__('Dismiss this notice.', 'regallery'); ?>" tabindex="0"></i>
+          <i class="reacg-notice-dismiss dashicons dashicons-no" role="button" aria-label="<?php esc_attr_e('Dismiss this notice.', 'regallery'); ?>" tabindex="0"></i>
         </a>
         <?php
       }
@@ -174,6 +219,55 @@ class REACG_Admin_Notices {
   }
 
   /**
+   * Mark AI metadata generation milestone as reached.
+   *
+   * @return void
+   */
+  public function track_ai_milestone() {
+    if ( ! current_user_can( 'edit_posts' ) && ! current_user_can( 'upload_files' ) ) {
+      wp_send_json_error();
+    }
+
+    if ( ! REACGLibrary::verify_nonce() ) {
+      wp_send_json_error();
+    }
+
+    if ( ! get_option( 'reacg_review_milestone_reached', false ) ) {
+      update_option( 'reacg_review_milestone_reached', 1, false );
+    }
+
+    wp_send_json_success();
+  }
+
+  /**
+   * Mark milestone when a post/page containing a Re Gallery block or shortcode is published.
+   *
+   * @param string  $new_status
+   * @param string  $old_status
+   * @param WP_Post $post
+   *
+   * @return void
+   */
+  public function track_published_gallery_post( $new_status, $old_status, $post ) {
+    if ( 'publish' !== $new_status || ! ( $post instanceof WP_Post ) ) {
+      return;
+    }
+
+    if ( get_option( 'reacg_review_milestone_reached', false ) ) {
+      return;
+    }
+
+    $content = (string) $post->post_content;
+    if (
+      false !== stripos( $content, '[' . REACG_PREFIX )
+      || false !== strpos( $content, 'wp:reacg/gallery' )
+      || ( function_exists( 'has_shortcode' ) && has_shortcode( $content, 'REACG' ) )
+    ) {
+      update_option( 'reacg_review_milestone_reached', 1, false );
+    }
+  }
+
+  /**
    * Enqueue scripts.
    *
    * @return void
@@ -186,5 +280,7 @@ class REACG_Admin_Notices {
 	public function __construct() {
 		add_action( 'admin_notices', [ $this, 'admin_notices' ], 20 );
     add_action( 'wp_ajax_' . $this->ajax_action_dissmiss, [ $this, 'dismiss_notice' ] );
+    add_action( 'wp_ajax_' . $this->ajax_action_ai_milestone, [ $this, 'track_ai_milestone' ] );
+    add_action( 'transition_post_status', [ $this, 'track_published_gallery_post' ], 10, 3 );
 	}
 }

@@ -5808,6 +5808,7 @@ function reacg_open_ai_generate_content_modal(images, options) {
         const canClose = !!(resultData && resultData.closeOnStatus200);
         if (canClose) {
           shouldCloseAfterSuccess = true;
+          reacg_track_ai_milestone();
           setStatus(
             "success",
             reacg_escape_html(reacg.content_generated_successfully),
@@ -5849,6 +5850,7 @@ function reacg_open_ai_generate_content_modal(images, options) {
         const hasUpgradeLink =
           String(message || "").indexOf("reacg-upgrade-link") !== -1;
         if (hasUpgradeLink && successCount > 0) {
+          reacg_track_ai_milestone();
           message =
             "Generated content for " +
             successCount +
@@ -5931,6 +5933,24 @@ function reacg_modal(field) {
  * @param that
  * @param field
  */
+function reacg_track_ai_milestone() {
+  if (
+    window.reacgAiMilestoneTracked ||
+    typeof reacg === "undefined" ||
+    !reacg.ajax_url
+  ) {
+    return;
+  }
+  window.reacgAiMilestoneTracked = true;
+  jQuery.ajax({
+    url: reacg.ajax_url,
+    type: "POST",
+    data: {
+      action: "reacg_track_ai_milestone",
+    },
+  });
+}
+
 function reacg_add_ai_button(that, field) {
   if (
     !that.find('[data-setting="' + field.name + '"] .reacg-ai-button').length
@@ -6035,6 +6055,7 @@ function reacg_add_ai_button(that, field) {
                         .val(response.responseJSON);
                       proceedButton.removeAttr("disabled");
                       generateButton.html(reacg_ai_icon() + reacg.regenerate);
+                      reacg_track_ai_milestone();
                     } else {
                       const errorMessage =
                         response &&

@@ -184,6 +184,17 @@ class REACGLibrary {
       return '';
     }
 
+    if (
+      ! is_admin()
+      && ! wp_doing_ajax()
+      && ( ! defined( 'REST_REQUEST' ) || ! REST_REQUEST )
+      && (int) $gallery_id > 0
+      && ! get_option( 'reacg_review_milestone_reached', false )
+      && ! get_post_meta( (int) $gallery_id, 'is_demo', true )
+    ) {
+      update_option( 'reacg_review_milestone_reached', 1, false );
+    }
+
     return self::get_rest_routs( $gallery_id, FALSE, $instance_id );
   }
 
