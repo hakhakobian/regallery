@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Photo Gallery by Re Gallery: Responsive Image Gallery with AI SEO
  * Description: Photo gallery plugin that writes your image SEO with a built-in AI. Create responsive image galleries in minutes.
- * Version: 1.20.29
+ * Version: 1.20.30
  * Requires at least: 5.0
  * Requires PHP: 7.0
  * Author: Re Gallery Team
@@ -24,7 +24,7 @@ final class REACG {
   public $plugin_dir = '';
   public $plugin_url = '';
   public $main_file = '';
-  public $version = '1.20.29';
+  public $version = '1.20.30';
   public $prefix = 'reacg';
   public $shortcode = 'REACG';
   public $nicename = 'Re Gallery';
@@ -415,6 +415,13 @@ final class REACG {
         'no_data' => __('There is not data.', 'regallery'),
       ],
     ) );
+    if ( is_user_logged_in() ) {
+      wp_add_inline_script(
+        $this->prefix . '_thumbnails',
+        '(function(){if(window.__reacgRestNonceHooked)return;window.__reacgRestNonceHooked=true;var origOpen=XMLHttpRequest.prototype.open,origSetHeader=XMLHttpRequest.prototype.setRequestHeader,origSend=XMLHttpRequest.prototype.send;XMLHttpRequest.prototype.open=function(m,u){var r=window.reacg_global&&window.reacg_global.rest_root;this._reacgRest=typeof u==="string"&&r&&u.indexOf(r)===0;this._reacgNonceSet=false;return origOpen.apply(this,arguments);};XMLHttpRequest.prototype.setRequestHeader=function(k){if(typeof k==="string"&&k.toLowerCase()==="x-wp-nonce"){this._reacgNonceSet=true;}return origSetHeader.apply(this,arguments);};XMLHttpRequest.prototype.send=function(){if(this._reacgRest&&!this._reacgNonceSet&&window.reacg_global&&window.reacg_global.rest_nonce){origSetHeader.call(this,"X-WP-Nonce",window.reacg_global.rest_nonce);}return origSend.apply(this,arguments);};})();',
+        'before'
+      );
+    }
   }
 
   /**

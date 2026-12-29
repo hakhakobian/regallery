@@ -242,6 +242,8 @@ class REACGLibrary {
     return get_posts(array(
                                'posts_per_page' => -1,
                                'post_type' => 'reacg',
+                               'post_status' => 'publish',
+                               'has_password' => FALSE,
                                'fields' => 'ids',
                              ));
   }

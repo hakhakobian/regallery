@@ -70,7 +70,7 @@ class REACG_Gallery {
             }
           ),
         ),
-        'permission_callback' => '__return_true',
+        'permission_callback' => [ $this, 'read_gallery_permission' ],
       ) );
 
       register_rest_route( $this->obj->prefix . '/v1', '/gallery/(?P<id>-?\d+)/categories', array(
@@ -83,7 +83,7 @@ class REACG_Gallery {
             }
           ),
         ),
-        'permission_callback' => '__return_true',
+        'permission_callback' => [ $this, 'read_gallery_permission' ],
       ) );
     } );
 
@@ -92,7 +92,7 @@ class REACG_Gallery {
       register_rest_route( $this->obj->prefix . '/v1', '/templates', array(
         'methods' => WP_REST_Server::READABLE,
         'callback' => [ $this, 'get_custom_templates'],
-        'permission_callback' => '__return_true',
+        'permission_callback' => [ $this, 'privileged_permission' ],
       ) );
     } );
 
@@ -112,7 +112,7 @@ class REACG_Gallery {
           'methods' => WP_REST_Server::READABLE,
           'callback' => [ $options, 'options'],
           'args' => $options_args,
-          'permission_callback' => '__return_true',
+          'permission_callback' => [ $this, 'read_gallery_permission' ],
         ),
         array(
           'methods' => WP_REST_Server::DELETABLE . ", " . WP_REST_Server::EDITABLE,
@@ -546,6 +546,45 @@ class REACG_Gallery {
    *
    * @return bool
    */
+  /**
+   * Permission check for reading gallery data (images, categories, options).
+   *
+   * @param WP_REST_Request $request
+   *
+   * @return bool|WP_Error
+   */
+  public function read_gallery_permission( WP_REST_Request $request ) {
+    $gallery_id = $request->get_param( 'id' );
+    if ( is_null( $gallery_id ) ) {
+      $gallery_id = $request->get_param( 'gallery_id' );
+    }
+    $gallery_id = intval( $gallery_id );
+
+    // Special IDs: -1 (All Images), 0 (Default options template).
+    if ( $gallery_id === -1 || $gallery_id === 0 ) {
+      return TRUE;
+    }
+
+    if ( $gallery_id < 0 ) {
+      return new WP_Error( 'wrong_gallery', __( 'There is no such a gallery.', 'regallery' ), array( 'status' => 404 ) );
+    }
+
+    $post = get_post( $gallery_id );
+    if ( !$post || $post->post_type !== REACG_CUSTOM_POST_TYPE ) {
+      return new WP_Error( 'wrong_gallery', __( 'There is no such a gallery.', 'regallery' ), array( 'status' => 404 ) );
+    }
+
+    if ( post_password_required( $post ) ) {
+      return is_user_logged_in() && current_user_can( 'edit_post', $gallery_id );
+    }
+
+    if ( $post->post_status === 'publish' ) {
+      return TRUE;
+    }
+
+    return is_user_logged_in() && ( current_user_can( 'read_post', $gallery_id ) || current_user_can( 'edit_post', $gallery_id ) );
+  }
+
   public function privileged_permission( WP_REST_Request $request ) {
     if ( !is_user_logged_in() ) {
       return FALSE;
@@ -1861,15 +1900,24 @@ class REACG_Gallery {
    */
   public function save_gallery() {
     if ( !REACGLibrary::verify_nonce() ) {
-      wp_die();
+      wp_die( '', 403 );
     }
+
+    $post_type_obj = get_post_type_object( REACG_CUSTOM_POST_TYPE );
+    $create_cap = $post_type_obj && !empty( $post_type_obj->cap->create_posts ) ? $post_type_obj->cap->create_posts : 'edit_posts';
+    $publish_cap = $post_type_obj && !empty( $post_type_obj->cap->publish_posts ) ? $post_type_obj->cap->publish_posts : 'publish_posts';
+
+    if ( !current_user_can( $create_cap ) ) {
+      wp_die( '', 403 );
+    }
+
     $new_post = [
       'post_title' => !empty($_GET['gallery_title']) ? sanitize_text_field(wp_unslash($_GET['gallery_title'])) : '(no title)',
-      'post_status' => 'publish',
-      'post_type' => 'reacg',
+      'post_status' => current_user_can( $publish_cap ) ? 'publish' : 'draft',
+      'post_type' => REACG_CUSTOM_POST_TYPE,
     ];
     $post_id = wp_insert_post($new_post, TRUE);
-    if ( $post_id ) {
+    if ( $post_id && !is_wp_error($post_id) ) {
       wp_update_post([
                        'ID' => $post_id,
                        'post_content' => REACGLibrary::get_shortcode($this->obj, $post_id),
@@ -3130,13 +3178,19 @@ class REACG_Gallery {
                            'post_status' => [ 'publish', 'private', 'draft', 'pending' ],
                          ));
       $data = [];
-      foreach ( $posts as $key => $post ) {
-        $data[$key] = [];
-        $data[$key]['id'] = $post->ID;
-        $data[$key]['title'] = $post->post_title ? $post->post_title : __('(no title)', 'regallery');
-        $data[$key]['thumbnail'] = $this->get_preview_url($post->ID);
-
-        $data[$key]['type'] = $this->get_gallery_type($post->ID);
+      foreach ( $posts as $post ) {
+        if ( post_password_required( $post ) && !current_user_can( 'edit_post', $post->ID ) ) {
+          continue;
+        }
+        if ( $post->post_status !== 'publish' && !current_user_can( 'read_post', $post->ID ) && !current_user_can( 'edit_post', $post->ID ) ) {
+          continue;
+        }
+        $data[] = [
+          'id' => $post->ID,
+          'title' => $post->post_title ? $post->post_title : __('(no title)', 'regallery'),
+          'thumbnail' => $this->get_preview_url($post->ID),
+          'type' => $this->get_gallery_type($post->ID),
+        ];
       }
       if (!empty($data)) {
         $data[] = [

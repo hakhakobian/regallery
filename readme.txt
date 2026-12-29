@@ -5,7 +5,7 @@ Tags: gallery, photo gallery, image gallery, masonry, responsive gallery
 Requires at least: 5.0
 Tested up to: 7.2
 Requires PHP: 7.0
-Stable tag: 1.20.29
+Stable tag: 1.20.30
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -229,12 +229,17 @@ Customize your website easily! Just upload images with the standard WordPress me
 
 
 == Upgrade Notice ==
-* 1.20.29: Improved review prompt timing, updated translations, and minor fixes. Enjoy free functionality and add your suggestions via WP forum.
+* 1.20.30: Fixed vulnerabilities. Enjoy free functionality and add your suggestions via WP forum.
 
 
 == Changelog ==
 
 For a detailed changelog and release history, visit [Re Gallery Changelog](https://regallery.team/changelog).
+
+= 1.20.30 =
+= Updated: 29.12.2026 =
+* **Fixed:** Restricted REST API access to non-public and password-protected galleries to authorized users only (thanks to Lavish Gangwar).
+* **Fixed:** Enforced capability and publish-status checks when creating galleries via AJAX (thanks to Lavish Gangwar).
 
 = 1.20.29 =
 = Updated: 23.12.2026 =
